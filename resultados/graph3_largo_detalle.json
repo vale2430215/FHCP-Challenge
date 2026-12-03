@@ -1,0 +1,8651 @@
+{
+  "version": 2,
+  "fecha": "2026-11-18T20:06:09.297010-06:00",
+  "comando": [
+    "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\.venv\\Scripts\\python.exe",
+    "ejecutar.py",
+    "FHCPCS/graph3.hcp",
+    "--algoritmos",
+    "SA",
+    "ACO",
+    "--corridas",
+    "10",
+    "--tiempo",
+    "20",
+    "--salida",
+    "resultados/graph3_largo.csv"
+  ],
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "plataforma": "Windows-11-10.0.26200-SP0",
+  "procesador": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+  "parametros": {
+    "SA": {
+      "T0": 2.0,
+      "alfa": 0.999995,
+      "T_min": 0.01,
+      "max_iter": 10000000,
+      "tiempo_max": 20.0,
+      "max_evaluaciones": null,
+      "vecindario": "mixto"
+    },
+    "GA": {
+      "tam_pob": 100,
+      "generaciones": 1000000,
+      "p_cruza": 0.9,
+      "p_mut": 0.2,
+      "elite": 2,
+      "torneo": 3,
+      "tiempo_max": 20.0,
+      "max_evaluaciones": null
+    },
+    "ACO": {
+      "n_hormigas": 20,
+      "alfa": 1.0,
+      "beta": 3.0,
+      "rho": 0.1,
+      "tau_min": 0.01,
+      "tau_max": 1.0,
+      "paciencia": 150,
+      "max_ciclos": 1000000,
+      "tiempo_max": 20.0,
+      "max_evaluaciones": null
+    },
+    "BEE": {
+      "n_fuentes": 30,
+      "limite": 100,
+      "max_ciclos": 1000000,
+      "tiempo_max": 20.0,
+      "max_evaluaciones": null
+    },
+    "DE": {
+      "tam_pob": 60,
+      "F": 0.5,
+      "CR": 0.9,
+      "generaciones": 1000000,
+      "tiempo_max": 20.0,
+      "max_evaluaciones": null
+    },
+    "PSO": {
+      "tam_enjambre": 40,
+      "w": 0.7,
+      "c1": 1.5,
+      "c2": 1.5,
+      "vmax": 0.5,
+      "max_iter": 1000000,
+      "tiempo_max": 20.0,
+      "max_evaluaciones": null
+    }
+  },
+  "semillas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "fuentes_sha256": {
+    "abejas.py": "784d5f54e80ac9db290434490eae8c1e4f35ca0d6ec3101cfe11d990e558866f",
+    "aco.py": "03781bd40d088cf14dfc5029033a1d575edae026ee8442c0e99ad6c44093bfc1",
+    "aptitud.py": "57d288b3a0d9361ac4ca2a0c5079ec336b597758bb80fdb2b6668a82d2e32120",
+    "codificacion.py": "dc347256b95354a890a409688560df6bc3d06ae343c5b0756a5531b16f4ff62b",
+    "control.py": "4e4e5f663b4386991d1bfc93e4248d5d09d904d91d22d64948d3f8aea08448d0",
+    "diferencial.py": "22e5e662a148b6ab998133c7fade25c3e6be84aa3b2c32e550cc5302b30b34e6",
+    "ejecutar.py": "1caf35f59988a1084f472c2e97bcf6bf3062781c8c439dc0142b52390325dcaf",
+    "genetico.py": "8a256f0fe1295ffdfdb69a5eab24ef40618e26712014a0043875b327a13f4b55",
+    "grafo.py": "be53f34e8da7070cea1db201ebb88940b25f00a8cdbab820837372af8dc779cb",
+    "pso.py": "b783db3382263aaf65cc0cd399ebda1078f13e36ee9b8b4b622e4633cb082306",
+    "recocido.py": "856d80845dfeaa629f2e411281ee84e4a08089a2c106c3d819b830866a134ad0",
+    "reportar.py": "e3c7ebaa852e68dc5bc5ed48662213a3b33494679809aba254499648d420e757",
+    "verificar.py": "d208b7560f2610ff1850a954f422a2e2bceb9b034927c5f88c433be7ac70b393"
+  },
+  "demo": null,
+  "corridas": [
+    {
+      "id": "graph3_hcp_5038af1c_SA_s0",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 0,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1963213,
+      "evaluaciones": 1963214,
+      "tiempo_s": 20.00001859999975,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        68,
+        58,
+        5,
+        8,
+        52,
+        70,
+        39,
+        20,
+        65,
+        53,
+        44,
+        26,
+        59,
+        9,
+        21,
+        37,
+        33,
+        66,
+        16,
+        76,
+        36,
+        71,
+        73,
+        23,
+        63,
+        49,
+        75,
+        6,
+        31,
+        35,
+        13,
+        43,
+        18,
+        7,
+        34,
+        47,
+        4,
+        27,
+        41,
+        1,
+        69,
+        48,
+        28,
+        17,
+        38,
+        42,
+        10,
+        67,
+        22,
+        72,
+        74,
+        14,
+        29,
+        45,
+        3,
+        55,
+        57,
+        19,
+        0,
+        2,
+        25,
+        46,
+        56,
+        40,
+        50,
+        62,
+        12,
+        24,
+        77,
+        54,
+        30,
+        51,
+        61,
+        11,
+        32,
+        64,
+        15,
+        60
+      ],
+      "ruta_base1": [
+        69,
+        59,
+        6,
+        9,
+        53,
+        71,
+        40,
+        21,
+        66,
+        54,
+        45,
+        27,
+        60,
+        10,
+        22,
+        38,
+        34,
+        67,
+        17,
+        77,
+        37,
+        72,
+        74,
+        24,
+        64,
+        50,
+        76,
+        7,
+        32,
+        36,
+        14,
+        44,
+        19,
+        8,
+        35,
+        48,
+        5,
+        28,
+        42,
+        2,
+        70,
+        49,
+        29,
+        18,
+        39,
+        43,
+        11,
+        68,
+        23,
+        73,
+        75,
+        15,
+        30,
+        46,
+        4,
+        56,
+        58,
+        20,
+        1,
+        3,
+        26,
+        47,
+        57,
+        41,
+        51,
+        63,
+        13,
+        25,
+        78,
+        55,
+        31,
+        52,
+        62,
+        12,
+        33,
+        65,
+        16,
+        61
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.759999971312936e-05,
+          "costo": 77
+        },
+        {
+          "iteracion": 20,
+          "evaluaciones": 21,
+          "tiempo_s": 0.00030470000001514563,
+          "costo": 76
+        },
+        {
+          "iteracion": 25,
+          "evaluaciones": 26,
+          "tiempo_s": 0.0003470999999990454,
+          "costo": 75
+        },
+        {
+          "iteracion": 50,
+          "evaluaciones": 51,
+          "tiempo_s": 0.0005488999995577615,
+          "costo": 74
+        },
+        {
+          "iteracion": 56,
+          "evaluaciones": 57,
+          "tiempo_s": 0.0005940999999438645,
+          "costo": 73
+        },
+        {
+          "iteracion": 68,
+          "evaluaciones": 69,
+          "tiempo_s": 0.0006825999998909538,
+          "costo": 72
+        },
+        {
+          "iteracion": 71,
+          "evaluaciones": 72,
+          "tiempo_s": 0.0007096999997884268,
+          "costo": 71
+        },
+        {
+          "iteracion": 73,
+          "evaluaciones": 74,
+          "tiempo_s": 0.0007281999996848754,
+          "costo": 70
+        },
+        {
+          "iteracion": 481,
+          "evaluaciones": 482,
+          "tiempo_s": 0.004258599999957369,
+          "costo": 69
+        },
+        {
+          "iteracion": 489,
+          "evaluaciones": 490,
+          "tiempo_s": 0.004322199999478471,
+          "costo": 68
+        },
+        {
+          "iteracion": 493,
+          "evaluaciones": 494,
+          "tiempo_s": 0.004350700000031793,
+          "costo": 67
+        },
+        {
+          "iteracion": 494,
+          "evaluaciones": 495,
+          "tiempo_s": 0.004358299999694282,
+          "costo": 66
+        },
+        {
+          "iteracion": 716,
+          "evaluaciones": 717,
+          "tiempo_s": 0.0059791999992739875,
+          "costo": 65
+        },
+        {
+          "iteracion": 20801,
+          "evaluaciones": 20802,
+          "tiempo_s": 0.18767469999966124,
+          "costo": 64
+        },
+        {
+          "iteracion": 22327,
+          "evaluaciones": 22328,
+          "tiempo_s": 0.20152340000004187,
+          "costo": 63
+        },
+        {
+          "iteracion": 74935,
+          "evaluaciones": 74936,
+          "tiempo_s": 0.6349191999997856,
+          "costo": 62
+        },
+        {
+          "iteracion": 106521,
+          "evaluaciones": 106522,
+          "tiempo_s": 0.9241738000000623,
+          "costo": 61
+        },
+        {
+          "iteracion": 139114,
+          "evaluaciones": 139115,
+          "tiempo_s": 1.4463510999994469,
+          "costo": 60
+        },
+        {
+          "iteracion": 139127,
+          "evaluaciones": 139128,
+          "tiempo_s": 1.44646130000001,
+          "costo": 59
+        },
+        {
+          "iteracion": 164589,
+          "evaluaciones": 164590,
+          "tiempo_s": 1.7120068999993237,
+          "costo": 58
+        },
+        {
+          "iteracion": 187117,
+          "evaluaciones": 187118,
+          "tiempo_s": 1.924634299999525,
+          "costo": 57
+        },
+        {
+          "iteracion": 188258,
+          "evaluaciones": 188259,
+          "tiempo_s": 1.9331825999997818,
+          "costo": 56
+        },
+        {
+          "iteracion": 200766,
+          "evaluaciones": 200767,
+          "tiempo_s": 2.0268599999999424,
+          "costo": 55
+        },
+        {
+          "iteracion": 200779,
+          "evaluaciones": 200780,
+          "tiempo_s": 2.0269601999998486,
+          "costo": 54
+        },
+        {
+          "iteracion": 200783,
+          "evaluaciones": 200784,
+          "tiempo_s": 2.027001299999938,
+          "costo": 53
+        },
+        {
+          "iteracion": 261242,
+          "evaluaciones": 261243,
+          "tiempo_s": 2.531634399999348,
+          "costo": 52
+        },
+        {
+          "iteracion": 261250,
+          "evaluaciones": 261251,
+          "tiempo_s": 2.531731000000036,
+          "costo": 51
+        },
+        {
+          "iteracion": 270007,
+          "evaluaciones": 270008,
+          "tiempo_s": 2.632769699999699,
+          "costo": 50
+        },
+        {
+          "iteracion": 270031,
+          "evaluaciones": 270032,
+          "tiempo_s": 2.632980800000041,
+          "costo": 49
+        },
+        {
+          "iteracion": 270198,
+          "evaluaciones": 270199,
+          "tiempo_s": 2.634482699999353,
+          "costo": 48
+        },
+        {
+          "iteracion": 272733,
+          "evaluaciones": 272734,
+          "tiempo_s": 2.655496200000016,
+          "costo": 47
+        },
+        {
+          "iteracion": 297960,
+          "evaluaciones": 297961,
+          "tiempo_s": 2.8911348999999973,
+          "costo": 46
+        },
+        {
+          "iteracion": 297966,
+          "evaluaciones": 297967,
+          "tiempo_s": 2.8911825999994107,
+          "costo": 45
+        },
+        {
+          "iteracion": 329939,
+          "evaluaciones": 329940,
+          "tiempo_s": 3.2035079999996015,
+          "costo": 44
+        },
+        {
+          "iteracion": 329943,
+          "evaluaciones": 329944,
+          "tiempo_s": 3.2035440999998173,
+          "costo": 43
+        },
+        {
+          "iteracion": 329967,
+          "evaluaciones": 329968,
+          "tiempo_s": 3.203722799999923,
+          "costo": 42
+        },
+        {
+          "iteracion": 336919,
+          "evaluaciones": 336920,
+          "tiempo_s": 3.257758899999317,
+          "costo": 41
+        },
+        {
+          "iteracion": 336920,
+          "evaluaciones": 336921,
+          "tiempo_s": 3.2577683999998044,
+          "costo": 40
+        },
+        {
+          "iteracion": 336955,
+          "evaluaciones": 336956,
+          "tiempo_s": 3.2580269000000044,
+          "costo": 39
+        },
+        {
+          "iteracion": 337012,
+          "evaluaciones": 337013,
+          "tiempo_s": 3.258458399999654,
+          "costo": 38
+        },
+        {
+          "iteracion": 353512,
+          "evaluaciones": 353513,
+          "tiempo_s": 3.433712199999718,
+          "costo": 37
+        },
+        {
+          "iteracion": 353595,
+          "evaluaciones": 353596,
+          "tiempo_s": 3.4343363999996654,
+          "costo": 36
+        },
+        {
+          "iteracion": 365296,
+          "evaluaciones": 365297,
+          "tiempo_s": 3.5514298999996754,
+          "costo": 35
+        },
+        {
+          "iteracion": 367550,
+          "evaluaciones": 367551,
+          "tiempo_s": 3.5699955999998565,
+          "costo": 34
+        },
+        {
+          "iteracion": 367564,
+          "evaluaciones": 367565,
+          "tiempo_s": 3.5701128999999128,
+          "costo": 33
+        },
+        {
+          "iteracion": 373574,
+          "evaluaciones": 373575,
+          "tiempo_s": 3.6246627999998964,
+          "costo": 32
+        },
+        {
+          "iteracion": 387031,
+          "evaluaciones": 387032,
+          "tiempo_s": 3.7441753999992216,
+          "costo": 31
+        },
+        {
+          "iteracion": 389203,
+          "evaluaciones": 389204,
+          "tiempo_s": 3.7662288999999873,
+          "costo": 30
+        },
+        {
+          "iteracion": 389262,
+          "evaluaciones": 389263,
+          "tiempo_s": 3.7669559999994817,
+          "costo": 29
+        },
+        {
+          "iteracion": 389346,
+          "evaluaciones": 389347,
+          "tiempo_s": 3.767697799999951,
+          "costo": 28
+        },
+        {
+          "iteracion": 389367,
+          "evaluaciones": 389368,
+          "tiempo_s": 3.767880200000036,
+          "costo": 27
+        },
+        {
+          "iteracion": 405678,
+          "evaluaciones": 405679,
+          "tiempo_s": 3.9132543999994596,
+          "costo": 26
+        },
+        {
+          "iteracion": 406002,
+          "evaluaciones": 406003,
+          "tiempo_s": 3.9168258999998216,
+          "costo": 25
+        },
+        {
+          "iteracion": 406502,
+          "evaluaciones": 406503,
+          "tiempo_s": 3.9212401999993745,
+          "costo": 24
+        },
+        {
+          "iteracion": 406565,
+          "evaluaciones": 406566,
+          "tiempo_s": 3.921708299999409,
+          "costo": 23
+        },
+        {
+          "iteracion": 410331,
+          "evaluaciones": 410332,
+          "tiempo_s": 3.9500692999999956,
+          "costo": 22
+        },
+        {
+          "iteracion": 420365,
+          "evaluaciones": 420366,
+          "tiempo_s": 4.032196799999838,
+          "costo": 21
+        },
+        {
+          "iteracion": 420425,
+          "evaluaciones": 420426,
+          "tiempo_s": 4.032667799999217,
+          "costo": 20
+        },
+        {
+          "iteracion": 420461,
+          "evaluaciones": 420462,
+          "tiempo_s": 4.032976899999994,
+          "costo": 19
+        },
+        {
+          "iteracion": 421216,
+          "evaluaciones": 421217,
+          "tiempo_s": 4.038745399999243,
+          "costo": 18
+        },
+        {
+          "iteracion": 430345,
+          "evaluaciones": 430346,
+          "tiempo_s": 4.114172900000085,
+          "costo": 17
+        },
+        {
+          "iteracion": 430552,
+          "evaluaciones": 430553,
+          "tiempo_s": 4.1158818999992945,
+          "costo": 16
+        },
+        {
+          "iteracion": 430850,
+          "evaluaciones": 430851,
+          "tiempo_s": 4.1185546999995495,
+          "costo": 15
+        },
+        {
+          "iteracion": 454743,
+          "evaluaciones": 454744,
+          "tiempo_s": 4.4065732999997635,
+          "costo": 14
+        },
+        {
+          "iteracion": 455692,
+          "evaluaciones": 455693,
+          "tiempo_s": 4.421171399999366,
+          "costo": 13
+        },
+        {
+          "iteracion": 456188,
+          "evaluaciones": 456189,
+          "tiempo_s": 4.4284932999999,
+          "costo": 12
+        },
+        {
+          "iteracion": 460245,
+          "evaluaciones": 460246,
+          "tiempo_s": 4.471366699999635,
+          "costo": 11
+        },
+        {
+          "iteracion": 460606,
+          "evaluaciones": 460607,
+          "tiempo_s": 4.47533199999998,
+          "costo": 10
+        },
+        {
+          "iteracion": 474528,
+          "evaluaciones": 474529,
+          "tiempo_s": 4.625646099999358,
+          "costo": 9
+        },
+        {
+          "iteracion": 483387,
+          "evaluaciones": 483388,
+          "tiempo_s": 4.71184969999922,
+          "costo": 8
+        },
+        {
+          "iteracion": 484239,
+          "evaluaciones": 484240,
+          "tiempo_s": 4.718876699999782,
+          "costo": 7
+        },
+        {
+          "iteracion": 487004,
+          "evaluaciones": 487005,
+          "tiempo_s": 4.7461655999995855,
+          "costo": 6
+        },
+        {
+          "iteracion": 519350,
+          "evaluaciones": 519351,
+          "tiempo_s": 5.045605899999828,
+          "costo": 5
+        },
+        {
+          "iteracion": 526046,
+          "evaluaciones": 526047,
+          "tiempo_s": 5.106233699999393,
+          "costo": 4
+        },
+        {
+          "iteracion": 571300,
+          "evaluaciones": 571301,
+          "tiempo_s": 5.511039199999686,
+          "costo": 3
+        },
+        {
+          "iteracion": 588779,
+          "evaluaciones": 588780,
+          "tiempo_s": 5.750450900000033,
+          "costo": 2
+        },
+        {
+          "iteracion": 629420,
+          "evaluaciones": 629421,
+          "tiempo_s": 6.146242799999527,
+          "costo": 1
+        },
+        {
+          "iteracion": 1963213,
+          "evaluaciones": 1963214,
+          "tiempo_s": 20.00001859999975,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s1",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 1,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1585426,
+      "evaluaciones": 1585427,
+      "tiempo_s": 20.000015599999642,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        30,
+        51,
+        8,
+        5,
+        39,
+        70,
+        52,
+        11,
+        61,
+        12,
+        2,
+        0,
+        14,
+        74,
+        72,
+        22,
+        67,
+        10,
+        42,
+        38,
+        17,
+        28,
+        48,
+        69,
+        1,
+        41,
+        27,
+        6,
+        31,
+        35,
+        4,
+        47,
+        34,
+        7,
+        18,
+        43,
+        13,
+        21,
+        37,
+        33,
+        75,
+        49,
+        63,
+        23,
+        20,
+        65,
+        53,
+        73,
+        71,
+        36,
+        76,
+        16,
+        66,
+        9,
+        59,
+        26,
+        44,
+        58,
+        68,
+        60,
+        15,
+        64,
+        32,
+        24,
+        77,
+        54,
+        62,
+        50,
+        25,
+        46,
+        19,
+        57,
+        29,
+        45,
+        3,
+        55,
+        56,
+        40
+      ],
+      "ruta_base1": [
+        31,
+        52,
+        9,
+        6,
+        40,
+        71,
+        53,
+        12,
+        62,
+        13,
+        3,
+        1,
+        15,
+        75,
+        73,
+        23,
+        68,
+        11,
+        43,
+        39,
+        18,
+        29,
+        49,
+        70,
+        2,
+        42,
+        28,
+        7,
+        32,
+        36,
+        5,
+        48,
+        35,
+        8,
+        19,
+        44,
+        14,
+        22,
+        38,
+        34,
+        76,
+        50,
+        64,
+        24,
+        21,
+        66,
+        54,
+        74,
+        72,
+        37,
+        77,
+        17,
+        67,
+        10,
+        60,
+        27,
+        45,
+        59,
+        69,
+        61,
+        16,
+        65,
+        33,
+        25,
+        78,
+        55,
+        63,
+        51,
+        26,
+        47,
+        20,
+        58,
+        30,
+        46,
+        4,
+        56,
+        57,
+        41
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00012719999995169928,
+          "costo": 74
+        },
+        {
+          "iteracion": 46,
+          "evaluaciones": 47,
+          "tiempo_s": 0.0007574999999633292,
+          "costo": 73
+        },
+        {
+          "iteracion": 71,
+          "evaluaciones": 72,
+          "tiempo_s": 0.0010729999994509853,
+          "costo": 72
+        },
+        {
+          "iteracion": 77,
+          "evaluaciones": 78,
+          "tiempo_s": 0.0011432999999669846,
+          "costo": 71
+        },
+        {
+          "iteracion": 160,
+          "evaluaciones": 161,
+          "tiempo_s": 0.00222719999965193,
+          "costo": 70
+        },
+        {
+          "iteracion": 338,
+          "evaluaciones": 339,
+          "tiempo_s": 0.004619399999683083,
+          "costo": 69
+        },
+        {
+          "iteracion": 339,
+          "evaluaciones": 340,
+          "tiempo_s": 0.004636199999367818,
+          "costo": 68
+        },
+        {
+          "iteracion": 434,
+          "evaluaciones": 435,
+          "tiempo_s": 0.005852999999660824,
+          "costo": 67
+        },
+        {
+          "iteracion": 3010,
+          "evaluaciones": 3011,
+          "tiempo_s": 0.04007939999974042,
+          "costo": 66
+        },
+        {
+          "iteracion": 3014,
+          "evaluaciones": 3015,
+          "tiempo_s": 0.040138800000022457,
+          "costo": 65
+        },
+        {
+          "iteracion": 20607,
+          "evaluaciones": 20608,
+          "tiempo_s": 0.26783049999994546,
+          "costo": 64
+        },
+        {
+          "iteracion": 52422,
+          "evaluaciones": 52423,
+          "tiempo_s": 0.6780588999999964,
+          "costo": 63
+        },
+        {
+          "iteracion": 71142,
+          "evaluaciones": 71143,
+          "tiempo_s": 0.9204067000000578,
+          "costo": 62
+        },
+        {
+          "iteracion": 71152,
+          "evaluaciones": 71153,
+          "tiempo_s": 0.920569400000204,
+          "costo": 61
+        },
+        {
+          "iteracion": 101937,
+          "evaluaciones": 101938,
+          "tiempo_s": 1.330783800000063,
+          "costo": 60
+        },
+        {
+          "iteracion": 101943,
+          "evaluaciones": 101944,
+          "tiempo_s": 1.3308530999993309,
+          "costo": 59
+        },
+        {
+          "iteracion": 152661,
+          "evaluaciones": 152662,
+          "tiempo_s": 1.9881621999993513,
+          "costo": 58
+        },
+        {
+          "iteracion": 199881,
+          "evaluaciones": 199882,
+          "tiempo_s": 2.604160099999717,
+          "costo": 57
+        },
+        {
+          "iteracion": 211091,
+          "evaluaciones": 211092,
+          "tiempo_s": 2.749675899999602,
+          "costo": 56
+        },
+        {
+          "iteracion": 241573,
+          "evaluaciones": 241574,
+          "tiempo_s": 3.141450199999781,
+          "costo": 55
+        },
+        {
+          "iteracion": 241599,
+          "evaluaciones": 241600,
+          "tiempo_s": 3.141771799999333,
+          "costo": 54
+        },
+        {
+          "iteracion": 241641,
+          "evaluaciones": 241642,
+          "tiempo_s": 3.14230039999984,
+          "costo": 53
+        },
+        {
+          "iteracion": 241668,
+          "evaluaciones": 241669,
+          "tiempo_s": 3.1426551999993535,
+          "costo": 52
+        },
+        {
+          "iteracion": 241671,
+          "evaluaciones": 241672,
+          "tiempo_s": 3.1426918999995905,
+          "costo": 51
+        },
+        {
+          "iteracion": 259338,
+          "evaluaciones": 259339,
+          "tiempo_s": 3.3667381999994177,
+          "costo": 50
+        },
+        {
+          "iteracion": 287703,
+          "evaluaciones": 287704,
+          "tiempo_s": 3.7320889000002353,
+          "costo": 48
+        },
+        {
+          "iteracion": 293897,
+          "evaluaciones": 293898,
+          "tiempo_s": 3.8098660999994536,
+          "costo": 47
+        },
+        {
+          "iteracion": 294018,
+          "evaluaciones": 294019,
+          "tiempo_s": 3.811365999999907,
+          "costo": 46
+        },
+        {
+          "iteracion": 294038,
+          "evaluaciones": 294039,
+          "tiempo_s": 3.811616199999662,
+          "costo": 45
+        },
+        {
+          "iteracion": 312019,
+          "evaluaciones": 312020,
+          "tiempo_s": 4.037025399999948,
+          "costo": 44
+        },
+        {
+          "iteracion": 323048,
+          "evaluaciones": 323049,
+          "tiempo_s": 4.184538699999393,
+          "costo": 42
+        },
+        {
+          "iteracion": 327367,
+          "evaluaciones": 327368,
+          "tiempo_s": 4.238237300000037,
+          "costo": 41
+        },
+        {
+          "iteracion": 327385,
+          "evaluaciones": 327386,
+          "tiempo_s": 4.238459899999725,
+          "costo": 40
+        },
+        {
+          "iteracion": 327481,
+          "evaluaciones": 327482,
+          "tiempo_s": 4.239634399999886,
+          "costo": 39
+        },
+        {
+          "iteracion": 329250,
+          "evaluaciones": 329251,
+          "tiempo_s": 4.26185439999972,
+          "costo": 38
+        },
+        {
+          "iteracion": 348173,
+          "evaluaciones": 348174,
+          "tiempo_s": 4.501879899999949,
+          "costo": 37
+        },
+        {
+          "iteracion": 348244,
+          "evaluaciones": 348245,
+          "tiempo_s": 4.502758399999948,
+          "costo": 36
+        },
+        {
+          "iteracion": 348377,
+          "evaluaciones": 348378,
+          "tiempo_s": 4.504507699999522,
+          "costo": 35
+        },
+        {
+          "iteracion": 378022,
+          "evaluaciones": 378023,
+          "tiempo_s": 4.882110999999895,
+          "costo": 34
+        },
+        {
+          "iteracion": 378043,
+          "evaluaciones": 378044,
+          "tiempo_s": 4.882373100000223,
+          "costo": 33
+        },
+        {
+          "iteracion": 378088,
+          "evaluaciones": 378089,
+          "tiempo_s": 4.882923299999675,
+          "costo": 32
+        },
+        {
+          "iteracion": 379017,
+          "evaluaciones": 379018,
+          "tiempo_s": 4.89439399999992,
+          "costo": 31
+        },
+        {
+          "iteracion": 379154,
+          "evaluaciones": 379155,
+          "tiempo_s": 4.896142300000065,
+          "costo": 30
+        },
+        {
+          "iteracion": 385418,
+          "evaluaciones": 385419,
+          "tiempo_s": 4.975528999999369,
+          "costo": 29
+        },
+        {
+          "iteracion": 389664,
+          "evaluaciones": 389665,
+          "tiempo_s": 5.0274742000001424,
+          "costo": 28
+        },
+        {
+          "iteracion": 389683,
+          "evaluaciones": 389684,
+          "tiempo_s": 5.027706199999557,
+          "costo": 27
+        },
+        {
+          "iteracion": 394371,
+          "evaluaciones": 394372,
+          "tiempo_s": 5.085023799999362,
+          "costo": 26
+        },
+        {
+          "iteracion": 405451,
+          "evaluaciones": 405452,
+          "tiempo_s": 5.222406699999738,
+          "costo": 25
+        },
+        {
+          "iteracion": 405473,
+          "evaluaciones": 405474,
+          "tiempo_s": 5.222679699999389,
+          "costo": 24
+        },
+        {
+          "iteracion": 405614,
+          "evaluaciones": 405615,
+          "tiempo_s": 5.224382299999888,
+          "costo": 23
+        },
+        {
+          "iteracion": 407231,
+          "evaluaciones": 407232,
+          "tiempo_s": 5.24395370000002,
+          "costo": 22
+        },
+        {
+          "iteracion": 423437,
+          "evaluaciones": 423438,
+          "tiempo_s": 5.4408659999999145,
+          "costo": 21
+        },
+        {
+          "iteracion": 423524,
+          "evaluaciones": 423525,
+          "tiempo_s": 5.4418893000001844,
+          "costo": 20
+        },
+        {
+          "iteracion": 432570,
+          "evaluaciones": 432571,
+          "tiempo_s": 5.552503899999465,
+          "costo": 19
+        },
+        {
+          "iteracion": 432576,
+          "evaluaciones": 432577,
+          "tiempo_s": 5.5525815000000875,
+          "costo": 18
+        },
+        {
+          "iteracion": 432647,
+          "evaluaciones": 432648,
+          "tiempo_s": 5.553561900000204,
+          "costo": 17
+        },
+        {
+          "iteracion": 439230,
+          "evaluaciones": 439231,
+          "tiempo_s": 5.640016199999991,
+          "costo": 16
+        },
+        {
+          "iteracion": 439485,
+          "evaluaciones": 439486,
+          "tiempo_s": 5.643088199999511,
+          "costo": 15
+        },
+        {
+          "iteracion": 439491,
+          "evaluaciones": 439492,
+          "tiempo_s": 5.643157800000154,
+          "costo": 14
+        },
+        {
+          "iteracion": 445934,
+          "evaluaciones": 445935,
+          "tiempo_s": 5.720124399999804,
+          "costo": 13
+        },
+        {
+          "iteracion": 461117,
+          "evaluaciones": 461118,
+          "tiempo_s": 5.907123699999829,
+          "costo": 12
+        },
+        {
+          "iteracion": 462864,
+          "evaluaciones": 462865,
+          "tiempo_s": 5.928031100000226,
+          "costo": 11
+        },
+        {
+          "iteracion": 462970,
+          "evaluaciones": 462971,
+          "tiempo_s": 5.9293305999999575,
+          "costo": 10
+        },
+        {
+          "iteracion": 468599,
+          "evaluaciones": 468600,
+          "tiempo_s": 5.99953800000003,
+          "costo": 9
+        },
+        {
+          "iteracion": 471101,
+          "evaluaciones": 471102,
+          "tiempo_s": 6.032258999999613,
+          "costo": 8
+        },
+        {
+          "iteracion": 483219,
+          "evaluaciones": 483220,
+          "tiempo_s": 6.179790299999695,
+          "costo": 7
+        },
+        {
+          "iteracion": 484109,
+          "evaluaciones": 484110,
+          "tiempo_s": 6.190505300000041,
+          "costo": 6
+        },
+        {
+          "iteracion": 486737,
+          "evaluaciones": 486738,
+          "tiempo_s": 6.221957799999473,
+          "costo": 5
+        },
+        {
+          "iteracion": 492186,
+          "evaluaciones": 492187,
+          "tiempo_s": 6.290899599999648,
+          "costo": 4
+        },
+        {
+          "iteracion": 508934,
+          "evaluaciones": 508935,
+          "tiempo_s": 6.493874499999947,
+          "costo": 3
+        },
+        {
+          "iteracion": 511283,
+          "evaluaciones": 511284,
+          "tiempo_s": 6.521933399999398,
+          "costo": 2
+        },
+        {
+          "iteracion": 633858,
+          "evaluaciones": 633859,
+          "tiempo_s": 8.054760600000009,
+          "costo": 1
+        },
+        {
+          "iteracion": 1585426,
+          "evaluaciones": 1585427,
+          "tiempo_s": 20.000015599999642,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s2",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 2,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1497415,
+      "evaluaciones": 1497416,
+      "tiempo_s": 20.00001220000013,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        75,
+        33,
+        66,
+        9,
+        59,
+        26,
+        44,
+        53,
+        73,
+        71,
+        36,
+        76,
+        16,
+        49,
+        63,
+        23,
+        20,
+        65,
+        68,
+        58,
+        5,
+        8,
+        52,
+        11,
+        32,
+        64,
+        70,
+        39,
+        60,
+        15,
+        25,
+        46,
+        19,
+        0,
+        2,
+        12,
+        24,
+        77,
+        61,
+        51,
+        30,
+        54,
+        62,
+        50,
+        40,
+        56,
+        55,
+        57,
+        29,
+        14,
+        74,
+        72,
+        45,
+        3,
+        67,
+        22,
+        38,
+        17,
+        28,
+        18,
+        7,
+        69,
+        48,
+        42,
+        10,
+        1,
+        41,
+        34,
+        47,
+        43,
+        13,
+        21,
+        37,
+        31,
+        35,
+        4,
+        27,
+        6
+      ],
+      "ruta_base1": [
+        76,
+        34,
+        67,
+        10,
+        60,
+        27,
+        45,
+        54,
+        74,
+        72,
+        37,
+        77,
+        17,
+        50,
+        64,
+        24,
+        21,
+        66,
+        69,
+        59,
+        6,
+        9,
+        53,
+        12,
+        33,
+        65,
+        71,
+        40,
+        61,
+        16,
+        26,
+        47,
+        20,
+        1,
+        3,
+        13,
+        25,
+        78,
+        62,
+        52,
+        31,
+        55,
+        63,
+        51,
+        41,
+        57,
+        56,
+        58,
+        30,
+        15,
+        75,
+        73,
+        46,
+        4,
+        68,
+        23,
+        39,
+        18,
+        29,
+        19,
+        8,
+        70,
+        49,
+        43,
+        11,
+        2,
+        42,
+        35,
+        48,
+        44,
+        14,
+        22,
+        38,
+        32,
+        36,
+        5,
+        28,
+        7
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0002120000008289935,
+          "costo": 74
+        },
+        {
+          "iteracion": 49,
+          "evaluaciones": 50,
+          "tiempo_s": 0.0009614000000510714,
+          "costo": 73
+        },
+        {
+          "iteracion": 134,
+          "evaluaciones": 135,
+          "tiempo_s": 0.002385100000537932,
+          "costo": 72
+        },
+        {
+          "iteracion": 233,
+          "evaluaciones": 234,
+          "tiempo_s": 0.004385500000353204,
+          "costo": 71
+        },
+        {
+          "iteracion": 248,
+          "evaluaciones": 249,
+          "tiempo_s": 0.004672400000345078,
+          "costo": 70
+        },
+        {
+          "iteracion": 253,
+          "evaluaciones": 254,
+          "tiempo_s": 0.004777300000569085,
+          "costo": 69
+        },
+        {
+          "iteracion": 2332,
+          "evaluaciones": 2333,
+          "tiempo_s": 0.043437100000119244,
+          "costo": 68
+        },
+        {
+          "iteracion": 2336,
+          "evaluaciones": 2337,
+          "tiempo_s": 0.04354700000021694,
+          "costo": 67
+        },
+        {
+          "iteracion": 2371,
+          "evaluaciones": 2372,
+          "tiempo_s": 0.044541600000229664,
+          "costo": 66
+        },
+        {
+          "iteracion": 25456,
+          "evaluaciones": 25457,
+          "tiempo_s": 0.41762780000044586,
+          "costo": 65
+        },
+        {
+          "iteracion": 27906,
+          "evaluaciones": 27907,
+          "tiempo_s": 0.45043060000080004,
+          "costo": 64
+        },
+        {
+          "iteracion": 66407,
+          "evaluaciones": 66408,
+          "tiempo_s": 1.00782960000015,
+          "costo": 63
+        },
+        {
+          "iteracion": 66414,
+          "evaluaciones": 66415,
+          "tiempo_s": 1.0079784000008658,
+          "costo": 62
+        },
+        {
+          "iteracion": 139987,
+          "evaluaciones": 139988,
+          "tiempo_s": 2.3451224000000366,
+          "costo": 61
+        },
+        {
+          "iteracion": 153006,
+          "evaluaciones": 153007,
+          "tiempo_s": 2.5376299000008657,
+          "costo": 60
+        },
+        {
+          "iteracion": 163832,
+          "evaluaciones": 163833,
+          "tiempo_s": 2.689519100000325,
+          "costo": 59
+        },
+        {
+          "iteracion": 163833,
+          "evaluaciones": 163834,
+          "tiempo_s": 2.689533100000517,
+          "costo": 57
+        },
+        {
+          "iteracion": 199311,
+          "evaluaciones": 199312,
+          "tiempo_s": 3.164075500000763,
+          "costo": 56
+        },
+        {
+          "iteracion": 199340,
+          "evaluaciones": 199341,
+          "tiempo_s": 3.164443900000151,
+          "costo": 55
+        },
+        {
+          "iteracion": 232646,
+          "evaluaciones": 232647,
+          "tiempo_s": 3.616125600000487,
+          "costo": 54
+        },
+        {
+          "iteracion": 246560,
+          "evaluaciones": 246561,
+          "tiempo_s": 3.7974581000007674,
+          "costo": 53
+        },
+        {
+          "iteracion": 246565,
+          "evaluaciones": 246566,
+          "tiempo_s": 3.797516700000415,
+          "costo": 52
+        },
+        {
+          "iteracion": 266699,
+          "evaluaciones": 266700,
+          "tiempo_s": 4.067862600000808,
+          "costo": 51
+        },
+        {
+          "iteracion": 266795,
+          "evaluaciones": 266796,
+          "tiempo_s": 4.069093700000849,
+          "costo": 50
+        },
+        {
+          "iteracion": 266806,
+          "evaluaciones": 266807,
+          "tiempo_s": 4.069226400000844,
+          "costo": 49
+        },
+        {
+          "iteracion": 289696,
+          "evaluaciones": 289697,
+          "tiempo_s": 4.394649400000162,
+          "costo": 48
+        },
+        {
+          "iteracion": 303632,
+          "evaluaciones": 303633,
+          "tiempo_s": 4.580657900000006,
+          "costo": 47
+        },
+        {
+          "iteracion": 303657,
+          "evaluaciones": 303658,
+          "tiempo_s": 4.580967200000487,
+          "costo": 46
+        },
+        {
+          "iteracion": 318264,
+          "evaluaciones": 318265,
+          "tiempo_s": 4.76998950000052,
+          "costo": 45
+        },
+        {
+          "iteracion": 320175,
+          "evaluaciones": 320176,
+          "tiempo_s": 4.793793100000585,
+          "costo": 44
+        },
+        {
+          "iteracion": 332553,
+          "evaluaciones": 332554,
+          "tiempo_s": 4.955922400000418,
+          "costo": 43
+        },
+        {
+          "iteracion": 332569,
+          "evaluaciones": 332570,
+          "tiempo_s": 4.956129600000168,
+          "costo": 42
+        },
+        {
+          "iteracion": 332573,
+          "evaluaciones": 332574,
+          "tiempo_s": 4.9561891000003016,
+          "costo": 41
+        },
+        {
+          "iteracion": 352213,
+          "evaluaciones": 352214,
+          "tiempo_s": 5.215117600000667,
+          "costo": 40
+        },
+        {
+          "iteracion": 357011,
+          "evaluaciones": 357012,
+          "tiempo_s": 5.277279600000838,
+          "costo": 39
+        },
+        {
+          "iteracion": 357097,
+          "evaluaciones": 357098,
+          "tiempo_s": 5.278481300000749,
+          "costo": 38
+        },
+        {
+          "iteracion": 357376,
+          "evaluaciones": 357377,
+          "tiempo_s": 5.281971500000509,
+          "costo": 37
+        },
+        {
+          "iteracion": 360148,
+          "evaluaciones": 360149,
+          "tiempo_s": 5.319063100000676,
+          "costo": 36
+        },
+        {
+          "iteracion": 365127,
+          "evaluaciones": 365128,
+          "tiempo_s": 5.38560790000065,
+          "costo": 35
+        },
+        {
+          "iteracion": 365144,
+          "evaluaciones": 365145,
+          "tiempo_s": 5.385803000000124,
+          "costo": 34
+        },
+        {
+          "iteracion": 365286,
+          "evaluaciones": 365287,
+          "tiempo_s": 5.387544700000035,
+          "costo": 33
+        },
+        {
+          "iteracion": 365317,
+          "evaluaciones": 365318,
+          "tiempo_s": 5.387920000000122,
+          "costo": 32
+        },
+        {
+          "iteracion": 391740,
+          "evaluaciones": 391741,
+          "tiempo_s": 5.798884000000726,
+          "costo": 31
+        },
+        {
+          "iteracion": 391752,
+          "evaluaciones": 391753,
+          "tiempo_s": 5.79903270000068,
+          "costo": 30
+        },
+        {
+          "iteracion": 391870,
+          "evaluaciones": 391871,
+          "tiempo_s": 5.800551700000142,
+          "costo": 29
+        },
+        {
+          "iteracion": 391932,
+          "evaluaciones": 391933,
+          "tiempo_s": 5.801432600000226,
+          "costo": 28
+        },
+        {
+          "iteracion": 391976,
+          "evaluaciones": 391977,
+          "tiempo_s": 5.802460700000665,
+          "costo": 27
+        },
+        {
+          "iteracion": 392024,
+          "evaluaciones": 392025,
+          "tiempo_s": 5.803152000000409,
+          "costo": 26
+        },
+        {
+          "iteracion": 392085,
+          "evaluaciones": 392086,
+          "tiempo_s": 5.804268400000183,
+          "costo": 25
+        },
+        {
+          "iteracion": 392103,
+          "evaluaciones": 392104,
+          "tiempo_s": 5.804503900000782,
+          "costo": 24
+        },
+        {
+          "iteracion": 398612,
+          "evaluaciones": 398613,
+          "tiempo_s": 5.887839600000007,
+          "costo": 23
+        },
+        {
+          "iteracion": 398911,
+          "evaluaciones": 398912,
+          "tiempo_s": 5.891520500000297,
+          "costo": 22
+        },
+        {
+          "iteracion": 399098,
+          "evaluaciones": 399099,
+          "tiempo_s": 5.893919400000414,
+          "costo": 21
+        },
+        {
+          "iteracion": 429105,
+          "evaluaciones": 429106,
+          "tiempo_s": 6.299231800000598,
+          "costo": 20
+        },
+        {
+          "iteracion": 439585,
+          "evaluaciones": 439586,
+          "tiempo_s": 6.432847700000821,
+          "costo": 19
+        },
+        {
+          "iteracion": 439616,
+          "evaluaciones": 439617,
+          "tiempo_s": 6.433220900000379,
+          "costo": 18
+        },
+        {
+          "iteracion": 440031,
+          "evaluaciones": 440032,
+          "tiempo_s": 6.43881600000077,
+          "costo": 17
+        },
+        {
+          "iteracion": 440725,
+          "evaluaciones": 440726,
+          "tiempo_s": 6.450515600000472,
+          "costo": 16
+        },
+        {
+          "iteracion": 442402,
+          "evaluaciones": 442403,
+          "tiempo_s": 6.475361300000259,
+          "costo": 15
+        },
+        {
+          "iteracion": 446234,
+          "evaluaciones": 446235,
+          "tiempo_s": 6.524131500000294,
+          "costo": 14
+        },
+        {
+          "iteracion": 446600,
+          "evaluaciones": 446601,
+          "tiempo_s": 6.528637600000366,
+          "costo": 13
+        },
+        {
+          "iteracion": 448588,
+          "evaluaciones": 448589,
+          "tiempo_s": 6.556840300000658,
+          "costo": 12
+        },
+        {
+          "iteracion": 456407,
+          "evaluaciones": 456408,
+          "tiempo_s": 6.655281100000138,
+          "costo": 11
+        },
+        {
+          "iteracion": 456449,
+          "evaluaciones": 456450,
+          "tiempo_s": 6.655804200000603,
+          "costo": 10
+        },
+        {
+          "iteracion": 456773,
+          "evaluaciones": 456774,
+          "tiempo_s": 6.660028900000725,
+          "costo": 9
+        },
+        {
+          "iteracion": 465602,
+          "evaluaciones": 465603,
+          "tiempo_s": 6.785899100000279,
+          "costo": 8
+        },
+        {
+          "iteracion": 469700,
+          "evaluaciones": 469701,
+          "tiempo_s": 6.8813535000008414,
+          "costo": 7
+        },
+        {
+          "iteracion": 490080,
+          "evaluaciones": 490081,
+          "tiempo_s": 7.199655700000221,
+          "costo": 6
+        },
+        {
+          "iteracion": 496790,
+          "evaluaciones": 496791,
+          "tiempo_s": 7.281759600000441,
+          "costo": 5
+        },
+        {
+          "iteracion": 499030,
+          "evaluaciones": 499031,
+          "tiempo_s": 7.310745000000679,
+          "costo": 4
+        },
+        {
+          "iteracion": 518704,
+          "evaluaciones": 518705,
+          "tiempo_s": 7.512497700000495,
+          "costo": 3
+        },
+        {
+          "iteracion": 527787,
+          "evaluaciones": 527788,
+          "tiempo_s": 7.648291900000004,
+          "costo": 2
+        },
+        {
+          "iteracion": 571074,
+          "evaluaciones": 571075,
+          "tiempo_s": 8.079519900000378,
+          "costo": 1
+        },
+        {
+          "iteracion": 1497415,
+          "evaluaciones": 1497416,
+          "tiempo_s": 20.00001220000013,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s3",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 3,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1763406,
+      "evaluaciones": 1763407,
+      "tiempo_s": 20.000010499999917,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        69,
+        48,
+        28,
+        17,
+        74,
+        72,
+        45,
+        29,
+        14,
+        0,
+        2,
+        25,
+        50,
+        62,
+        12,
+        24,
+        32,
+        64,
+        70,
+        52,
+        11,
+        61,
+        77,
+        54,
+        1,
+        10,
+        42,
+        38,
+        22,
+        67,
+        3,
+        55,
+        57,
+        19,
+        46,
+        56,
+        40,
+        30,
+        51,
+        8,
+        5,
+        39,
+        60,
+        15,
+        20,
+        23,
+        73,
+        53,
+        65,
+        68,
+        58,
+        44,
+        26,
+        71,
+        36,
+        63,
+        49,
+        75,
+        33,
+        66,
+        16,
+        76,
+        59,
+        9,
+        21,
+        37,
+        31,
+        6,
+        27,
+        41,
+        34,
+        47,
+        4,
+        35,
+        13,
+        43,
+        18,
+        7
+      ],
+      "ruta_base1": [
+        70,
+        49,
+        29,
+        18,
+        75,
+        73,
+        46,
+        30,
+        15,
+        1,
+        3,
+        26,
+        51,
+        63,
+        13,
+        25,
+        33,
+        65,
+        71,
+        53,
+        12,
+        62,
+        78,
+        55,
+        2,
+        11,
+        43,
+        39,
+        23,
+        68,
+        4,
+        56,
+        58,
+        20,
+        47,
+        57,
+        41,
+        31,
+        52,
+        9,
+        6,
+        40,
+        61,
+        16,
+        21,
+        24,
+        74,
+        54,
+        66,
+        69,
+        59,
+        45,
+        27,
+        72,
+        37,
+        64,
+        50,
+        76,
+        34,
+        67,
+        17,
+        77,
+        60,
+        10,
+        22,
+        38,
+        32,
+        7,
+        28,
+        42,
+        35,
+        48,
+        5,
+        36,
+        14,
+        44,
+        19,
+        8
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0001512000008005998,
+          "costo": 76
+        },
+        {
+          "iteracion": 7,
+          "evaluaciones": 8,
+          "tiempo_s": 0.00031570000010106014,
+          "costo": 75
+        },
+        {
+          "iteracion": 11,
+          "evaluaciones": 12,
+          "tiempo_s": 0.00036920000002282904,
+          "costo": 74
+        },
+        {
+          "iteracion": 36,
+          "evaluaciones": 37,
+          "tiempo_s": 0.0006970000004002941,
+          "costo": 72
+        },
+        {
+          "iteracion": 44,
+          "evaluaciones": 45,
+          "tiempo_s": 0.0008013000006030779,
+          "costo": 71
+        },
+        {
+          "iteracion": 54,
+          "evaluaciones": 55,
+          "tiempo_s": 0.0009368000000904431,
+          "costo": 70
+        },
+        {
+          "iteracion": 1002,
+          "evaluaciones": 1003,
+          "tiempo_s": 0.013005900000280235,
+          "costo": 69
+        },
+        {
+          "iteracion": 1008,
+          "evaluaciones": 1009,
+          "tiempo_s": 0.013082700000268233,
+          "costo": 67
+        },
+        {
+          "iteracion": 4001,
+          "evaluaciones": 4002,
+          "tiempo_s": 0.06300030000056722,
+          "costo": 66
+        },
+        {
+          "iteracion": 6570,
+          "evaluaciones": 6571,
+          "tiempo_s": 0.10213290000046982,
+          "costo": 65
+        },
+        {
+          "iteracion": 28318,
+          "evaluaciones": 28319,
+          "tiempo_s": 0.4240202999999383,
+          "costo": 64
+        },
+        {
+          "iteracion": 28323,
+          "evaluaciones": 28324,
+          "tiempo_s": 0.4240849000007074,
+          "costo": 63
+        },
+        {
+          "iteracion": 59676,
+          "evaluaciones": 59677,
+          "tiempo_s": 0.8045326999999816,
+          "costo": 62
+        },
+        {
+          "iteracion": 118098,
+          "evaluaciones": 118099,
+          "tiempo_s": 1.3619120000003022,
+          "costo": 60
+        },
+        {
+          "iteracion": 118102,
+          "evaluaciones": 118103,
+          "tiempo_s": 1.3619447999999466,
+          "costo": 59
+        },
+        {
+          "iteracion": 152089,
+          "evaluaciones": 152090,
+          "tiempo_s": 1.6540032000002611,
+          "costo": 58
+        },
+        {
+          "iteracion": 214989,
+          "evaluaciones": 214990,
+          "tiempo_s": 2.137256200000593,
+          "costo": 57
+        },
+        {
+          "iteracion": 229343,
+          "evaluaciones": 229344,
+          "tiempo_s": 2.2659536999999546,
+          "costo": 56
+        },
+        {
+          "iteracion": 232248,
+          "evaluaciones": 232249,
+          "tiempo_s": 2.28746350000074,
+          "costo": 55
+        },
+        {
+          "iteracion": 248773,
+          "evaluaciones": 248774,
+          "tiempo_s": 2.5260887000004004,
+          "costo": 53
+        },
+        {
+          "iteracion": 250814,
+          "evaluaciones": 250815,
+          "tiempo_s": 2.551245600000584,
+          "costo": 52
+        },
+        {
+          "iteracion": 274273,
+          "evaluaciones": 274274,
+          "tiempo_s": 2.817610200000672,
+          "costo": 51
+        },
+        {
+          "iteracion": 274281,
+          "evaluaciones": 274282,
+          "tiempo_s": 2.8176704000006794,
+          "costo": 50
+        },
+        {
+          "iteracion": 274298,
+          "evaluaciones": 274299,
+          "tiempo_s": 2.817818000000443,
+          "costo": 49
+        },
+        {
+          "iteracion": 274303,
+          "evaluaciones": 274304,
+          "tiempo_s": 2.817850299999918,
+          "costo": 48
+        },
+        {
+          "iteracion": 279795,
+          "evaluaciones": 279796,
+          "tiempo_s": 2.866925000000265,
+          "costo": 47
+        },
+        {
+          "iteracion": 279824,
+          "evaluaciones": 279825,
+          "tiempo_s": 2.867320800000016,
+          "costo": 46
+        },
+        {
+          "iteracion": 287861,
+          "evaluaciones": 287862,
+          "tiempo_s": 2.9464286000002176,
+          "costo": 44
+        },
+        {
+          "iteracion": 315887,
+          "evaluaciones": 315888,
+          "tiempo_s": 3.1687131000007867,
+          "costo": 43
+        },
+        {
+          "iteracion": 315929,
+          "evaluaciones": 315930,
+          "tiempo_s": 3.1690541000007215,
+          "costo": 42
+        },
+        {
+          "iteracion": 339894,
+          "evaluaciones": 339895,
+          "tiempo_s": 3.359835799999928,
+          "costo": 41
+        },
+        {
+          "iteracion": 339901,
+          "evaluaciones": 339902,
+          "tiempo_s": 3.3599331000004895,
+          "costo": 40
+        },
+        {
+          "iteracion": 339935,
+          "evaluaciones": 339936,
+          "tiempo_s": 3.3601556000003256,
+          "costo": 39
+        },
+        {
+          "iteracion": 340054,
+          "evaluaciones": 340055,
+          "tiempo_s": 3.36098740000034,
+          "costo": 38
+        },
+        {
+          "iteracion": 340079,
+          "evaluaciones": 340080,
+          "tiempo_s": 3.3611681000002136,
+          "costo": 37
+        },
+        {
+          "iteracion": 340196,
+          "evaluaciones": 340197,
+          "tiempo_s": 3.3620209000000614,
+          "costo": 36
+        },
+        {
+          "iteracion": 340223,
+          "evaluaciones": 340224,
+          "tiempo_s": 3.3622003999998924,
+          "costo": 35
+        },
+        {
+          "iteracion": 351322,
+          "evaluaciones": 351323,
+          "tiempo_s": 3.4560611000006247,
+          "costo": 34
+        },
+        {
+          "iteracion": 351370,
+          "evaluaciones": 351371,
+          "tiempo_s": 3.4565074000001914,
+          "costo": 33
+        },
+        {
+          "iteracion": 380451,
+          "evaluaciones": 380452,
+          "tiempo_s": 3.7002620000002935,
+          "costo": 32
+        },
+        {
+          "iteracion": 380987,
+          "evaluaciones": 380988,
+          "tiempo_s": 3.704088899999988,
+          "costo": 31
+        },
+        {
+          "iteracion": 381031,
+          "evaluaciones": 381032,
+          "tiempo_s": 3.704387900000256,
+          "costo": 30
+        },
+        {
+          "iteracion": 382427,
+          "evaluaciones": 382428,
+          "tiempo_s": 3.7177552000002834,
+          "costo": 29
+        },
+        {
+          "iteracion": 382562,
+          "evaluaciones": 382563,
+          "tiempo_s": 3.719400400000268,
+          "costo": 28
+        },
+        {
+          "iteracion": 382727,
+          "evaluaciones": 382728,
+          "tiempo_s": 3.7208297000006496,
+          "costo": 27
+        },
+        {
+          "iteracion": 382754,
+          "evaluaciones": 382755,
+          "tiempo_s": 3.721041600000717,
+          "costo": 26
+        },
+        {
+          "iteracion": 383020,
+          "evaluaciones": 383021,
+          "tiempo_s": 3.7229339000004984,
+          "costo": 25
+        },
+        {
+          "iteracion": 397730,
+          "evaluaciones": 397731,
+          "tiempo_s": 3.8365764000000127,
+          "costo": 24
+        },
+        {
+          "iteracion": 401526,
+          "evaluaciones": 401527,
+          "tiempo_s": 3.8727993000002243,
+          "costo": 23
+        },
+        {
+          "iteracion": 401733,
+          "evaluaciones": 401734,
+          "tiempo_s": 3.874917400000413,
+          "costo": 22
+        },
+        {
+          "iteracion": 409875,
+          "evaluaciones": 409876,
+          "tiempo_s": 3.941495699999905,
+          "costo": 21
+        },
+        {
+          "iteracion": 413391,
+          "evaluaciones": 413392,
+          "tiempo_s": 3.9663561000006666,
+          "costo": 20
+        },
+        {
+          "iteracion": 413486,
+          "evaluaciones": 413487,
+          "tiempo_s": 3.967006100000617,
+          "costo": 19
+        },
+        {
+          "iteracion": 413974,
+          "evaluaciones": 413975,
+          "tiempo_s": 3.970370600000024,
+          "costo": 17
+        },
+        {
+          "iteracion": 443421,
+          "evaluaciones": 443422,
+          "tiempo_s": 4.19718980000016,
+          "costo": 16
+        },
+        {
+          "iteracion": 443471,
+          "evaluaciones": 443472,
+          "tiempo_s": 4.197570000000269,
+          "costo": 15
+        },
+        {
+          "iteracion": 463835,
+          "evaluaciones": 463836,
+          "tiempo_s": 4.353558800000428,
+          "costo": 14
+        },
+        {
+          "iteracion": 463927,
+          "evaluaciones": 463928,
+          "tiempo_s": 4.354484100000263,
+          "costo": 13
+        },
+        {
+          "iteracion": 464366,
+          "evaluaciones": 464367,
+          "tiempo_s": 4.358895500000472,
+          "costo": 12
+        },
+        {
+          "iteracion": 469621,
+          "evaluaciones": 469622,
+          "tiempo_s": 4.4020329000004494,
+          "costo": 11
+        },
+        {
+          "iteracion": 469780,
+          "evaluaciones": 469781,
+          "tiempo_s": 4.403183600000375,
+          "costo": 10
+        },
+        {
+          "iteracion": 469831,
+          "evaluaciones": 469832,
+          "tiempo_s": 4.403570500000569,
+          "costo": 9
+        },
+        {
+          "iteracion": 470469,
+          "evaluaciones": 470470,
+          "tiempo_s": 4.40845520000039,
+          "costo": 8
+        },
+        {
+          "iteracion": 472546,
+          "evaluaciones": 472547,
+          "tiempo_s": 4.423851200000172,
+          "costo": 7
+        },
+        {
+          "iteracion": 474019,
+          "evaluaciones": 474020,
+          "tiempo_s": 4.434449400000631,
+          "costo": 6
+        },
+        {
+          "iteracion": 497620,
+          "evaluaciones": 497621,
+          "tiempo_s": 4.625193500000023,
+          "costo": 5
+        },
+        {
+          "iteracion": 500389,
+          "evaluaciones": 500390,
+          "tiempo_s": 4.6451418000006015,
+          "costo": 4
+        },
+        {
+          "iteracion": 501444,
+          "evaluaciones": 501445,
+          "tiempo_s": 4.652405100000578,
+          "costo": 3
+        },
+        {
+          "iteracion": 501892,
+          "evaluaciones": 501893,
+          "tiempo_s": 4.655490200000713,
+          "costo": 2
+        },
+        {
+          "iteracion": 506038,
+          "evaluaciones": 506039,
+          "tiempo_s": 4.684526200000619,
+          "costo": 1
+        },
+        {
+          "iteracion": 1763406,
+          "evaluaciones": 1763407,
+          "tiempo_s": 20.000010499999917,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s4",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 4,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1931854,
+      "evaluaciones": 1931855,
+      "tiempo_s": 20.000015800000256,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        37,
+        33,
+        75,
+        49,
+        63,
+        36,
+        71,
+        73,
+        23,
+        20,
+        7,
+        69,
+        48,
+        42,
+        38,
+        17,
+        28,
+        18,
+        43,
+        47,
+        34,
+        41,
+        1,
+        10,
+        67,
+        22,
+        72,
+        74,
+        14,
+        0,
+        2,
+        12,
+        24,
+        32,
+        11,
+        61,
+        77,
+        54,
+        62,
+        50,
+        25,
+        46,
+        19,
+        57,
+        29,
+        45,
+        3,
+        55,
+        56,
+        40,
+        30,
+        51,
+        8,
+        52,
+        70,
+        64,
+        15,
+        60,
+        39,
+        5,
+        58,
+        68,
+        65,
+        53,
+        44,
+        26,
+        59,
+        76,
+        16,
+        66,
+        9,
+        21,
+        13,
+        35,
+        4,
+        27,
+        6,
+        31
+      ],
+      "ruta_base1": [
+        38,
+        34,
+        76,
+        50,
+        64,
+        37,
+        72,
+        74,
+        24,
+        21,
+        8,
+        70,
+        49,
+        43,
+        39,
+        18,
+        29,
+        19,
+        44,
+        48,
+        35,
+        42,
+        2,
+        11,
+        68,
+        23,
+        73,
+        75,
+        15,
+        1,
+        3,
+        13,
+        25,
+        33,
+        12,
+        62,
+        78,
+        55,
+        63,
+        51,
+        26,
+        47,
+        20,
+        58,
+        30,
+        46,
+        4,
+        56,
+        57,
+        41,
+        31,
+        52,
+        9,
+        53,
+        71,
+        65,
+        16,
+        61,
+        40,
+        6,
+        59,
+        69,
+        66,
+        54,
+        45,
+        27,
+        60,
+        77,
+        17,
+        67,
+        10,
+        22,
+        14,
+        36,
+        5,
+        28,
+        7,
+        32
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00013220000073488336,
+          "costo": 74
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 4,
+          "tiempo_s": 0.00019729999985429458,
+          "costo": 73
+        },
+        {
+          "iteracion": 11,
+          "evaluaciones": 12,
+          "tiempo_s": 0.0002939000005426351,
+          "costo": 72
+        },
+        {
+          "iteracion": 24,
+          "evaluaciones": 25,
+          "tiempo_s": 0.0004560000006677001,
+          "costo": 71
+        },
+        {
+          "iteracion": 28,
+          "evaluaciones": 29,
+          "tiempo_s": 0.0004951000000801287,
+          "costo": 70
+        },
+        {
+          "iteracion": 40,
+          "evaluaciones": 41,
+          "tiempo_s": 0.0006965000002310262,
+          "costo": 69
+        },
+        {
+          "iteracion": 49,
+          "evaluaciones": 50,
+          "tiempo_s": 0.0008317000001625274,
+          "costo": 68
+        },
+        {
+          "iteracion": 301,
+          "evaluaciones": 302,
+          "tiempo_s": 0.004228800000419142,
+          "costo": 67
+        },
+        {
+          "iteracion": 5511,
+          "evaluaciones": 5512,
+          "tiempo_s": 0.05441240000072867,
+          "costo": 66
+        },
+        {
+          "iteracion": 5519,
+          "evaluaciones": 5520,
+          "tiempo_s": 0.054490200000145705,
+          "costo": 64
+        },
+        {
+          "iteracion": 10841,
+          "evaluaciones": 10842,
+          "tiempo_s": 0.09945060000063677,
+          "costo": 63
+        },
+        {
+          "iteracion": 10857,
+          "evaluaciones": 10858,
+          "tiempo_s": 0.09974000000056549,
+          "costo": 62
+        },
+        {
+          "iteracion": 10858,
+          "evaluaciones": 10859,
+          "tiempo_s": 0.09976200000073732,
+          "costo": 60
+        },
+        {
+          "iteracion": 145296,
+          "evaluaciones": 145297,
+          "tiempo_s": 1.3385996000006344,
+          "costo": 59
+        },
+        {
+          "iteracion": 145298,
+          "evaluaciones": 145299,
+          "tiempo_s": 1.3386264999999185,
+          "costo": 58
+        },
+        {
+          "iteracion": 177064,
+          "evaluaciones": 177065,
+          "tiempo_s": 1.6103965000002063,
+          "costo": 57
+        },
+        {
+          "iteracion": 188124,
+          "evaluaciones": 188125,
+          "tiempo_s": 1.7110757999998896,
+          "costo": 56
+        },
+        {
+          "iteracion": 188734,
+          "evaluaciones": 188735,
+          "tiempo_s": 1.7178429000005053,
+          "costo": 55
+        },
+        {
+          "iteracion": 188735,
+          "evaluaciones": 188736,
+          "tiempo_s": 1.7178530999999566,
+          "costo": 54
+        },
+        {
+          "iteracion": 252317,
+          "evaluaciones": 252318,
+          "tiempo_s": 2.2511561000001166,
+          "costo": 53
+        },
+        {
+          "iteracion": 252959,
+          "evaluaciones": 252960,
+          "tiempo_s": 2.2559170000004087,
+          "costo": 52
+        },
+        {
+          "iteracion": 276815,
+          "evaluaciones": 276816,
+          "tiempo_s": 2.447508199999902,
+          "costo": 51
+        },
+        {
+          "iteracion": 286552,
+          "evaluaciones": 286553,
+          "tiempo_s": 2.5326468000002933,
+          "costo": 50
+        },
+        {
+          "iteracion": 288080,
+          "evaluaciones": 288081,
+          "tiempo_s": 2.548258600000736,
+          "costo": 49
+        },
+        {
+          "iteracion": 289443,
+          "evaluaciones": 289444,
+          "tiempo_s": 2.5622133000006215,
+          "costo": 48
+        },
+        {
+          "iteracion": 289448,
+          "evaluaciones": 289449,
+          "tiempo_s": 2.562271100000544,
+          "costo": 47
+        },
+        {
+          "iteracion": 289474,
+          "evaluaciones": 289475,
+          "tiempo_s": 2.56255340000007,
+          "costo": 46
+        },
+        {
+          "iteracion": 302387,
+          "evaluaciones": 302388,
+          "tiempo_s": 2.678705400000581,
+          "costo": 45
+        },
+        {
+          "iteracion": 312013,
+          "evaluaciones": 312014,
+          "tiempo_s": 2.7626907000003484,
+          "costo": 44
+        },
+        {
+          "iteracion": 312110,
+          "evaluaciones": 312111,
+          "tiempo_s": 2.763421300000118,
+          "costo": 43
+        },
+        {
+          "iteracion": 325072,
+          "evaluaciones": 325073,
+          "tiempo_s": 2.900684000000183,
+          "costo": 42
+        },
+        {
+          "iteracion": 331322,
+          "evaluaciones": 331323,
+          "tiempo_s": 2.9660194000007323,
+          "costo": 41
+        },
+        {
+          "iteracion": 331375,
+          "evaluaciones": 331376,
+          "tiempo_s": 2.96647750000011,
+          "costo": 40
+        },
+        {
+          "iteracion": 331814,
+          "evaluaciones": 331815,
+          "tiempo_s": 2.9700931000006676,
+          "costo": 39
+        },
+        {
+          "iteracion": 335338,
+          "evaluaciones": 335339,
+          "tiempo_s": 3.014888400000018,
+          "costo": 38
+        },
+        {
+          "iteracion": 335577,
+          "evaluaciones": 335578,
+          "tiempo_s": 3.0172419999998965,
+          "costo": 37
+        },
+        {
+          "iteracion": 359070,
+          "evaluaciones": 359071,
+          "tiempo_s": 3.2641223000000537,
+          "costo": 36
+        },
+        {
+          "iteracion": 359446,
+          "evaluaciones": 359447,
+          "tiempo_s": 3.2670218000002933,
+          "costo": 35
+        },
+        {
+          "iteracion": 360557,
+          "evaluaciones": 360558,
+          "tiempo_s": 3.275413700000172,
+          "costo": 34
+        },
+        {
+          "iteracion": 365554,
+          "evaluaciones": 365555,
+          "tiempo_s": 3.3126379000004817,
+          "costo": 33
+        },
+        {
+          "iteracion": 365807,
+          "evaluaciones": 365808,
+          "tiempo_s": 3.314470799999981,
+          "costo": 32
+        },
+        {
+          "iteracion": 377193,
+          "evaluaciones": 377194,
+          "tiempo_s": 3.4199155000005703,
+          "costo": 31
+        },
+        {
+          "iteracion": 381352,
+          "evaluaciones": 381353,
+          "tiempo_s": 3.469633700000486,
+          "costo": 30
+        },
+        {
+          "iteracion": 382234,
+          "evaluaciones": 382235,
+          "tiempo_s": 3.478041100000155,
+          "costo": 29
+        },
+        {
+          "iteracion": 397312,
+          "evaluaciones": 397313,
+          "tiempo_s": 3.6203473000005033,
+          "costo": 28
+        },
+        {
+          "iteracion": 397681,
+          "evaluaciones": 397682,
+          "tiempo_s": 3.623102999999901,
+          "costo": 27
+        },
+        {
+          "iteracion": 397691,
+          "evaluaciones": 397692,
+          "tiempo_s": 3.6232116000001042,
+          "costo": 26
+        },
+        {
+          "iteracion": 401644,
+          "evaluaciones": 401645,
+          "tiempo_s": 3.658630599999924,
+          "costo": 24
+        },
+        {
+          "iteracion": 401824,
+          "evaluaciones": 401825,
+          "tiempo_s": 3.6599400000004607,
+          "costo": 23
+        },
+        {
+          "iteracion": 409492,
+          "evaluaciones": 409493,
+          "tiempo_s": 3.720305000000735,
+          "costo": 22
+        },
+        {
+          "iteracion": 409878,
+          "evaluaciones": 409879,
+          "tiempo_s": 3.7230915999998615,
+          "costo": 21
+        },
+        {
+          "iteracion": 410028,
+          "evaluaciones": 410029,
+          "tiempo_s": 3.7241518999999244,
+          "costo": 20
+        },
+        {
+          "iteracion": 414792,
+          "evaluaciones": 414793,
+          "tiempo_s": 3.7674204000004465,
+          "costo": 19
+        },
+        {
+          "iteracion": 415758,
+          "evaluaciones": 415759,
+          "tiempo_s": 3.776713799999925,
+          "costo": 18
+        },
+        {
+          "iteracion": 415936,
+          "evaluaciones": 415937,
+          "tiempo_s": 3.7781657000005,
+          "costo": 17
+        },
+        {
+          "iteracion": 416989,
+          "evaluaciones": 416990,
+          "tiempo_s": 3.786200800000188,
+          "costo": 16
+        },
+        {
+          "iteracion": 417092,
+          "evaluaciones": 417093,
+          "tiempo_s": 3.787013200000729,
+          "costo": 15
+        },
+        {
+          "iteracion": 417139,
+          "evaluaciones": 417140,
+          "tiempo_s": 3.7873657000000094,
+          "costo": 14
+        },
+        {
+          "iteracion": 428546,
+          "evaluaciones": 428547,
+          "tiempo_s": 3.891427100000328,
+          "costo": 13
+        },
+        {
+          "iteracion": 454344,
+          "evaluaciones": 454345,
+          "tiempo_s": 4.094197100000201,
+          "costo": 12
+        },
+        {
+          "iteracion": 456321,
+          "evaluaciones": 456322,
+          "tiempo_s": 4.112578100000064,
+          "costo": 11
+        },
+        {
+          "iteracion": 457278,
+          "evaluaciones": 457279,
+          "tiempo_s": 4.122441200000139,
+          "costo": 10
+        },
+        {
+          "iteracion": 457821,
+          "evaluaciones": 457822,
+          "tiempo_s": 4.127407700000731,
+          "costo": 9
+        },
+        {
+          "iteracion": 460985,
+          "evaluaciones": 460986,
+          "tiempo_s": 4.149873500000467,
+          "costo": 8
+        },
+        {
+          "iteracion": 461330,
+          "evaluaciones": 461331,
+          "tiempo_s": 4.152500300000611,
+          "costo": 7
+        },
+        {
+          "iteracion": 461757,
+          "evaluaciones": 461758,
+          "tiempo_s": 4.155706700000337,
+          "costo": 6
+        },
+        {
+          "iteracion": 466693,
+          "evaluaciones": 466694,
+          "tiempo_s": 4.1947727000006125,
+          "costo": 5
+        },
+        {
+          "iteracion": 502384,
+          "evaluaciones": 502385,
+          "tiempo_s": 4.488290300000699,
+          "costo": 4
+        },
+        {
+          "iteracion": 553258,
+          "evaluaciones": 553259,
+          "tiempo_s": 4.929468600000291,
+          "costo": 3
+        },
+        {
+          "iteracion": 577458,
+          "evaluaciones": 577459,
+          "tiempo_s": 5.126708800000415,
+          "costo": 2
+        },
+        {
+          "iteracion": 672025,
+          "evaluaciones": 672026,
+          "tiempo_s": 5.938425400000597,
+          "costo": 1
+        },
+        {
+          "iteracion": 1931854,
+          "evaluaciones": 1931855,
+          "tiempo_s": 20.000015800000256,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s5",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 5,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1701594,
+      "evaluaciones": 1701595,
+      "tiempo_s": 20.000011900000572,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        35,
+        31,
+        59,
+        9,
+        66,
+        33,
+        37,
+        21,
+        13,
+        43,
+        18,
+        7,
+        69,
+        1,
+        10,
+        42,
+        48,
+        28,
+        17,
+        38,
+        22,
+        67,
+        3,
+        55,
+        56,
+        46,
+        19,
+        57,
+        29,
+        45,
+        72,
+        74,
+        14,
+        0,
+        2,
+        25,
+        50,
+        40,
+        30,
+        54,
+        62,
+        12,
+        24,
+        77,
+        61,
+        51,
+        8,
+        5,
+        39,
+        70,
+        52,
+        11,
+        32,
+        64,
+        15,
+        60,
+        68,
+        58,
+        44,
+        26,
+        71,
+        73,
+        53,
+        65,
+        20,
+        23,
+        63,
+        36,
+        76,
+        16,
+        49,
+        75,
+        6,
+        27,
+        41,
+        34,
+        47,
+        4
+      ],
+      "ruta_base1": [
+        36,
+        32,
+        60,
+        10,
+        67,
+        34,
+        38,
+        22,
+        14,
+        44,
+        19,
+        8,
+        70,
+        2,
+        11,
+        43,
+        49,
+        29,
+        18,
+        39,
+        23,
+        68,
+        4,
+        56,
+        57,
+        47,
+        20,
+        58,
+        30,
+        46,
+        73,
+        75,
+        15,
+        1,
+        3,
+        26,
+        51,
+        41,
+        31,
+        55,
+        63,
+        13,
+        25,
+        78,
+        62,
+        52,
+        9,
+        6,
+        40,
+        71,
+        53,
+        12,
+        33,
+        65,
+        16,
+        61,
+        69,
+        59,
+        45,
+        27,
+        72,
+        74,
+        54,
+        66,
+        21,
+        24,
+        64,
+        37,
+        77,
+        17,
+        50,
+        76,
+        7,
+        28,
+        42,
+        35,
+        48,
+        5
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 5
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00016120000054797856,
+          "costo": 75
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 10,
+          "tiempo_s": 0.0003493000003800262,
+          "costo": 74
+        },
+        {
+          "iteracion": 93,
+          "evaluaciones": 94,
+          "tiempo_s": 0.0013825000005454058,
+          "costo": 73
+        },
+        {
+          "iteracion": 97,
+          "evaluaciones": 98,
+          "tiempo_s": 0.0014313000001493492,
+          "costo": 72
+        },
+        {
+          "iteracion": 136,
+          "evaluaciones": 137,
+          "tiempo_s": 0.001964300000508956,
+          "costo": 71
+        },
+        {
+          "iteracion": 523,
+          "evaluaciones": 524,
+          "tiempo_s": 0.006996000000071945,
+          "costo": 70
+        },
+        {
+          "iteracion": 534,
+          "evaluaciones": 535,
+          "tiempo_s": 0.007137600000532984,
+          "costo": 69
+        },
+        {
+          "iteracion": 536,
+          "evaluaciones": 537,
+          "tiempo_s": 0.007168100000853883,
+          "costo": 68
+        },
+        {
+          "iteracion": 1079,
+          "evaluaciones": 1080,
+          "tiempo_s": 0.0141247999999905,
+          "costo": 67
+        },
+        {
+          "iteracion": 1080,
+          "evaluaciones": 1081,
+          "tiempo_s": 0.01413830000001326,
+          "costo": 66
+        },
+        {
+          "iteracion": 4411,
+          "evaluaciones": 4412,
+          "tiempo_s": 0.06487560000005033,
+          "costo": 65
+        },
+        {
+          "iteracion": 4422,
+          "evaluaciones": 4423,
+          "tiempo_s": 0.0650433000000703,
+          "costo": 64
+        },
+        {
+          "iteracion": 70269,
+          "evaluaciones": 70270,
+          "tiempo_s": 1.0286407000003237,
+          "costo": 63
+        },
+        {
+          "iteracion": 84068,
+          "evaluaciones": 84069,
+          "tiempo_s": 1.274653300000864,
+          "costo": 62
+        },
+        {
+          "iteracion": 96106,
+          "evaluaciones": 96107,
+          "tiempo_s": 1.4749590999999782,
+          "costo": 61
+        },
+        {
+          "iteracion": 96114,
+          "evaluaciones": 96115,
+          "tiempo_s": 1.475093700000798,
+          "costo": 60
+        },
+        {
+          "iteracion": 164413,
+          "evaluaciones": 164414,
+          "tiempo_s": 2.552357900000061,
+          "costo": 59
+        },
+        {
+          "iteracion": 170034,
+          "evaluaciones": 170035,
+          "tiempo_s": 2.6388003000001845,
+          "costo": 58
+        },
+        {
+          "iteracion": 170049,
+          "evaluaciones": 170050,
+          "tiempo_s": 2.639000400000441,
+          "costo": 57
+        },
+        {
+          "iteracion": 205742,
+          "evaluaciones": 205743,
+          "tiempo_s": 3.1641160000008313,
+          "costo": 56
+        },
+        {
+          "iteracion": 205759,
+          "evaluaciones": 205760,
+          "tiempo_s": 3.164326400000391,
+          "costo": 55
+        },
+        {
+          "iteracion": 238577,
+          "evaluaciones": 238578,
+          "tiempo_s": 3.5625095000004876,
+          "costo": 54
+        },
+        {
+          "iteracion": 239722,
+          "evaluaciones": 239723,
+          "tiempo_s": 3.571753600000193,
+          "costo": 53
+        },
+        {
+          "iteracion": 239764,
+          "evaluaciones": 239765,
+          "tiempo_s": 3.5720852000004015,
+          "costo": 52
+        },
+        {
+          "iteracion": 256899,
+          "evaluaciones": 256900,
+          "tiempo_s": 3.7077234000007593,
+          "costo": 51
+        },
+        {
+          "iteracion": 281806,
+          "evaluaciones": 281807,
+          "tiempo_s": 3.9121783000000505,
+          "costo": 50
+        },
+        {
+          "iteracion": 289991,
+          "evaluaciones": 289992,
+          "tiempo_s": 3.978362500000003,
+          "costo": 49
+        },
+        {
+          "iteracion": 289998,
+          "evaluaciones": 289999,
+          "tiempo_s": 3.978449300000648,
+          "costo": 48
+        },
+        {
+          "iteracion": 290001,
+          "evaluaciones": 290002,
+          "tiempo_s": 3.9784833000003346,
+          "costo": 47
+        },
+        {
+          "iteracion": 290008,
+          "evaluaciones": 290009,
+          "tiempo_s": 3.9785619000003862,
+          "costo": 46
+        },
+        {
+          "iteracion": 294590,
+          "evaluaciones": 294591,
+          "tiempo_s": 4.029498400000193,
+          "costo": 45
+        },
+        {
+          "iteracion": 305105,
+          "evaluaciones": 305106,
+          "tiempo_s": 4.140969300000506,
+          "costo": 44
+        },
+        {
+          "iteracion": 319232,
+          "evaluaciones": 319233,
+          "tiempo_s": 4.259860000000117,
+          "costo": 43
+        },
+        {
+          "iteracion": 328109,
+          "evaluaciones": 328110,
+          "tiempo_s": 4.324218600000677,
+          "costo": 42
+        },
+        {
+          "iteracion": 328111,
+          "evaluaciones": 328112,
+          "tiempo_s": 4.324241100000108,
+          "costo": 41
+        },
+        {
+          "iteracion": 345662,
+          "evaluaciones": 345663,
+          "tiempo_s": 4.457930600000509,
+          "costo": 40
+        },
+        {
+          "iteracion": 345809,
+          "evaluaciones": 345810,
+          "tiempo_s": 4.458990100000847,
+          "costo": 39
+        },
+        {
+          "iteracion": 345848,
+          "evaluaciones": 345849,
+          "tiempo_s": 4.459248800000751,
+          "costo": 38
+        },
+        {
+          "iteracion": 345896,
+          "evaluaciones": 345897,
+          "tiempo_s": 4.459602200000518,
+          "costo": 37
+        },
+        {
+          "iteracion": 348588,
+          "evaluaciones": 348589,
+          "tiempo_s": 4.489691900000253,
+          "costo": 36
+        },
+        {
+          "iteracion": 348611,
+          "evaluaciones": 348612,
+          "tiempo_s": 4.489871500000845,
+          "costo": 35
+        },
+        {
+          "iteracion": 361184,
+          "evaluaciones": 361185,
+          "tiempo_s": 4.61219280000023,
+          "costo": 34
+        },
+        {
+          "iteracion": 361197,
+          "evaluaciones": 361198,
+          "tiempo_s": 4.612342200000057,
+          "costo": 33
+        },
+        {
+          "iteracion": 361248,
+          "evaluaciones": 361249,
+          "tiempo_s": 4.612972300000365,
+          "costo": 32
+        },
+        {
+          "iteracion": 375517,
+          "evaluaciones": 375518,
+          "tiempo_s": 4.747701400000551,
+          "costo": 31
+        },
+        {
+          "iteracion": 376651,
+          "evaluaciones": 376652,
+          "tiempo_s": 4.7592834000006405,
+          "costo": 30
+        },
+        {
+          "iteracion": 376869,
+          "evaluaciones": 376870,
+          "tiempo_s": 4.760941900000034,
+          "costo": 29
+        },
+        {
+          "iteracion": 387786,
+          "evaluaciones": 387787,
+          "tiempo_s": 4.8440495000004375,
+          "costo": 28
+        },
+        {
+          "iteracion": 387961,
+          "evaluaciones": 387962,
+          "tiempo_s": 4.8452978000004805,
+          "costo": 27
+        },
+        {
+          "iteracion": 387977,
+          "evaluaciones": 387978,
+          "tiempo_s": 4.845418400000199,
+          "costo": 26
+        },
+        {
+          "iteracion": 387990,
+          "evaluaciones": 387991,
+          "tiempo_s": 4.845515400000295,
+          "costo": 25
+        },
+        {
+          "iteracion": 388064,
+          "evaluaciones": 388065,
+          "tiempo_s": 4.846054300000105,
+          "costo": 24
+        },
+        {
+          "iteracion": 388196,
+          "evaluaciones": 388197,
+          "tiempo_s": 4.846952800000508,
+          "costo": 23
+        },
+        {
+          "iteracion": 390278,
+          "evaluaciones": 390279,
+          "tiempo_s": 4.861554900000556,
+          "costo": 22
+        },
+        {
+          "iteracion": 390336,
+          "evaluaciones": 390337,
+          "tiempo_s": 4.861968000000161,
+          "costo": 20
+        },
+        {
+          "iteracion": 390337,
+          "evaluaciones": 390338,
+          "tiempo_s": 4.861975700000585,
+          "costo": 19
+        },
+        {
+          "iteracion": 414473,
+          "evaluaciones": 414474,
+          "tiempo_s": 5.03739620000033,
+          "costo": 18
+        },
+        {
+          "iteracion": 424335,
+          "evaluaciones": 424336,
+          "tiempo_s": 5.114175600000635,
+          "costo": 16
+        },
+        {
+          "iteracion": 424851,
+          "evaluaciones": 424852,
+          "tiempo_s": 5.1178624000003765,
+          "costo": 15
+        },
+        {
+          "iteracion": 437477,
+          "evaluaciones": 437478,
+          "tiempo_s": 5.206676000000698,
+          "costo": 14
+        },
+        {
+          "iteracion": 441492,
+          "evaluaciones": 441493,
+          "tiempo_s": 5.247832400000334,
+          "costo": 13
+        },
+        {
+          "iteracion": 467445,
+          "evaluaciones": 467446,
+          "tiempo_s": 5.518132000000151,
+          "costo": 12
+        },
+        {
+          "iteracion": 467475,
+          "evaluaciones": 467476,
+          "tiempo_s": 5.5185977000001,
+          "costo": 11
+        },
+        {
+          "iteracion": 467541,
+          "evaluaciones": 467542,
+          "tiempo_s": 5.519476400000713,
+          "costo": 10
+        },
+        {
+          "iteracion": 474339,
+          "evaluaciones": 474340,
+          "tiempo_s": 5.632149100000788,
+          "costo": 9
+        },
+        {
+          "iteracion": 476419,
+          "evaluaciones": 476420,
+          "tiempo_s": 5.661828900000728,
+          "costo": 8
+        },
+        {
+          "iteracion": 481484,
+          "evaluaciones": 481485,
+          "tiempo_s": 5.724237600000379,
+          "costo": 7
+        },
+        {
+          "iteracion": 483051,
+          "evaluaciones": 483052,
+          "tiempo_s": 5.743082900000445,
+          "costo": 6
+        },
+        {
+          "iteracion": 515289,
+          "evaluaciones": 515290,
+          "tiempo_s": 6.158088900000621,
+          "costo": 5
+        },
+        {
+          "iteracion": 520165,
+          "evaluaciones": 520166,
+          "tiempo_s": 6.217314100000294,
+          "costo": 4
+        },
+        {
+          "iteracion": 535823,
+          "evaluaciones": 535824,
+          "tiempo_s": 6.405854600000566,
+          "costo": 3
+        },
+        {
+          "iteracion": 544442,
+          "evaluaciones": 544443,
+          "tiempo_s": 6.5097593000000415,
+          "costo": 2
+        },
+        {
+          "iteracion": 768846,
+          "evaluaciones": 768847,
+          "tiempo_s": 9.256979200000387,
+          "costo": 1
+        },
+        {
+          "iteracion": 1701594,
+          "evaluaciones": 1701595,
+          "tiempo_s": 20.000011900000572,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s6",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 6,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1788923,
+      "evaluaciones": 1788924,
+      "tiempo_s": 20.00002140000015,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        0,
+        14,
+        29,
+        57,
+        19,
+        46,
+        25,
+        50,
+        62,
+        54,
+        77,
+        61,
+        51,
+        30,
+        40,
+        56,
+        55,
+        3,
+        45,
+        72,
+        74,
+        17,
+        38,
+        22,
+        67,
+        10,
+        42,
+        48,
+        28,
+        18,
+        43,
+        47,
+        34,
+        7,
+        69,
+        1,
+        41,
+        27,
+        4,
+        35,
+        13,
+        21,
+        9,
+        66,
+        33,
+        37,
+        31,
+        6,
+        75,
+        16,
+        49,
+        63,
+        23,
+        73,
+        71,
+        36,
+        76,
+        59,
+        26,
+        44,
+        53,
+        65,
+        20,
+        15,
+        64,
+        70,
+        39,
+        60,
+        68,
+        58,
+        5,
+        8,
+        52,
+        11,
+        32,
+        24,
+        12,
+        2
+      ],
+      "ruta_base1": [
+        1,
+        15,
+        30,
+        58,
+        20,
+        47,
+        26,
+        51,
+        63,
+        55,
+        78,
+        62,
+        52,
+        31,
+        41,
+        57,
+        56,
+        4,
+        46,
+        73,
+        75,
+        18,
+        39,
+        23,
+        68,
+        11,
+        43,
+        49,
+        29,
+        19,
+        44,
+        48,
+        35,
+        8,
+        70,
+        2,
+        42,
+        28,
+        5,
+        36,
+        14,
+        22,
+        10,
+        67,
+        34,
+        38,
+        32,
+        7,
+        76,
+        17,
+        50,
+        64,
+        24,
+        74,
+        72,
+        37,
+        77,
+        60,
+        27,
+        45,
+        54,
+        66,
+        21,
+        16,
+        65,
+        71,
+        40,
+        61,
+        69,
+        59,
+        6,
+        9,
+        53,
+        12,
+        33,
+        25,
+        13,
+        3
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 6
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0002162000000680564,
+          "costo": 76
+        },
+        {
+          "iteracion": 5,
+          "evaluaciones": 6,
+          "tiempo_s": 0.0004090000002179295,
+          "costo": 74
+        },
+        {
+          "iteracion": 15,
+          "evaluaciones": 16,
+          "tiempo_s": 0.0006008000000292668,
+          "costo": 73
+        },
+        {
+          "iteracion": 118,
+          "evaluaciones": 119,
+          "tiempo_s": 0.0019898999998986255,
+          "costo": 71
+        },
+        {
+          "iteracion": 172,
+          "evaluaciones": 173,
+          "tiempo_s": 0.002399699999841687,
+          "costo": 70
+        },
+        {
+          "iteracion": 180,
+          "evaluaciones": 181,
+          "tiempo_s": 0.002458199999637145,
+          "costo": 69
+        },
+        {
+          "iteracion": 1578,
+          "evaluaciones": 1579,
+          "tiempo_s": 0.015353199999481149,
+          "costo": 68
+        },
+        {
+          "iteracion": 4349,
+          "evaluaciones": 4350,
+          "tiempo_s": 0.04507629999989149,
+          "costo": 67
+        },
+        {
+          "iteracion": 4796,
+          "evaluaciones": 4797,
+          "tiempo_s": 0.04843700000037643,
+          "costo": 66
+        },
+        {
+          "iteracion": 4802,
+          "evaluaciones": 4803,
+          "tiempo_s": 0.04848390000006475,
+          "costo": 65
+        },
+        {
+          "iteracion": 4875,
+          "evaluaciones": 4876,
+          "tiempo_s": 0.04903180000019347,
+          "costo": 64
+        },
+        {
+          "iteracion": 55671,
+          "evaluaciones": 55672,
+          "tiempo_s": 0.477097899999535,
+          "costo": 63
+        },
+        {
+          "iteracion": 61302,
+          "evaluaciones": 61303,
+          "tiempo_s": 0.5272836000003736,
+          "costo": 62
+        },
+        {
+          "iteracion": 123699,
+          "evaluaciones": 123700,
+          "tiempo_s": 1.2850953999995909,
+          "costo": 61
+        },
+        {
+          "iteracion": 168961,
+          "evaluaciones": 168962,
+          "tiempo_s": 1.66350760000023,
+          "costo": 60
+        },
+        {
+          "iteracion": 170367,
+          "evaluaciones": 170368,
+          "tiempo_s": 1.6743059999998877,
+          "costo": 58
+        },
+        {
+          "iteracion": 205994,
+          "evaluaciones": 205995,
+          "tiempo_s": 1.9971291000001656,
+          "costo": 57
+        },
+        {
+          "iteracion": 206006,
+          "evaluaciones": 206007,
+          "tiempo_s": 1.9972339999994801,
+          "costo": 56
+        },
+        {
+          "iteracion": 206046,
+          "evaluaciones": 206047,
+          "tiempo_s": 1.9975250999996206,
+          "costo": 55
+        },
+        {
+          "iteracion": 206071,
+          "evaluaciones": 206072,
+          "tiempo_s": 1.99771039999996,
+          "costo": 54
+        },
+        {
+          "iteracion": 224833,
+          "evaluaciones": 224834,
+          "tiempo_s": 2.1679175999997824,
+          "costo": 53
+        },
+        {
+          "iteracion": 224846,
+          "evaluaciones": 224847,
+          "tiempo_s": 2.168018000000302,
+          "costo": 52
+        },
+        {
+          "iteracion": 235797,
+          "evaluaciones": 235798,
+          "tiempo_s": 2.2642290000003413,
+          "costo": 51
+        },
+        {
+          "iteracion": 254794,
+          "evaluaciones": 254795,
+          "tiempo_s": 2.4288931000000957,
+          "costo": 50
+        },
+        {
+          "iteracion": 260450,
+          "evaluaciones": 260451,
+          "tiempo_s": 2.4739282999998977,
+          "costo": 49
+        },
+        {
+          "iteracion": 275878,
+          "evaluaciones": 275879,
+          "tiempo_s": 2.5989880999995876,
+          "costo": 48
+        },
+        {
+          "iteracion": 275912,
+          "evaluaciones": 275913,
+          "tiempo_s": 2.599247099999957,
+          "costo": 47
+        },
+        {
+          "iteracion": 275914,
+          "evaluaciones": 275915,
+          "tiempo_s": 2.5992631999997684,
+          "costo": 46
+        },
+        {
+          "iteracion": 275923,
+          "evaluaciones": 275924,
+          "tiempo_s": 2.5993310000003476,
+          "costo": 45
+        },
+        {
+          "iteracion": 311320,
+          "evaluaciones": 311321,
+          "tiempo_s": 2.909964200000104,
+          "costo": 44
+        },
+        {
+          "iteracion": 322282,
+          "evaluaciones": 322283,
+          "tiempo_s": 3.0100892999998905,
+          "costo": 43
+        },
+        {
+          "iteracion": 322288,
+          "evaluaciones": 322289,
+          "tiempo_s": 3.0101290000002336,
+          "costo": 42
+        },
+        {
+          "iteracion": 354151,
+          "evaluaciones": 354152,
+          "tiempo_s": 3.2641640000001644,
+          "costo": 41
+        },
+        {
+          "iteracion": 354158,
+          "evaluaciones": 354159,
+          "tiempo_s": 3.2642180000002554,
+          "costo": 40
+        },
+        {
+          "iteracion": 354400,
+          "evaluaciones": 354401,
+          "tiempo_s": 3.266001099999812,
+          "costo": 39
+        },
+        {
+          "iteracion": 354401,
+          "evaluaciones": 354402,
+          "tiempo_s": 3.266011200000321,
+          "costo": 38
+        },
+        {
+          "iteracion": 354455,
+          "evaluaciones": 354456,
+          "tiempo_s": 3.2664285000000746,
+          "costo": 37
+        },
+        {
+          "iteracion": 354490,
+          "evaluaciones": 354491,
+          "tiempo_s": 3.2666870000002746,
+          "costo": 36
+        },
+        {
+          "iteracion": 354547,
+          "evaluaciones": 354548,
+          "tiempo_s": 3.26710600000024,
+          "costo": 35
+        },
+        {
+          "iteracion": 354577,
+          "evaluaciones": 354578,
+          "tiempo_s": 3.2674449999994977,
+          "costo": 34
+        },
+        {
+          "iteracion": 354649,
+          "evaluaciones": 354650,
+          "tiempo_s": 3.2679919000001973,
+          "costo": 33
+        },
+        {
+          "iteracion": 354675,
+          "evaluaciones": 354676,
+          "tiempo_s": 3.2681916999999885,
+          "costo": 32
+        },
+        {
+          "iteracion": 377396,
+          "evaluaciones": 377397,
+          "tiempo_s": 3.4599093999995603,
+          "costo": 31
+        },
+        {
+          "iteracion": 377421,
+          "evaluaciones": 377422,
+          "tiempo_s": 3.4603125000003274,
+          "costo": 30
+        },
+        {
+          "iteracion": 378704,
+          "evaluaciones": 378705,
+          "tiempo_s": 3.4723150999998325,
+          "costo": 29
+        },
+        {
+          "iteracion": 378752,
+          "evaluaciones": 378753,
+          "tiempo_s": 3.4728046999998696,
+          "costo": 28
+        },
+        {
+          "iteracion": 378959,
+          "evaluaciones": 378960,
+          "tiempo_s": 3.475126199999977,
+          "costo": 27
+        },
+        {
+          "iteracion": 379086,
+          "evaluaciones": 379087,
+          "tiempo_s": 3.4765222999994876,
+          "costo": 26
+        },
+        {
+          "iteracion": 379194,
+          "evaluaciones": 379195,
+          "tiempo_s": 3.477750400000332,
+          "costo": 25
+        },
+        {
+          "iteracion": 410183,
+          "evaluaciones": 410184,
+          "tiempo_s": 3.719608700000208,
+          "costo": 24
+        },
+        {
+          "iteracion": 415317,
+          "evaluaciones": 415318,
+          "tiempo_s": 3.7606155000003127,
+          "costo": 23
+        },
+        {
+          "iteracion": 415374,
+          "evaluaciones": 415375,
+          "tiempo_s": 3.7610102999997252,
+          "costo": 22
+        },
+        {
+          "iteracion": 415917,
+          "evaluaciones": 415918,
+          "tiempo_s": 3.7648771000003762,
+          "costo": 21
+        },
+        {
+          "iteracion": 422626,
+          "evaluaciones": 422627,
+          "tiempo_s": 3.818680100000165,
+          "costo": 20
+        },
+        {
+          "iteracion": 434561,
+          "evaluaciones": 434562,
+          "tiempo_s": 3.9042633999997634,
+          "costo": 19
+        },
+        {
+          "iteracion": 434901,
+          "evaluaciones": 434902,
+          "tiempo_s": 3.9084985999998025,
+          "costo": 18
+        },
+        {
+          "iteracion": 438051,
+          "evaluaciones": 438052,
+          "tiempo_s": 3.933780999999726,
+          "costo": 17
+        },
+        {
+          "iteracion": 442475,
+          "evaluaciones": 442476,
+          "tiempo_s": 3.964966800000184,
+          "costo": 16
+        },
+        {
+          "iteracion": 452627,
+          "evaluaciones": 452628,
+          "tiempo_s": 4.049365599999874,
+          "costo": 15
+        },
+        {
+          "iteracion": 453016,
+          "evaluaciones": 453017,
+          "tiempo_s": 4.051982799999678,
+          "costo": 14
+        },
+        {
+          "iteracion": 462160,
+          "evaluaciones": 462161,
+          "tiempo_s": 4.119625700000142,
+          "costo": 13
+        },
+        {
+          "iteracion": 462239,
+          "evaluaciones": 462240,
+          "tiempo_s": 4.120155300000079,
+          "costo": 12
+        },
+        {
+          "iteracion": 466744,
+          "evaluaciones": 466745,
+          "tiempo_s": 4.15969799999948,
+          "costo": 11
+        },
+        {
+          "iteracion": 466845,
+          "evaluaciones": 466846,
+          "tiempo_s": 4.16034529999979,
+          "costo": 10
+        },
+        {
+          "iteracion": 466938,
+          "evaluaciones": 466939,
+          "tiempo_s": 4.16115230000014,
+          "costo": 9
+        },
+        {
+          "iteracion": 467979,
+          "evaluaciones": 467980,
+          "tiempo_s": 4.168395800000326,
+          "costo": 8
+        },
+        {
+          "iteracion": 472903,
+          "evaluaciones": 472904,
+          "tiempo_s": 4.213420099999894,
+          "costo": 7
+        },
+        {
+          "iteracion": 511775,
+          "evaluaciones": 511776,
+          "tiempo_s": 4.512542999999823,
+          "costo": 6
+        },
+        {
+          "iteracion": 525740,
+          "evaluaciones": 525741,
+          "tiempo_s": 4.626911899999868,
+          "costo": 5
+        },
+        {
+          "iteracion": 552721,
+          "evaluaciones": 552722,
+          "tiempo_s": 4.924509399999806,
+          "costo": 4
+        },
+        {
+          "iteracion": 561016,
+          "evaluaciones": 561017,
+          "tiempo_s": 5.029156999999941,
+          "costo": 3
+        },
+        {
+          "iteracion": 566254,
+          "evaluaciones": 566255,
+          "tiempo_s": 5.093868099999781,
+          "costo": 2
+        },
+        {
+          "iteracion": 669714,
+          "evaluaciones": 669715,
+          "tiempo_s": 6.391454300000078,
+          "costo": 1
+        },
+        {
+          "iteracion": 1788923,
+          "evaluaciones": 1788924,
+          "tiempo_s": 20.00002140000015,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s7",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 7,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1763141,
+      "evaluaciones": 1763142,
+      "tiempo_s": 20.000017299999854,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        71,
+        26,
+        44,
+        58,
+        68,
+        60,
+        15,
+        64,
+        32,
+        24,
+        12,
+        2,
+        0,
+        14,
+        29,
+        57,
+        19,
+        46,
+        25,
+        50,
+        62,
+        54,
+        77,
+        61,
+        11,
+        52,
+        70,
+        39,
+        5,
+        8,
+        51,
+        30,
+        40,
+        56,
+        55,
+        3,
+        45,
+        74,
+        72,
+        22,
+        67,
+        10,
+        1,
+        41,
+        34,
+        7,
+        69,
+        48,
+        42,
+        38,
+        17,
+        28,
+        18,
+        43,
+        47,
+        4,
+        27,
+        6,
+        75,
+        49,
+        16,
+        66,
+        33,
+        37,
+        31,
+        35,
+        13,
+        21,
+        9,
+        59,
+        76,
+        36,
+        63,
+        23,
+        20,
+        65,
+        53,
+        73
+      ],
+      "ruta_base1": [
+        72,
+        27,
+        45,
+        59,
+        69,
+        61,
+        16,
+        65,
+        33,
+        25,
+        13,
+        3,
+        1,
+        15,
+        30,
+        58,
+        20,
+        47,
+        26,
+        51,
+        63,
+        55,
+        78,
+        62,
+        12,
+        53,
+        71,
+        40,
+        6,
+        9,
+        52,
+        31,
+        41,
+        57,
+        56,
+        4,
+        46,
+        75,
+        73,
+        23,
+        68,
+        11,
+        2,
+        42,
+        35,
+        8,
+        70,
+        49,
+        43,
+        39,
+        18,
+        29,
+        19,
+        44,
+        48,
+        5,
+        28,
+        7,
+        76,
+        50,
+        17,
+        67,
+        34,
+        38,
+        32,
+        36,
+        14,
+        22,
+        10,
+        60,
+        77,
+        37,
+        64,
+        24,
+        21,
+        66,
+        54,
+        74
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 7
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00013480000052368268,
+          "costo": 72
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 2,
+          "tiempo_s": 0.00019040000006498303,
+          "costo": 71
+        },
+        {
+          "iteracion": 176,
+          "evaluaciones": 177,
+          "tiempo_s": 0.003273100000114937,
+          "costo": 70
+        },
+        {
+          "iteracion": 219,
+          "evaluaciones": 220,
+          "tiempo_s": 0.004121400000258291,
+          "costo": 69
+        },
+        {
+          "iteracion": 226,
+          "evaluaciones": 227,
+          "tiempo_s": 0.004264600000169594,
+          "costo": 68
+        },
+        {
+          "iteracion": 227,
+          "evaluaciones": 228,
+          "tiempo_s": 0.004291400000511203,
+          "costo": 67
+        },
+        {
+          "iteracion": 6700,
+          "evaluaciones": 6701,
+          "tiempo_s": 0.116251899999952,
+          "costo": 66
+        },
+        {
+          "iteracion": 8284,
+          "evaluaciones": 8285,
+          "tiempo_s": 0.13997699999981705,
+          "costo": 65
+        },
+        {
+          "iteracion": 38952,
+          "evaluaciones": 38953,
+          "tiempo_s": 0.6074212000003172,
+          "costo": 64
+        },
+        {
+          "iteracion": 62106,
+          "evaluaciones": 62107,
+          "tiempo_s": 1.008543599999939,
+          "costo": 63
+        },
+        {
+          "iteracion": 94576,
+          "evaluaciones": 94577,
+          "tiempo_s": 1.4996448000001692,
+          "costo": 62
+        },
+        {
+          "iteracion": 94577,
+          "evaluaciones": 94578,
+          "tiempo_s": 1.4996588000003612,
+          "costo": 61
+        },
+        {
+          "iteracion": 94581,
+          "evaluaciones": 94582,
+          "tiempo_s": 1.4997062000002188,
+          "costo": 59
+        },
+        {
+          "iteracion": 152763,
+          "evaluaciones": 152764,
+          "tiempo_s": 2.3128194999999323,
+          "costo": 58
+        },
+        {
+          "iteracion": 152779,
+          "evaluaciones": 152780,
+          "tiempo_s": 2.313014700000167,
+          "costo": 57
+        },
+        {
+          "iteracion": 177051,
+          "evaluaciones": 177052,
+          "tiempo_s": 2.6401105000004463,
+          "costo": 56
+        },
+        {
+          "iteracion": 236544,
+          "evaluaciones": 236545,
+          "tiempo_s": 3.4657907999999225,
+          "costo": 55
+        },
+        {
+          "iteracion": 258920,
+          "evaluaciones": 258921,
+          "tiempo_s": 3.7610990000002857,
+          "costo": 54
+        },
+        {
+          "iteracion": 258929,
+          "evaluaciones": 258930,
+          "tiempo_s": 3.7612144000004264,
+          "costo": 53
+        },
+        {
+          "iteracion": 258984,
+          "evaluaciones": 258985,
+          "tiempo_s": 3.7619112000002133,
+          "costo": 52
+        },
+        {
+          "iteracion": 258989,
+          "evaluaciones": 258990,
+          "tiempo_s": 3.761976499999946,
+          "costo": 51
+        },
+        {
+          "iteracion": 258995,
+          "evaluaciones": 258996,
+          "tiempo_s": 3.7620506000002933,
+          "costo": 50
+        },
+        {
+          "iteracion": 275152,
+          "evaluaciones": 275153,
+          "tiempo_s": 3.9853628000000754,
+          "costo": 49
+        },
+        {
+          "iteracion": 299622,
+          "evaluaciones": 299623,
+          "tiempo_s": 4.30698029999985,
+          "costo": 48
+        },
+        {
+          "iteracion": 302073,
+          "evaluaciones": 302074,
+          "tiempo_s": 4.338175400000182,
+          "costo": 47
+        },
+        {
+          "iteracion": 302076,
+          "evaluaciones": 302077,
+          "tiempo_s": 4.338213600000017,
+          "costo": 45
+        },
+        {
+          "iteracion": 316782,
+          "evaluaciones": 316783,
+          "tiempo_s": 4.533403999999791,
+          "costo": 44
+        },
+        {
+          "iteracion": 316785,
+          "evaluaciones": 316786,
+          "tiempo_s": 4.5334499000000505,
+          "costo": 43
+        },
+        {
+          "iteracion": 316786,
+          "evaluaciones": 316787,
+          "tiempo_s": 4.533463700000539,
+          "costo": 42
+        },
+        {
+          "iteracion": 323079,
+          "evaluaciones": 323080,
+          "tiempo_s": 4.612559799999872,
+          "costo": 41
+        },
+        {
+          "iteracion": 323097,
+          "evaluaciones": 323098,
+          "tiempo_s": 4.612796200000048,
+          "costo": 39
+        },
+        {
+          "iteracion": 347173,
+          "evaluaciones": 347174,
+          "tiempo_s": 4.93783859999985,
+          "costo": 38
+        },
+        {
+          "iteracion": 347437,
+          "evaluaciones": 347438,
+          "tiempo_s": 4.941063199999917,
+          "costo": 37
+        },
+        {
+          "iteracion": 353950,
+          "evaluaciones": 353951,
+          "tiempo_s": 5.02441700000054,
+          "costo": 36
+        },
+        {
+          "iteracion": 359408,
+          "evaluaciones": 359409,
+          "tiempo_s": 5.102290200000425,
+          "costo": 35
+        },
+        {
+          "iteracion": 361122,
+          "evaluaciones": 361123,
+          "tiempo_s": 5.12636029999976,
+          "costo": 34
+        },
+        {
+          "iteracion": 361164,
+          "evaluaciones": 361165,
+          "tiempo_s": 5.126863899999989,
+          "costo": 33
+        },
+        {
+          "iteracion": 370407,
+          "evaluaciones": 370408,
+          "tiempo_s": 5.249069700000291,
+          "costo": 32
+        },
+        {
+          "iteracion": 373315,
+          "evaluaciones": 373316,
+          "tiempo_s": 5.288324500000272,
+          "costo": 31
+        },
+        {
+          "iteracion": 373601,
+          "evaluaciones": 373602,
+          "tiempo_s": 5.291889600000104,
+          "costo": 30
+        },
+        {
+          "iteracion": 382672,
+          "evaluaciones": 382673,
+          "tiempo_s": 5.412078000000292,
+          "costo": 29
+        },
+        {
+          "iteracion": 382722,
+          "evaluaciones": 382723,
+          "tiempo_s": 5.412776099999974,
+          "costo": 28
+        },
+        {
+          "iteracion": 382921,
+          "evaluaciones": 382922,
+          "tiempo_s": 5.415386900000158,
+          "costo": 27
+        },
+        {
+          "iteracion": 400874,
+          "evaluaciones": 400875,
+          "tiempo_s": 5.654809100000421,
+          "costo": 26
+        },
+        {
+          "iteracion": 402008,
+          "evaluaciones": 402009,
+          "tiempo_s": 5.669485800000075,
+          "costo": 25
+        },
+        {
+          "iteracion": 402130,
+          "evaluaciones": 402131,
+          "tiempo_s": 5.671185799999876,
+          "costo": 24
+        },
+        {
+          "iteracion": 402228,
+          "evaluaciones": 402229,
+          "tiempo_s": 5.672531100000015,
+          "costo": 23
+        },
+        {
+          "iteracion": 409200,
+          "evaluaciones": 409201,
+          "tiempo_s": 5.764109000000644,
+          "costo": 22
+        },
+        {
+          "iteracion": 409284,
+          "evaluaciones": 409285,
+          "tiempo_s": 5.769497500000398,
+          "costo": 21
+        },
+        {
+          "iteracion": 409325,
+          "evaluaciones": 409326,
+          "tiempo_s": 5.770061799999894,
+          "costo": 20
+        },
+        {
+          "iteracion": 416462,
+          "evaluaciones": 416463,
+          "tiempo_s": 5.860148499999923,
+          "costo": 19
+        },
+        {
+          "iteracion": 425313,
+          "evaluaciones": 425314,
+          "tiempo_s": 5.974153000000115,
+          "costo": 18
+        },
+        {
+          "iteracion": 425838,
+          "evaluaciones": 425839,
+          "tiempo_s": 5.98075130000052,
+          "costo": 17
+        },
+        {
+          "iteracion": 434586,
+          "evaluaciones": 434587,
+          "tiempo_s": 6.087860000000546,
+          "costo": 16
+        },
+        {
+          "iteracion": 435957,
+          "evaluaciones": 435958,
+          "tiempo_s": 6.105943300000035,
+          "costo": 15
+        },
+        {
+          "iteracion": 436265,
+          "evaluaciones": 436266,
+          "tiempo_s": 6.109712500000569,
+          "costo": 14
+        },
+        {
+          "iteracion": 444609,
+          "evaluaciones": 444610,
+          "tiempo_s": 6.215265499999987,
+          "costo": 13
+        },
+        {
+          "iteracion": 444867,
+          "evaluaciones": 444868,
+          "tiempo_s": 6.218346499999825,
+          "costo": 12
+        },
+        {
+          "iteracion": 445447,
+          "evaluaciones": 445448,
+          "tiempo_s": 6.225120300000526,
+          "costo": 11
+        },
+        {
+          "iteracion": 481406,
+          "evaluaciones": 481407,
+          "tiempo_s": 6.681680499999857,
+          "costo": 10
+        },
+        {
+          "iteracion": 482493,
+          "evaluaciones": 482494,
+          "tiempo_s": 6.695143099999768,
+          "costo": 9
+        },
+        {
+          "iteracion": 485089,
+          "evaluaciones": 485090,
+          "tiempo_s": 6.728013699999792,
+          "costo": 8
+        },
+        {
+          "iteracion": 503616,
+          "evaluaciones": 503617,
+          "tiempo_s": 6.960667500000454,
+          "costo": 7
+        },
+        {
+          "iteracion": 511376,
+          "evaluaciones": 511377,
+          "tiempo_s": 7.062075900000309,
+          "costo": 6
+        },
+        {
+          "iteracion": 515342,
+          "evaluaciones": 515343,
+          "tiempo_s": 7.117894800000613,
+          "costo": 5
+        },
+        {
+          "iteracion": 523981,
+          "evaluaciones": 523982,
+          "tiempo_s": 7.23258320000059,
+          "costo": 4
+        },
+        {
+          "iteracion": 610644,
+          "evaluaciones": 610645,
+          "tiempo_s": 8.363898999999947,
+          "costo": 3
+        },
+        {
+          "iteracion": 674034,
+          "evaluaciones": 674035,
+          "tiempo_s": 9.148684300000241,
+          "costo": 2
+        },
+        {
+          "iteracion": 759416,
+          "evaluaciones": 759417,
+          "tiempo_s": 9.759429900000214,
+          "costo": 1
+        },
+        {
+          "iteracion": 1763141,
+          "evaluaciones": 1763142,
+          "tiempo_s": 20.000017299999854,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s8",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 8,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1823767,
+      "evaluaciones": 1823768,
+      "tiempo_s": 20.000009800000043,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        0,
+        14,
+        29,
+        57,
+        19,
+        46,
+        56,
+        55,
+        3,
+        45,
+        72,
+        74,
+        17,
+        28,
+        18,
+        7,
+        69,
+        48,
+        42,
+        38,
+        22,
+        67,
+        10,
+        1,
+        41,
+        34,
+        47,
+        43,
+        13,
+        21,
+        9,
+        59,
+        76,
+        16,
+        66,
+        33,
+        37,
+        31,
+        35,
+        4,
+        27,
+        6,
+        75,
+        49,
+        63,
+        36,
+        71,
+        26,
+        44,
+        23,
+        73,
+        53,
+        65,
+        20,
+        15,
+        64,
+        32,
+        24,
+        12,
+        62,
+        54,
+        77,
+        61,
+        11,
+        52,
+        70,
+        39,
+        60,
+        68,
+        58,
+        5,
+        8,
+        51,
+        30,
+        40,
+        50,
+        25,
+        2
+      ],
+      "ruta_base1": [
+        1,
+        15,
+        30,
+        58,
+        20,
+        47,
+        57,
+        56,
+        4,
+        46,
+        73,
+        75,
+        18,
+        29,
+        19,
+        8,
+        70,
+        49,
+        43,
+        39,
+        23,
+        68,
+        11,
+        2,
+        42,
+        35,
+        48,
+        44,
+        14,
+        22,
+        10,
+        60,
+        77,
+        17,
+        67,
+        34,
+        38,
+        32,
+        36,
+        5,
+        28,
+        7,
+        76,
+        50,
+        64,
+        37,
+        72,
+        27,
+        45,
+        24,
+        74,
+        54,
+        66,
+        21,
+        16,
+        65,
+        33,
+        25,
+        13,
+        63,
+        55,
+        78,
+        62,
+        12,
+        53,
+        71,
+        40,
+        61,
+        69,
+        59,
+        6,
+        9,
+        52,
+        31,
+        41,
+        51,
+        26,
+        3
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 8
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00012599999990925426,
+          "costo": 77
+        },
+        {
+          "iteracion": 18,
+          "evaluaciones": 19,
+          "tiempo_s": 0.0004116000000067288,
+          "costo": 76
+        },
+        {
+          "iteracion": 25,
+          "evaluaciones": 26,
+          "tiempo_s": 0.0005032999997638399,
+          "costo": 75
+        },
+        {
+          "iteracion": 151,
+          "evaluaciones": 152,
+          "tiempo_s": 0.0021570999997493345,
+          "costo": 74
+        },
+        {
+          "iteracion": 153,
+          "evaluaciones": 154,
+          "tiempo_s": 0.0021856000003026566,
+          "costo": 73
+        },
+        {
+          "iteracion": 154,
+          "evaluaciones": 155,
+          "tiempo_s": 0.002201999999670079,
+          "costo": 72
+        },
+        {
+          "iteracion": 155,
+          "evaluaciones": 156,
+          "tiempo_s": 0.0022148999996716157,
+          "costo": 70
+        },
+        {
+          "iteracion": 258,
+          "evaluaciones": 259,
+          "tiempo_s": 0.00354940000033821,
+          "costo": 69
+        },
+        {
+          "iteracion": 815,
+          "evaluaciones": 816,
+          "tiempo_s": 0.010848900000382855,
+          "costo": 68
+        },
+        {
+          "iteracion": 818,
+          "evaluaciones": 819,
+          "tiempo_s": 0.010897000000113621,
+          "costo": 67
+        },
+        {
+          "iteracion": 826,
+          "evaluaciones": 827,
+          "tiempo_s": 0.011011399999915739,
+          "costo": 66
+        },
+        {
+          "iteracion": 6304,
+          "evaluaciones": 6305,
+          "tiempo_s": 0.0926737999998295,
+          "costo": 65
+        },
+        {
+          "iteracion": 6306,
+          "evaluaciones": 6307,
+          "tiempo_s": 0.09271129999979166,
+          "costo": 64
+        },
+        {
+          "iteracion": 60491,
+          "evaluaciones": 60492,
+          "tiempo_s": 0.8625052999996115,
+          "costo": 63
+        },
+        {
+          "iteracion": 60508,
+          "evaluaciones": 60509,
+          "tiempo_s": 0.8627336999998079,
+          "costo": 62
+        },
+        {
+          "iteracion": 125556,
+          "evaluaciones": 125557,
+          "tiempo_s": 1.7190802000004624,
+          "costo": 61
+        },
+        {
+          "iteracion": 125562,
+          "evaluaciones": 125563,
+          "tiempo_s": 1.7191638000003877,
+          "costo": 60
+        },
+        {
+          "iteracion": 125565,
+          "evaluaciones": 125566,
+          "tiempo_s": 1.7192038000002867,
+          "costo": 59
+        },
+        {
+          "iteracion": 125569,
+          "evaluaciones": 125570,
+          "tiempo_s": 1.7192580000000817,
+          "costo": 58
+        },
+        {
+          "iteracion": 125570,
+          "evaluaciones": 125571,
+          "tiempo_s": 1.7192709999999352,
+          "costo": 57
+        },
+        {
+          "iteracion": 203739,
+          "evaluaciones": 203740,
+          "tiempo_s": 2.7612038999996003,
+          "costo": 55
+        },
+        {
+          "iteracion": 203741,
+          "evaluaciones": 203742,
+          "tiempo_s": 2.761268299999756,
+          "costo": 54
+        },
+        {
+          "iteracion": 264674,
+          "evaluaciones": 264675,
+          "tiempo_s": 3.551942500000223,
+          "costo": 53
+        },
+        {
+          "iteracion": 276299,
+          "evaluaciones": 276300,
+          "tiempo_s": 3.7007888999996794,
+          "costo": 51
+        },
+        {
+          "iteracion": 276301,
+          "evaluaciones": 276302,
+          "tiempo_s": 3.700813200000084,
+          "costo": 50
+        },
+        {
+          "iteracion": 291579,
+          "evaluaciones": 291580,
+          "tiempo_s": 3.8993120000004637,
+          "costo": 49
+        },
+        {
+          "iteracion": 291591,
+          "evaluaciones": 291592,
+          "tiempo_s": 3.8994824000001245,
+          "costo": 48
+        },
+        {
+          "iteracion": 291598,
+          "evaluaciones": 291599,
+          "tiempo_s": 3.8995788000001994,
+          "costo": 47
+        },
+        {
+          "iteracion": 291734,
+          "evaluaciones": 291735,
+          "tiempo_s": 3.9013851999998224,
+          "costo": 46
+        },
+        {
+          "iteracion": 305989,
+          "evaluaciones": 305990,
+          "tiempo_s": 4.084166200000254,
+          "costo": 45
+        },
+        {
+          "iteracion": 311471,
+          "evaluaciones": 311472,
+          "tiempo_s": 4.15369869999995,
+          "costo": 44
+        },
+        {
+          "iteracion": 311477,
+          "evaluaciones": 311478,
+          "tiempo_s": 4.153781099999833,
+          "costo": 43
+        },
+        {
+          "iteracion": 322205,
+          "evaluaciones": 322206,
+          "tiempo_s": 4.291048099999898,
+          "costo": 42
+        },
+        {
+          "iteracion": 337999,
+          "evaluaciones": 338000,
+          "tiempo_s": 4.424502300000313,
+          "costo": 41
+        },
+        {
+          "iteracion": 338002,
+          "evaluaciones": 338003,
+          "tiempo_s": 4.424524400000337,
+          "costo": 40
+        },
+        {
+          "iteracion": 338435,
+          "evaluaciones": 338436,
+          "tiempo_s": 4.427695000000313,
+          "costo": 39
+        },
+        {
+          "iteracion": 338441,
+          "evaluaciones": 338442,
+          "tiempo_s": 4.427739900000233,
+          "costo": 38
+        },
+        {
+          "iteracion": 345185,
+          "evaluaciones": 345186,
+          "tiempo_s": 4.476277699999628,
+          "costo": 37
+        },
+        {
+          "iteracion": 345204,
+          "evaluaciones": 345205,
+          "tiempo_s": 4.476419399999941,
+          "costo": 36
+        },
+        {
+          "iteracion": 345205,
+          "evaluaciones": 345206,
+          "tiempo_s": 4.476426600000195,
+          "costo": 35
+        },
+        {
+          "iteracion": 369577,
+          "evaluaciones": 369578,
+          "tiempo_s": 4.668173400000342,
+          "costo": 34
+        },
+        {
+          "iteracion": 369875,
+          "evaluaciones": 369876,
+          "tiempo_s": 4.670235700000376,
+          "costo": 31
+        },
+        {
+          "iteracion": 377566,
+          "evaluaciones": 377567,
+          "tiempo_s": 4.724151299999903,
+          "costo": 30
+        },
+        {
+          "iteracion": 384608,
+          "evaluaciones": 384609,
+          "tiempo_s": 4.773633699999664,
+          "costo": 29
+        },
+        {
+          "iteracion": 390315,
+          "evaluaciones": 390316,
+          "tiempo_s": 4.813478600000053,
+          "costo": 28
+        },
+        {
+          "iteracion": 390420,
+          "evaluaciones": 390421,
+          "tiempo_s": 4.8141906000000745,
+          "costo": 27
+        },
+        {
+          "iteracion": 392548,
+          "evaluaciones": 392549,
+          "tiempo_s": 4.8292076999996425,
+          "costo": 26
+        },
+        {
+          "iteracion": 393355,
+          "evaluaciones": 393356,
+          "tiempo_s": 4.834955700000137,
+          "costo": 25
+        },
+        {
+          "iteracion": 393412,
+          "evaluaciones": 393413,
+          "tiempo_s": 4.835365799999636,
+          "costo": 24
+        },
+        {
+          "iteracion": 393495,
+          "evaluaciones": 393496,
+          "tiempo_s": 4.835933999999725,
+          "costo": 23
+        },
+        {
+          "iteracion": 393500,
+          "evaluaciones": 393501,
+          "tiempo_s": 4.8359732999997505,
+          "costo": 22
+        },
+        {
+          "iteracion": 403987,
+          "evaluaciones": 403988,
+          "tiempo_s": 4.911807200000112,
+          "costo": 21
+        },
+        {
+          "iteracion": 404151,
+          "evaluaciones": 404152,
+          "tiempo_s": 4.9129149000000325,
+          "costo": 20
+        },
+        {
+          "iteracion": 404185,
+          "evaluaciones": 404186,
+          "tiempo_s": 4.913153800000146,
+          "costo": 19
+        },
+        {
+          "iteracion": 404655,
+          "evaluaciones": 404656,
+          "tiempo_s": 4.9166401000002224,
+          "costo": 18
+        },
+        {
+          "iteracion": 405154,
+          "evaluaciones": 405155,
+          "tiempo_s": 4.920103299999937,
+          "costo": 17
+        },
+        {
+          "iteracion": 406110,
+          "evaluaciones": 406111,
+          "tiempo_s": 4.926559900000029,
+          "costo": 16
+        },
+        {
+          "iteracion": 406145,
+          "evaluaciones": 406146,
+          "tiempo_s": 4.9268027999996775,
+          "costo": 15
+        },
+        {
+          "iteracion": 406171,
+          "evaluaciones": 406172,
+          "tiempo_s": 4.926980399999593,
+          "costo": 14
+        },
+        {
+          "iteracion": 461020,
+          "evaluaciones": 461021,
+          "tiempo_s": 5.334986500000014,
+          "costo": 13
+        },
+        {
+          "iteracion": 474141,
+          "evaluaciones": 474142,
+          "tiempo_s": 5.425708900000245,
+          "costo": 12
+        },
+        {
+          "iteracion": 474219,
+          "evaluaciones": 474220,
+          "tiempo_s": 5.426279199999954,
+          "costo": 11
+        },
+        {
+          "iteracion": 475171,
+          "evaluaciones": 475172,
+          "tiempo_s": 5.4330339999996795,
+          "costo": 10
+        },
+        {
+          "iteracion": 481503,
+          "evaluaciones": 481504,
+          "tiempo_s": 5.476854700000331,
+          "costo": 9
+        },
+        {
+          "iteracion": 481775,
+          "evaluaciones": 481776,
+          "tiempo_s": 5.478806500000246,
+          "costo": 8
+        },
+        {
+          "iteracion": 481824,
+          "evaluaciones": 481825,
+          "tiempo_s": 5.479169899999761,
+          "costo": 7
+        },
+        {
+          "iteracion": 491353,
+          "evaluaciones": 491354,
+          "tiempo_s": 5.5475423999996565,
+          "costo": 6
+        },
+        {
+          "iteracion": 494701,
+          "evaluaciones": 494702,
+          "tiempo_s": 5.571722900000168,
+          "costo": 5
+        },
+        {
+          "iteracion": 498437,
+          "evaluaciones": 498438,
+          "tiempo_s": 5.598350399999617,
+          "costo": 4
+        },
+        {
+          "iteracion": 533982,
+          "evaluaciones": 533983,
+          "tiempo_s": 5.843867100000352,
+          "costo": 3
+        },
+        {
+          "iteracion": 578089,
+          "evaluaciones": 578090,
+          "tiempo_s": 6.152239199999713,
+          "costo": 2
+        },
+        {
+          "iteracion": 608744,
+          "evaluaciones": 608745,
+          "tiempo_s": 6.36597090000032,
+          "costo": 1
+        },
+        {
+          "iteracion": 1823767,
+          "evaluaciones": 1823768,
+          "tiempo_s": 20.000009800000043,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_SA_s9",
+      "grafo": "graph3.hcp",
+      "algoritmo": "SA",
+      "semilla": 9,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 1609748,
+      "evaluaciones": 1609749,
+      "tiempo_s": 20.00001229999998,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        68,
+        58,
+        5,
+        39,
+        60,
+        15,
+        64,
+        70,
+        52,
+        8,
+        51,
+        61,
+        11,
+        32,
+        24,
+        77,
+        54,
+        30,
+        40,
+        56,
+        46,
+        25,
+        50,
+        62,
+        12,
+        2,
+        0,
+        19,
+        57,
+        55,
+        3,
+        45,
+        72,
+        22,
+        67,
+        10,
+        1,
+        69,
+        7,
+        18,
+        28,
+        48,
+        42,
+        38,
+        17,
+        74,
+        14,
+        29,
+        75,
+        6,
+        31,
+        35,
+        4,
+        27,
+        41,
+        34,
+        47,
+        43,
+        13,
+        21,
+        37,
+        33,
+        66,
+        9,
+        59,
+        76,
+        16,
+        49,
+        63,
+        36,
+        71,
+        26,
+        44,
+        53,
+        73,
+        23,
+        20,
+        65
+      ],
+      "ruta_base1": [
+        69,
+        59,
+        6,
+        40,
+        61,
+        16,
+        65,
+        71,
+        53,
+        9,
+        52,
+        62,
+        12,
+        33,
+        25,
+        78,
+        55,
+        31,
+        41,
+        57,
+        47,
+        26,
+        51,
+        63,
+        13,
+        3,
+        1,
+        20,
+        58,
+        56,
+        4,
+        46,
+        73,
+        23,
+        68,
+        11,
+        2,
+        70,
+        8,
+        19,
+        29,
+        49,
+        43,
+        39,
+        18,
+        75,
+        15,
+        30,
+        76,
+        7,
+        32,
+        36,
+        5,
+        28,
+        42,
+        35,
+        48,
+        44,
+        14,
+        22,
+        38,
+        34,
+        67,
+        10,
+        60,
+        77,
+        17,
+        50,
+        64,
+        37,
+        72,
+        27,
+        45,
+        54,
+        74,
+        24,
+        21,
+        66
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 9
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00015770000027259812,
+          "costo": 72
+        },
+        {
+          "iteracion": 199,
+          "evaluaciones": 200,
+          "tiempo_s": 0.0029027000000496628,
+          "costo": 71
+        },
+        {
+          "iteracion": 312,
+          "evaluaciones": 313,
+          "tiempo_s": 0.004332800000156567,
+          "costo": 70
+        },
+        {
+          "iteracion": 314,
+          "evaluaciones": 315,
+          "tiempo_s": 0.0043605000000752625,
+          "costo": 69
+        },
+        {
+          "iteracion": 319,
+          "evaluaciones": 320,
+          "tiempo_s": 0.004431000000295171,
+          "costo": 67
+        },
+        {
+          "iteracion": 387,
+          "evaluaciones": 388,
+          "tiempo_s": 0.005280800000036834,
+          "costo": 66
+        },
+        {
+          "iteracion": 12085,
+          "evaluaciones": 12086,
+          "tiempo_s": 0.15423850000024686,
+          "costo": 65
+        },
+        {
+          "iteracion": 13887,
+          "evaluaciones": 13888,
+          "tiempo_s": 0.19397079999998823,
+          "costo": 64
+        },
+        {
+          "iteracion": 13888,
+          "evaluaciones": 13889,
+          "tiempo_s": 0.19398499999988417,
+          "costo": 63
+        },
+        {
+          "iteracion": 86203,
+          "evaluaciones": 86204,
+          "tiempo_s": 0.8585895000005621,
+          "costo": 62
+        },
+        {
+          "iteracion": 86226,
+          "evaluaciones": 86227,
+          "tiempo_s": 0.8588268000003154,
+          "costo": 61
+        },
+        {
+          "iteracion": 134200,
+          "evaluaciones": 134201,
+          "tiempo_s": 1.2830062000002727,
+          "costo": 60
+        },
+        {
+          "iteracion": 176617,
+          "evaluaciones": 176618,
+          "tiempo_s": 1.6397304000001895,
+          "costo": 59
+        },
+        {
+          "iteracion": 180789,
+          "evaluaciones": 180790,
+          "tiempo_s": 1.670687600000747,
+          "costo": 58
+        },
+        {
+          "iteracion": 180790,
+          "evaluaciones": 180791,
+          "tiempo_s": 1.670697100000325,
+          "costo": 57
+        },
+        {
+          "iteracion": 219253,
+          "evaluaciones": 219254,
+          "tiempo_s": 2.014156600000206,
+          "costo": 56
+        },
+        {
+          "iteracion": 224476,
+          "evaluaciones": 224477,
+          "tiempo_s": 2.0540146000003006,
+          "costo": 55
+        },
+        {
+          "iteracion": 224493,
+          "evaluaciones": 224494,
+          "tiempo_s": 2.0541392000004635,
+          "costo": 54
+        },
+        {
+          "iteracion": 258621,
+          "evaluaciones": 258622,
+          "tiempo_s": 2.4063759000000573,
+          "costo": 53
+        },
+        {
+          "iteracion": 262728,
+          "evaluaciones": 262729,
+          "tiempo_s": 2.44590640000024,
+          "costo": 52
+        },
+        {
+          "iteracion": 274024,
+          "evaluaciones": 274025,
+          "tiempo_s": 2.549692999999934,
+          "costo": 51
+        },
+        {
+          "iteracion": 281481,
+          "evaluaciones": 281482,
+          "tiempo_s": 2.7210665000002336,
+          "costo": 50
+        },
+        {
+          "iteracion": 286786,
+          "evaluaciones": 286787,
+          "tiempo_s": 2.853541700000278,
+          "costo": 49
+        },
+        {
+          "iteracion": 286788,
+          "evaluaciones": 286789,
+          "tiempo_s": 2.853589600000305,
+          "costo": 48
+        },
+        {
+          "iteracion": 306891,
+          "evaluaciones": 306892,
+          "tiempo_s": 3.2652475000004415,
+          "costo": 47
+        },
+        {
+          "iteracion": 321797,
+          "evaluaciones": 321798,
+          "tiempo_s": 3.489409499999965,
+          "costo": 46
+        },
+        {
+          "iteracion": 321871,
+          "evaluaciones": 321872,
+          "tiempo_s": 3.4903932000006535,
+          "costo": 45
+        },
+        {
+          "iteracion": 322129,
+          "evaluaciones": 322130,
+          "tiempo_s": 3.493811199999982,
+          "costo": 44
+        },
+        {
+          "iteracion": 322305,
+          "evaluaciones": 322306,
+          "tiempo_s": 3.4960306000002674,
+          "costo": 43
+        },
+        {
+          "iteracion": 322367,
+          "evaluaciones": 322368,
+          "tiempo_s": 3.4967632000007143,
+          "costo": 42
+        },
+        {
+          "iteracion": 333682,
+          "evaluaciones": 333683,
+          "tiempo_s": 3.65744690000065,
+          "costo": 41
+        },
+        {
+          "iteracion": 333687,
+          "evaluaciones": 333688,
+          "tiempo_s": 3.657518400000299,
+          "costo": 40
+        },
+        {
+          "iteracion": 333710,
+          "evaluaciones": 333711,
+          "tiempo_s": 3.6578407000006337,
+          "costo": 39
+        },
+        {
+          "iteracion": 334060,
+          "evaluaciones": 334061,
+          "tiempo_s": 3.6624678000007407,
+          "costo": 38
+        },
+        {
+          "iteracion": 356974,
+          "evaluaciones": 356975,
+          "tiempo_s": 3.960133399999904,
+          "costo": 37
+        },
+        {
+          "iteracion": 356978,
+          "evaluaciones": 356979,
+          "tiempo_s": 3.9601928000001863,
+          "costo": 36
+        },
+        {
+          "iteracion": 370323,
+          "evaluaciones": 370324,
+          "tiempo_s": 4.132236299999931,
+          "costo": 35
+        },
+        {
+          "iteracion": 370584,
+          "evaluaciones": 370585,
+          "tiempo_s": 4.137828800000534,
+          "costo": 34
+        },
+        {
+          "iteracion": 370736,
+          "evaluaciones": 370737,
+          "tiempo_s": 4.140237000000525,
+          "costo": 33
+        },
+        {
+          "iteracion": 371353,
+          "evaluaciones": 371354,
+          "tiempo_s": 4.150590799999918,
+          "costo": 32
+        },
+        {
+          "iteracion": 371386,
+          "evaluaciones": 371387,
+          "tiempo_s": 4.151034000000436,
+          "costo": 31
+        },
+        {
+          "iteracion": 371445,
+          "evaluaciones": 371446,
+          "tiempo_s": 4.1521020000000135,
+          "costo": 30
+        },
+        {
+          "iteracion": 372043,
+          "evaluaciones": 372044,
+          "tiempo_s": 4.161789400000089,
+          "costo": 29
+        },
+        {
+          "iteracion": 372224,
+          "evaluaciones": 372225,
+          "tiempo_s": 4.164979300000596,
+          "costo": 28
+        },
+        {
+          "iteracion": 388913,
+          "evaluaciones": 388914,
+          "tiempo_s": 4.416367700000592,
+          "costo": 27
+        },
+        {
+          "iteracion": 388940,
+          "evaluaciones": 388941,
+          "tiempo_s": 4.4166994000006525,
+          "costo": 26
+        },
+        {
+          "iteracion": 389045,
+          "evaluaciones": 389046,
+          "tiempo_s": 4.417957999999999,
+          "costo": 25
+        },
+        {
+          "iteracion": 389587,
+          "evaluaciones": 389588,
+          "tiempo_s": 4.424833099999887,
+          "costo": 24
+        },
+        {
+          "iteracion": 391283,
+          "evaluaciones": 391284,
+          "tiempo_s": 4.445615500000713,
+          "costo": 23
+        },
+        {
+          "iteracion": 391451,
+          "evaluaciones": 391452,
+          "tiempo_s": 4.447739400000501,
+          "costo": 22
+        },
+        {
+          "iteracion": 410387,
+          "evaluaciones": 410388,
+          "tiempo_s": 4.693293500000436,
+          "costo": 21
+        },
+        {
+          "iteracion": 412395,
+          "evaluaciones": 412396,
+          "tiempo_s": 4.720702700000402,
+          "costo": 20
+        },
+        {
+          "iteracion": 412584,
+          "evaluaciones": 412585,
+          "tiempo_s": 4.72329340000033,
+          "costo": 19
+        },
+        {
+          "iteracion": 412711,
+          "evaluaciones": 412712,
+          "tiempo_s": 4.725529400000596,
+          "costo": 18
+        },
+        {
+          "iteracion": 412857,
+          "evaluaciones": 412858,
+          "tiempo_s": 4.728225600000769,
+          "costo": 17
+        },
+        {
+          "iteracion": 412949,
+          "evaluaciones": 412950,
+          "tiempo_s": 4.729924100000062,
+          "costo": 16
+        },
+        {
+          "iteracion": 413529,
+          "evaluaciones": 413530,
+          "tiempo_s": 4.740548300000228,
+          "costo": 15
+        },
+        {
+          "iteracion": 439349,
+          "evaluaciones": 439350,
+          "tiempo_s": 5.221527100000458,
+          "costo": 14
+        },
+        {
+          "iteracion": 452726,
+          "evaluaciones": 452727,
+          "tiempo_s": 5.4011966000007305,
+          "costo": 13
+        },
+        {
+          "iteracion": 453210,
+          "evaluaciones": 453211,
+          "tiempo_s": 5.407714599999963,
+          "costo": 12
+        },
+        {
+          "iteracion": 455281,
+          "evaluaciones": 455282,
+          "tiempo_s": 5.4341567999999825,
+          "costo": 11
+        },
+        {
+          "iteracion": 468243,
+          "evaluaciones": 468244,
+          "tiempo_s": 5.677009600000019,
+          "costo": 10
+        },
+        {
+          "iteracion": 474957,
+          "evaluaciones": 474958,
+          "tiempo_s": 5.7647749000007025,
+          "costo": 9
+        },
+        {
+          "iteracion": 475365,
+          "evaluaciones": 475366,
+          "tiempo_s": 5.769930899999963,
+          "costo": 8
+        },
+        {
+          "iteracion": 476450,
+          "evaluaciones": 476451,
+          "tiempo_s": 5.7832484999999,
+          "costo": 7
+        },
+        {
+          "iteracion": 480337,
+          "evaluaciones": 480338,
+          "tiempo_s": 5.831136900000274,
+          "costo": 6
+        },
+        {
+          "iteracion": 482996,
+          "evaluaciones": 482997,
+          "tiempo_s": 5.8682269000000815,
+          "costo": 5
+        },
+        {
+          "iteracion": 500700,
+          "evaluaciones": 500701,
+          "tiempo_s": 6.089063200000055,
+          "costo": 4
+        },
+        {
+          "iteracion": 502165,
+          "evaluaciones": 502166,
+          "tiempo_s": 6.106992800000626,
+          "costo": 3
+        },
+        {
+          "iteracion": 542407,
+          "evaluaciones": 542408,
+          "tiempo_s": 6.63059820000035,
+          "costo": 2
+        },
+        {
+          "iteracion": 553834,
+          "evaluaciones": 553835,
+          "tiempo_s": 6.770544599999994,
+          "costo": 1
+        },
+        {
+          "iteracion": 1609748,
+          "evaluaciones": 1609749,
+          "tiempo_s": 20.00001229999998,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s0",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 0,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2920,
+      "evaluaciones": 58390,
+      "tiempo_s": 20.000155099999574,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        58,
+        5,
+        39,
+        70,
+        64,
+        32,
+        24,
+        77,
+        61,
+        11,
+        52,
+        8,
+        51,
+        30,
+        54,
+        62,
+        12,
+        2,
+        0,
+        19,
+        46,
+        25,
+        50,
+        40,
+        56,
+        55,
+        57,
+        29,
+        14,
+        74,
+        17,
+        38,
+        22,
+        72,
+        45,
+        3,
+        67,
+        10,
+        42,
+        48,
+        28,
+        18,
+        43,
+        47,
+        34,
+        7,
+        69,
+        1,
+        41,
+        27,
+        4,
+        35,
+        13,
+        21,
+        9,
+        59,
+        26,
+        44,
+        53,
+        65,
+        68,
+        60,
+        15,
+        20,
+        23,
+        73,
+        71,
+        36,
+        76,
+        16,
+        66,
+        33,
+        37,
+        31,
+        6,
+        75,
+        49,
+        63
+      ],
+      "ruta_base1": [
+        59,
+        6,
+        40,
+        71,
+        65,
+        33,
+        25,
+        78,
+        62,
+        12,
+        53,
+        9,
+        52,
+        31,
+        55,
+        63,
+        13,
+        3,
+        1,
+        20,
+        47,
+        26,
+        51,
+        41,
+        57,
+        56,
+        58,
+        30,
+        15,
+        75,
+        18,
+        39,
+        23,
+        73,
+        46,
+        4,
+        68,
+        11,
+        43,
+        49,
+        29,
+        19,
+        44,
+        48,
+        35,
+        8,
+        70,
+        2,
+        42,
+        28,
+        5,
+        36,
+        14,
+        22,
+        10,
+        60,
+        27,
+        45,
+        54,
+        66,
+        69,
+        61,
+        16,
+        21,
+        24,
+        74,
+        72,
+        37,
+        77,
+        17,
+        67,
+        34,
+        38,
+        32,
+        7,
+        76,
+        50,
+        64
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0006728999996994389,
+          "costo": 7
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.0015979999998307903,
+          "costo": 5
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 9,
+          "tiempo_s": 0.004653199999665958,
+          "costo": 4
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 69,
+          "tiempo_s": 0.03674789999968198,
+          "costo": 3
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 113,
+          "tiempo_s": 0.0640730999994048,
+          "costo": 1
+        },
+        {
+          "iteracion": 2920,
+          "evaluaciones": 58390,
+          "tiempo_s": 20.000155099999574,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s1",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 1,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2818,
+      "evaluaciones": 56341,
+      "tiempo_s": 20.000452999999652,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        7,
+        18,
+        43,
+        47,
+        34,
+        41,
+        27,
+        4,
+        35,
+        13,
+        21,
+        37,
+        31,
+        6,
+        75,
+        33,
+        66,
+        9,
+        59,
+        76,
+        16,
+        49,
+        63,
+        36,
+        71,
+        26,
+        44,
+        58,
+        68,
+        65,
+        53,
+        73,
+        23,
+        20,
+        15,
+        60,
+        39,
+        5,
+        8,
+        52,
+        70,
+        64,
+        32,
+        11,
+        61,
+        51,
+        30,
+        40,
+        56,
+        46,
+        25,
+        50,
+        62,
+        54,
+        77,
+        24,
+        12,
+        2,
+        0,
+        19,
+        57,
+        55,
+        3,
+        67,
+        22,
+        72,
+        45,
+        29,
+        14,
+        74,
+        17,
+        38,
+        42,
+        10,
+        1,
+        69,
+        48,
+        28
+      ],
+      "ruta_base1": [
+        8,
+        19,
+        44,
+        48,
+        35,
+        42,
+        28,
+        5,
+        36,
+        14,
+        22,
+        38,
+        32,
+        7,
+        76,
+        34,
+        67,
+        10,
+        60,
+        77,
+        17,
+        50,
+        64,
+        37,
+        72,
+        27,
+        45,
+        59,
+        69,
+        66,
+        54,
+        74,
+        24,
+        21,
+        16,
+        61,
+        40,
+        6,
+        9,
+        53,
+        71,
+        65,
+        33,
+        12,
+        62,
+        52,
+        31,
+        41,
+        57,
+        47,
+        26,
+        51,
+        63,
+        55,
+        78,
+        25,
+        13,
+        3,
+        1,
+        20,
+        58,
+        56,
+        4,
+        68,
+        23,
+        73,
+        46,
+        30,
+        15,
+        75,
+        18,
+        39,
+        43,
+        11,
+        2,
+        70,
+        49,
+        29
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0004129999997530831,
+          "costo": 5
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 16,
+          "tiempo_s": 0.004078399999343674,
+          "costo": 3
+        },
+        {
+          "iteracion": 5,
+          "evaluaciones": 83,
+          "tiempo_s": 0.026207500000055006,
+          "costo": 2
+        },
+        {
+          "iteracion": 101,
+          "evaluaciones": 2018,
+          "tiempo_s": 0.6020193999993353,
+          "costo": 1
+        },
+        {
+          "iteracion": 2818,
+          "evaluaciones": 56341,
+          "tiempo_s": 20.000452999999652,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s2",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 2,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2582,
+      "evaluaciones": 51623,
+      "tiempo_s": 20.000019600000087,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        43,
+        13,
+        21,
+        37,
+        31,
+        35,
+        4,
+        47,
+        34,
+        7,
+        69,
+        1,
+        41,
+        27,
+        6,
+        75,
+        33,
+        66,
+        9,
+        59,
+        26,
+        71,
+        36,
+        76,
+        16,
+        49,
+        63,
+        23,
+        73,
+        53,
+        44,
+        58,
+        68,
+        65,
+        20,
+        15,
+        60,
+        39,
+        5,
+        8,
+        51,
+        30,
+        54,
+        77,
+        61,
+        11,
+        52,
+        70,
+        64,
+        32,
+        24,
+        12,
+        62,
+        50,
+        40,
+        56,
+        46,
+        25,
+        2,
+        0,
+        19,
+        57,
+        55,
+        3,
+        45,
+        29,
+        14,
+        74,
+        72,
+        22,
+        67,
+        10,
+        42,
+        38,
+        17,
+        28,
+        48,
+        18
+      ],
+      "ruta_base1": [
+        44,
+        14,
+        22,
+        38,
+        32,
+        36,
+        5,
+        48,
+        35,
+        8,
+        70,
+        2,
+        42,
+        28,
+        7,
+        76,
+        34,
+        67,
+        10,
+        60,
+        27,
+        72,
+        37,
+        77,
+        17,
+        50,
+        64,
+        24,
+        74,
+        54,
+        45,
+        59,
+        69,
+        66,
+        21,
+        16,
+        61,
+        40,
+        6,
+        9,
+        52,
+        31,
+        55,
+        78,
+        62,
+        12,
+        53,
+        71,
+        65,
+        33,
+        25,
+        13,
+        63,
+        51,
+        41,
+        57,
+        47,
+        26,
+        3,
+        1,
+        20,
+        58,
+        56,
+        4,
+        46,
+        30,
+        15,
+        75,
+        73,
+        23,
+        68,
+        11,
+        43,
+        39,
+        18,
+        29,
+        49,
+        19
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0006647000000157277,
+          "costo": 6
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 4,
+          "tiempo_s": 0.0019577000002755085,
+          "costo": 4
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 17,
+          "tiempo_s": 0.008645099999739614,
+          "costo": 3
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 116,
+          "tiempo_s": 0.06580110000049899,
+          "costo": 2
+        },
+        {
+          "iteracion": 16,
+          "evaluaciones": 313,
+          "tiempo_s": 0.16063709999980347,
+          "costo": 1
+        },
+        {
+          "iteracion": 2582,
+          "evaluaciones": 51623,
+          "tiempo_s": 20.000019600000087,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s3",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 3,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2403,
+      "evaluaciones": 48047,
+      "tiempo_s": 20.000124700000015,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        24,
+        77,
+        54,
+        62,
+        12,
+        2,
+        0,
+        14,
+        74,
+        17,
+        28,
+        18,
+        43,
+        13,
+        21,
+        37,
+        31,
+        35,
+        4,
+        47,
+        34,
+        7,
+        69,
+        48,
+        42,
+        38,
+        22,
+        72,
+        45,
+        29,
+        57,
+        19,
+        46,
+        25,
+        50,
+        40,
+        56,
+        55,
+        3,
+        67,
+        10,
+        1,
+        41,
+        27,
+        6,
+        75,
+        33,
+        66,
+        9,
+        59,
+        76,
+        16,
+        49,
+        63,
+        36,
+        71,
+        26,
+        44,
+        53,
+        73,
+        23,
+        20,
+        65,
+        68,
+        58,
+        5,
+        8,
+        52,
+        70,
+        39,
+        60,
+        15,
+        64,
+        32,
+        11,
+        61,
+        51,
+        30
+      ],
+      "ruta_base1": [
+        25,
+        78,
+        55,
+        63,
+        13,
+        3,
+        1,
+        15,
+        75,
+        18,
+        29,
+        19,
+        44,
+        14,
+        22,
+        38,
+        32,
+        36,
+        5,
+        48,
+        35,
+        8,
+        70,
+        49,
+        43,
+        39,
+        23,
+        73,
+        46,
+        30,
+        58,
+        20,
+        47,
+        26,
+        51,
+        41,
+        57,
+        56,
+        4,
+        68,
+        11,
+        2,
+        42,
+        28,
+        7,
+        76,
+        34,
+        67,
+        10,
+        60,
+        77,
+        17,
+        50,
+        64,
+        37,
+        72,
+        27,
+        45,
+        54,
+        74,
+        24,
+        21,
+        66,
+        69,
+        59,
+        6,
+        9,
+        53,
+        71,
+        40,
+        61,
+        16,
+        65,
+        33,
+        12,
+        62,
+        52,
+        31
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0006834000005255803,
+          "costo": 9
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 4,
+          "tiempo_s": 0.0022072000001571723,
+          "costo": 4
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 28,
+          "tiempo_s": 0.013373100000535487,
+          "costo": 3
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 71,
+          "tiempo_s": 0.03486880000036763,
+          "costo": 2
+        },
+        {
+          "iteracion": 49,
+          "evaluaciones": 977,
+          "tiempo_s": 0.45945300000039424,
+          "costo": 1
+        },
+        {
+          "iteracion": 2403,
+          "evaluaciones": 48047,
+          "tiempo_s": 20.000124700000015,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s4",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 4,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2291,
+      "evaluaciones": 45810,
+      "tiempo_s": 20.000568099999327,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        35,
+        4,
+        47,
+        34,
+        7,
+        69,
+        48,
+        42,
+        10,
+        1,
+        41,
+        27,
+        6,
+        31,
+        37,
+        21,
+        13,
+        43,
+        18,
+        28,
+        17,
+        38,
+        22,
+        67,
+        3,
+        45,
+        72,
+        74,
+        14,
+        29,
+        57,
+        55,
+        56,
+        40,
+        30,
+        54,
+        62,
+        50,
+        25,
+        46,
+        19,
+        0,
+        2,
+        12,
+        24,
+        77,
+        61,
+        51,
+        8,
+        52,
+        11,
+        32,
+        64,
+        70,
+        39,
+        5,
+        58,
+        44,
+        26,
+        59,
+        9,
+        66,
+        33,
+        75,
+        49,
+        63,
+        23,
+        20,
+        15,
+        60,
+        68,
+        65,
+        53,
+        73,
+        71,
+        36,
+        76,
+        16
+      ],
+      "ruta_base1": [
+        36,
+        5,
+        48,
+        35,
+        8,
+        70,
+        49,
+        43,
+        11,
+        2,
+        42,
+        28,
+        7,
+        32,
+        38,
+        22,
+        14,
+        44,
+        19,
+        29,
+        18,
+        39,
+        23,
+        68,
+        4,
+        46,
+        73,
+        75,
+        15,
+        30,
+        58,
+        56,
+        57,
+        41,
+        31,
+        55,
+        63,
+        51,
+        26,
+        47,
+        20,
+        1,
+        3,
+        13,
+        25,
+        78,
+        62,
+        52,
+        9,
+        53,
+        12,
+        33,
+        65,
+        71,
+        40,
+        6,
+        59,
+        45,
+        27,
+        60,
+        10,
+        67,
+        34,
+        76,
+        50,
+        64,
+        24,
+        21,
+        16,
+        61,
+        69,
+        66,
+        54,
+        74,
+        72,
+        37,
+        77,
+        17
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0006364999999277643,
+          "costo": 5
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 5,
+          "tiempo_s": 0.002359699999942677,
+          "costo": 4
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 22,
+          "tiempo_s": 0.009786099999473663,
+          "costo": 3
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 65,
+          "tiempo_s": 0.03512789999967936,
+          "costo": 2
+        },
+        {
+          "iteracion": 41,
+          "evaluaciones": 811,
+          "tiempo_s": 0.3851150000000416,
+          "costo": 1
+        },
+        {
+          "iteracion": 2291,
+          "evaluaciones": 45810,
+          "tiempo_s": 20.000568099999327,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s5",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 5,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2478,
+      "evaluaciones": 49551,
+      "tiempo_s": 20.00014319999991,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        52,
+        11,
+        61,
+        77,
+        24,
+        32,
+        64,
+        70,
+        39,
+        5,
+        8,
+        51,
+        30,
+        54,
+        62,
+        12,
+        2,
+        25,
+        50,
+        40,
+        56,
+        46,
+        19,
+        0,
+        14,
+        29,
+        57,
+        55,
+        3,
+        45,
+        72,
+        74,
+        17,
+        28,
+        18,
+        7,
+        69,
+        48,
+        42,
+        38,
+        22,
+        67,
+        10,
+        1,
+        41,
+        34,
+        47,
+        43,
+        13,
+        35,
+        4,
+        27,
+        6,
+        31,
+        37,
+        21,
+        9,
+        59,
+        26,
+        71,
+        36,
+        76,
+        16,
+        66,
+        33,
+        75,
+        49,
+        63,
+        23,
+        73,
+        53,
+        44,
+        58,
+        68,
+        60,
+        15,
+        20,
+        65
+      ],
+      "ruta_base1": [
+        53,
+        12,
+        62,
+        78,
+        25,
+        33,
+        65,
+        71,
+        40,
+        6,
+        9,
+        52,
+        31,
+        55,
+        63,
+        13,
+        3,
+        26,
+        51,
+        41,
+        57,
+        47,
+        20,
+        1,
+        15,
+        30,
+        58,
+        56,
+        4,
+        46,
+        73,
+        75,
+        18,
+        29,
+        19,
+        8,
+        70,
+        49,
+        43,
+        39,
+        23,
+        68,
+        11,
+        2,
+        42,
+        35,
+        48,
+        44,
+        14,
+        36,
+        5,
+        28,
+        7,
+        32,
+        38,
+        22,
+        10,
+        60,
+        27,
+        72,
+        37,
+        77,
+        17,
+        67,
+        34,
+        76,
+        50,
+        64,
+        24,
+        74,
+        54,
+        45,
+        59,
+        69,
+        61,
+        16,
+        21,
+        66
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 5
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0006129000003056717,
+          "costo": 5
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 10,
+          "tiempo_s": 0.005744000000049709,
+          "costo": 4
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 19,
+          "tiempo_s": 0.013108500000271306,
+          "costo": 3
+        },
+        {
+          "iteracion": 11,
+          "evaluaciones": 207,
+          "tiempo_s": 0.1348598000004131,
+          "costo": 1
+        },
+        {
+          "iteracion": 2478,
+          "evaluaciones": 49551,
+          "tiempo_s": 20.00014319999991,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s6",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 6,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2278,
+      "evaluaciones": 45548,
+      "tiempo_s": 20.000176599999577,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        51,
+        8,
+        5,
+        58,
+        68,
+        65,
+        20,
+        23,
+        73,
+        53,
+        44,
+        26,
+        71,
+        36,
+        63,
+        49,
+        16,
+        76,
+        59,
+        9,
+        66,
+        33,
+        75,
+        6,
+        31,
+        37,
+        21,
+        13,
+        35,
+        4,
+        27,
+        41,
+        34,
+        47,
+        43,
+        18,
+        7,
+        69,
+        1,
+        10,
+        42,
+        48,
+        28,
+        17,
+        38,
+        22,
+        67,
+        3,
+        45,
+        72,
+        74,
+        14,
+        29,
+        57,
+        55,
+        56,
+        46,
+        19,
+        0,
+        2,
+        25,
+        50,
+        40,
+        30,
+        54,
+        62,
+        12,
+        24,
+        77,
+        61,
+        11,
+        32,
+        64,
+        15,
+        60,
+        39,
+        70,
+        52
+      ],
+      "ruta_base1": [
+        52,
+        9,
+        6,
+        59,
+        69,
+        66,
+        21,
+        24,
+        74,
+        54,
+        45,
+        27,
+        72,
+        37,
+        64,
+        50,
+        17,
+        77,
+        60,
+        10,
+        67,
+        34,
+        76,
+        7,
+        32,
+        38,
+        22,
+        14,
+        36,
+        5,
+        28,
+        42,
+        35,
+        48,
+        44,
+        19,
+        8,
+        70,
+        2,
+        11,
+        43,
+        49,
+        29,
+        18,
+        39,
+        23,
+        68,
+        4,
+        46,
+        73,
+        75,
+        15,
+        30,
+        58,
+        56,
+        57,
+        47,
+        20,
+        1,
+        3,
+        26,
+        51,
+        41,
+        31,
+        55,
+        63,
+        13,
+        25,
+        78,
+        62,
+        12,
+        33,
+        65,
+        16,
+        61,
+        40,
+        71,
+        53
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 6
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0007152999996833387,
+          "costo": 6
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 8,
+          "tiempo_s": 0.003969999999753782,
+          "costo": 1
+        },
+        {
+          "iteracion": 2278,
+          "evaluaciones": 45548,
+          "tiempo_s": 20.000176599999577,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s7",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 7,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2430,
+      "evaluaciones": 48585,
+      "tiempo_s": 20.000183900000593,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        64,
+        70,
+        52,
+        11,
+        32,
+        24,
+        77,
+        61,
+        51,
+        8,
+        5,
+        39,
+        60,
+        68,
+        58,
+        44,
+        26,
+        71,
+        73,
+        53,
+        65,
+        20,
+        23,
+        63,
+        36,
+        76,
+        59,
+        9,
+        66,
+        16,
+        49,
+        75,
+        33,
+        37,
+        21,
+        13,
+        35,
+        31,
+        6,
+        27,
+        4,
+        47,
+        43,
+        18,
+        28,
+        48,
+        69,
+        7,
+        34,
+        41,
+        1,
+        10,
+        42,
+        38,
+        17,
+        74,
+        14,
+        0,
+        19,
+        57,
+        29,
+        45,
+        72,
+        22,
+        67,
+        3,
+        55,
+        56,
+        46,
+        25,
+        2,
+        12,
+        62,
+        50,
+        40,
+        30,
+        54,
+        15
+      ],
+      "ruta_base1": [
+        65,
+        71,
+        53,
+        12,
+        33,
+        25,
+        78,
+        62,
+        52,
+        9,
+        6,
+        40,
+        61,
+        69,
+        59,
+        45,
+        27,
+        72,
+        74,
+        54,
+        66,
+        21,
+        24,
+        64,
+        37,
+        77,
+        60,
+        10,
+        67,
+        17,
+        50,
+        76,
+        34,
+        38,
+        22,
+        14,
+        36,
+        32,
+        7,
+        28,
+        5,
+        48,
+        44,
+        19,
+        29,
+        49,
+        70,
+        8,
+        35,
+        42,
+        2,
+        11,
+        43,
+        39,
+        18,
+        75,
+        15,
+        1,
+        20,
+        58,
+        30,
+        46,
+        73,
+        23,
+        68,
+        4,
+        56,
+        57,
+        47,
+        26,
+        3,
+        13,
+        63,
+        51,
+        41,
+        31,
+        55,
+        16
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 7
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0011370000001988956,
+          "costo": 7
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 7,
+          "tiempo_s": 0.004132900000513473,
+          "costo": 3
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 14,
+          "tiempo_s": 0.007130700000743673,
+          "costo": 1
+        },
+        {
+          "iteracion": 2430,
+          "evaluaciones": 48585,
+          "tiempo_s": 20.000183900000593,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s8",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 8,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2132,
+      "evaluaciones": 42638,
+      "tiempo_s": 20.00001539999994,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        68,
+        65,
+        53,
+        73,
+        23,
+        20,
+        15,
+        60,
+        39,
+        5,
+        8,
+        52,
+        70,
+        64,
+        32,
+        11,
+        61,
+        51,
+        30,
+        40,
+        56,
+        46,
+        25,
+        50,
+        62,
+        54,
+        77,
+        24,
+        12,
+        2,
+        0,
+        19,
+        57,
+        55,
+        3,
+        67,
+        22,
+        72,
+        45,
+        29,
+        14,
+        74,
+        17,
+        38,
+        42,
+        10,
+        1,
+        69,
+        48,
+        28,
+        18,
+        7,
+        34,
+        41,
+        27,
+        4,
+        47,
+        43,
+        13,
+        35,
+        31,
+        6,
+        75,
+        33,
+        66,
+        9,
+        21,
+        37,
+        59,
+        76,
+        16,
+        49,
+        63,
+        36,
+        71,
+        26,
+        44,
+        58
+      ],
+      "ruta_base1": [
+        69,
+        66,
+        54,
+        74,
+        24,
+        21,
+        16,
+        61,
+        40,
+        6,
+        9,
+        53,
+        71,
+        65,
+        33,
+        12,
+        62,
+        52,
+        31,
+        41,
+        57,
+        47,
+        26,
+        51,
+        63,
+        55,
+        78,
+        25,
+        13,
+        3,
+        1,
+        20,
+        58,
+        56,
+        4,
+        68,
+        23,
+        73,
+        46,
+        30,
+        15,
+        75,
+        18,
+        39,
+        43,
+        11,
+        2,
+        70,
+        49,
+        29,
+        19,
+        8,
+        35,
+        42,
+        28,
+        5,
+        48,
+        44,
+        14,
+        36,
+        32,
+        7,
+        76,
+        34,
+        67,
+        10,
+        22,
+        38,
+        60,
+        77,
+        17,
+        50,
+        64,
+        37,
+        72,
+        27,
+        45,
+        59
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 8
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0006671000001006178,
+          "costo": 7
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.0015870999995968305,
+          "costo": 4
+        },
+        {
+          "iteracion": 5,
+          "evaluaciones": 81,
+          "tiempo_s": 0.03588399999989633,
+          "costo": 2
+        },
+        {
+          "iteracion": 19,
+          "evaluaciones": 362,
+          "tiempo_s": 0.1275906999999279,
+          "costo": 1
+        },
+        {
+          "iteracion": 2132,
+          "evaluaciones": 42638,
+          "tiempo_s": 20.00001539999994,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "graph3_hcp_5038af1c_ACO_s9",
+      "grafo": "graph3.hcp",
+      "algoritmo": "ACO",
+      "semilla": 9,
+      "n": 78,
+      "m": 117,
+      "costo_final": 1,
+      "costo_relativo": 0.01282051282051282,
+      "exito": 0,
+      "iteraciones": 2228,
+      "evaluaciones": 44559,
+      "tiempo_s": 20.000062800000705,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\FHCPCS\\graph3.hcp",
+      "grafo_sha256": "5038af1c05d043772b9d9b924e6892d00bc158cc33605f0f9aed347f5f856cf4",
+      "ruta_base0": [
+        60,
+        39,
+        70,
+        64,
+        15,
+        20,
+        23,
+        73,
+        71,
+        36,
+        63,
+        49,
+        75,
+        6,
+        27,
+        41,
+        34,
+        47,
+        4,
+        35,
+        31,
+        37,
+        33,
+        66,
+        9,
+        21,
+        13,
+        43,
+        18,
+        7,
+        69,
+        1,
+        10,
+        42,
+        48,
+        28,
+        17,
+        38,
+        22,
+        67,
+        3,
+        45,
+        72,
+        74,
+        14,
+        29,
+        57,
+        55,
+        56,
+        40,
+        50,
+        25,
+        46,
+        19,
+        0,
+        2,
+        12,
+        62,
+        54,
+        30,
+        51,
+        61,
+        77,
+        24,
+        32,
+        11,
+        52,
+        8,
+        5,
+        58,
+        68,
+        65,
+        53,
+        44,
+        26,
+        59,
+        76,
+        16
+      ],
+      "ruta_base1": [
+        61,
+        40,
+        71,
+        65,
+        16,
+        21,
+        24,
+        74,
+        72,
+        37,
+        64,
+        50,
+        76,
+        7,
+        28,
+        42,
+        35,
+        48,
+        5,
+        36,
+        32,
+        38,
+        34,
+        67,
+        10,
+        22,
+        14,
+        44,
+        19,
+        8,
+        70,
+        2,
+        11,
+        43,
+        49,
+        29,
+        18,
+        39,
+        23,
+        68,
+        4,
+        46,
+        73,
+        75,
+        15,
+        30,
+        58,
+        56,
+        57,
+        41,
+        51,
+        26,
+        47,
+        20,
+        1,
+        3,
+        13,
+        63,
+        55,
+        31,
+        52,
+        62,
+        78,
+        25,
+        33,
+        12,
+        53,
+        9,
+        6,
+        59,
+        69,
+        66,
+        54,
+        45,
+        27,
+        60,
+        77,
+        17
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 20.0,
+        "max_evaluaciones": null,
+        "semilla": 9
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0010727000008046161,
+          "costo": 7
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 2,
+          "tiempo_s": 0.0019350000002305023,
+          "costo": 6
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.0024810000004436006,
+          "costo": 5
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 6,
+          "tiempo_s": 0.004231400000207941,
+          "costo": 4
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 27,
+          "tiempo_s": 0.01386700000057317,
+          "costo": 3
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 179,
+          "tiempo_s": 0.09255430000030174,
+          "costo": 2
+        },
+        {
+          "iteracion": 38,
+          "evaluaciones": 748,
+          "tiempo_s": 0.37298700000064855,
+          "costo": 1
+        },
+        {
+          "iteracion": 2228,
+          "evaluaciones": 44559,
+          "tiempo_s": 20.000062800000705,
+          "costo": 1
+        }
+      ]
+    }
+  ],
+  "completo": true,
+  "nota_presupuesto": "Tiempo de búsqueda incluye inicialización. Una evaluación completa o delta cuenta como una evaluación; no tienen el mismo costo computacional. Se garantiza al menos una candidata."
+}

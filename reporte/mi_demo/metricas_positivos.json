@@ -1,0 +1,68 @@
+[
+  {
+    "algoritmo": "ACO",
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "especificidad": null
+  },
+  {
+    "algoritmo": "BEE",
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "especificidad": null
+  },
+  {
+    "algoritmo": "DE",
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "especificidad": null
+  },
+  {
+    "algoritmo": "GA",
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "especificidad": null
+  },
+  {
+    "algoritmo": "PSO",
+    "TP": 2,
+    "FP": 0,
+    "FN": 3,
+    "TN": 0,
+    "precision": 1.0,
+    "recall": 0.4,
+    "F1": 0.5714285714285714,
+    "especificidad": null
+  },
+  {
+    "algoritmo": "SA",
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "especificidad": null
+  }
+]

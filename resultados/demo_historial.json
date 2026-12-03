@@ -1,0 +1,1334 @@
+[
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "SA",
+    "semilla": 0,
+    "id": "sintetico_10_a5f66146_SA_s0",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.456699985486921e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 15,
+        "evaluaciones": 16,
+        "tiempo_s": 0.00012886100012110546,
+        "costo": 4
+      },
+      {
+        "iteracion": 18,
+        "evaluaciones": 19,
+        "tiempo_s": 0.00014403099976334488,
+        "costo": 3
+      },
+      {
+        "iteracion": 24,
+        "evaluaciones": 25,
+        "tiempo_s": 0.00017096400006266776,
+        "costo": 2
+      },
+      {
+        "iteracion": 128,
+        "evaluaciones": 129,
+        "tiempo_s": 0.0006273720000535832,
+        "costo": 1
+      },
+      {
+        "iteracion": 9497,
+        "evaluaciones": 9498,
+        "tiempo_s": 0.041678943000079016,
+        "costo": 0
+      },
+      {
+        "iteracion": 9497,
+        "evaluaciones": 9498,
+        "tiempo_s": 0.041684118999910424,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "SA",
+    "semilla": 1,
+    "id": "sintetico_10_a5f66146_SA_s1",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 1.878100010799244e-05,
+        "costo": 7
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 2,
+        "tiempo_s": 5.5037000493030064e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 3,
+        "tiempo_s": 6.59990000713151e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 7,
+        "tiempo_s": 8.909400003176415e-05,
+        "costo": 3
+      },
+      {
+        "iteracion": 121,
+        "evaluaciones": 122,
+        "tiempo_s": 0.0006167219999042572,
+        "costo": 2
+      },
+      {
+        "iteracion": 895,
+        "evaluaciones": 896,
+        "tiempo_s": 0.004064667000420741,
+        "costo": 1
+      },
+      {
+        "iteracion": 1175,
+        "evaluaciones": 1176,
+        "tiempo_s": 0.005276025000057416,
+        "costo": 0
+      },
+      {
+        "iteracion": 1175,
+        "evaluaciones": 1176,
+        "tiempo_s": 0.005279834999782906,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "SA",
+    "semilla": 2,
+    "id": "sintetico_10_a5f66146_SA_s2",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 1.952299953700276e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 2,
+        "tiempo_s": 3.285899947513826e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 4,
+        "evaluaciones": 5,
+        "tiempo_s": 5.456399958347902e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 59,
+        "evaluaciones": 60,
+        "tiempo_s": 0.0003928030000679428,
+        "costo": 3
+      },
+      {
+        "iteracion": 60,
+        "evaluaciones": 61,
+        "tiempo_s": 0.0003974840001319535,
+        "costo": 1
+      },
+      {
+        "iteracion": 2816,
+        "evaluaciones": 2817,
+        "tiempo_s": 0.01230019699960394,
+        "costo": 0
+      },
+      {
+        "iteracion": 2816,
+        "evaluaciones": 2817,
+        "tiempo_s": 0.012303329999667767,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "SA",
+    "semilla": 3,
+    "id": "sintetico_10_a5f66146_SA_s3",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 1.8447999536874704e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 2,
+        "tiempo_s": 3.191399991919752e-05,
+        "costo": 3
+      },
+      {
+        "iteracion": 74,
+        "evaluaciones": 75,
+        "tiempo_s": 0.00036500399983196985,
+        "costo": 2
+      },
+      {
+        "iteracion": 673,
+        "evaluaciones": 674,
+        "tiempo_s": 0.0030413889999181265,
+        "costo": 1
+      },
+      {
+        "iteracion": 3148,
+        "evaluaciones": 3149,
+        "tiempo_s": 0.014448664999690664,
+        "costo": 0
+      },
+      {
+        "iteracion": 3148,
+        "evaluaciones": 3149,
+        "tiempo_s": 0.014454418999775953,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "SA",
+    "semilla": 4,
+    "id": "sintetico_10_a5f66146_SA_s4",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 3.3769999390642624e-05,
+        "costo": 3
+      },
+      {
+        "iteracion": 87,
+        "evaluaciones": 88,
+        "tiempo_s": 0.0005288599995765253,
+        "costo": 2
+      },
+      {
+        "iteracion": 1583,
+        "evaluaciones": 1584,
+        "tiempo_s": 0.007272922000083781,
+        "costo": 1
+      },
+      {
+        "iteracion": 2942,
+        "evaluaciones": 2943,
+        "tiempo_s": 0.013957144999949378,
+        "costo": 0
+      },
+      {
+        "iteracion": 2942,
+        "evaluaciones": 2943,
+        "tiempo_s": 0.013962803999675089,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "GA",
+    "semilla": 0,
+    "id": "sintetico_10_a5f66146_GA_s0",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 3.757700051210122e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 5.629899987980025e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 28,
+        "tiempo_s": 0.00023832199985918123,
+        "costo": 2
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 393,
+        "tiempo_s": 0.0044205049998709,
+        "costo": 1
+      },
+      {
+        "iteracion": 9,
+        "evaluaciones": 915,
+        "tiempo_s": 0.011068949999753386,
+        "costo": 0
+      },
+      {
+        "iteracion": 9,
+        "evaluaciones": 915,
+        "tiempo_s": 0.011074148999796307,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "GA",
+    "semilla": 1,
+    "id": "sintetico_10_a5f66146_GA_s1",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 3.605999972933205e-05,
+        "costo": 7
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 5.478000002767658e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 7.778599956509424e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 7,
+        "tiempo_s": 0.00015060500027175294,
+        "costo": 3
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 9,
+        "tiempo_s": 0.0001957439999387134,
+        "costo": 2
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 202,
+        "tiempo_s": 0.0025606310000512167,
+        "costo": 1
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 652,
+        "tiempo_s": 0.008233649999965564,
+        "costo": 0
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 652,
+        "tiempo_s": 0.00823773899992375,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "GA",
+    "semilla": 2,
+    "id": "sintetico_10_a5f66146_GA_s2",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 3.0107000384305138e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 9,
+        "tiempo_s": 8.644900026411051e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 14,
+        "tiempo_s": 0.00011835100031021284,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 27,
+        "tiempo_s": 0.0002668090000952361,
+        "costo": 3
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 48,
+        "tiempo_s": 0.00046643000041513005,
+        "costo": 2
+      },
+      {
+        "iteracion": 4,
+        "evaluaciones": 436,
+        "tiempo_s": 0.005125503000272147,
+        "costo": 1
+      },
+      {
+        "iteracion": 9,
+        "evaluaciones": 955,
+        "tiempo_s": 0.012789383999916026,
+        "costo": 0
+      },
+      {
+        "iteracion": 9,
+        "evaluaciones": 955,
+        "tiempo_s": 0.012793054000212578,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "GA",
+    "semilla": 3,
+    "id": "sintetico_10_a5f66146_GA_s3",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.4595000468252692e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 27,
+        "tiempo_s": 0.00020704899998236215,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 308,
+        "tiempo_s": 0.0033952029998545186,
+        "costo": 2
+      },
+      {
+        "iteracion": 4,
+        "evaluaciones": 431,
+        "tiempo_s": 0.004889449000074819,
+        "costo": 1
+      },
+      {
+        "iteracion": 21,
+        "evaluaciones": 2089,
+        "tiempo_s": 0.0258154849998391,
+        "costo": 0
+      },
+      {
+        "iteracion": 21,
+        "evaluaciones": 2089,
+        "tiempo_s": 0.02581948100032605,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "GA",
+    "semilla": 4,
+    "id": "sintetico_10_a5f66146_GA_s4",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 3.0373999834409915e-05,
+        "costo": 3
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 213,
+        "tiempo_s": 0.002229296999757935,
+        "costo": 2
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 346,
+        "tiempo_s": 0.004775910999342159,
+        "costo": 1
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 644,
+        "tiempo_s": 0.00861742699999013,
+        "costo": 0
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 644,
+        "tiempo_s": 0.008621097999821359,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "ACO",
+    "semilla": 0,
+    "id": "sintetico_10_a5f66146_ACO_s0",
+    "historial": [
+      {
+        "iteracion": 1,
+        "evaluaciones": 1,
+        "tiempo_s": 6.904600013513118e-05,
+        "costo": 1
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 3,
+        "tiempo_s": 0.00014900499991199467,
+        "costo": 0
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 3,
+        "tiempo_s": 0.00015325200001825579,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "ACO",
+    "semilla": 1,
+    "id": "sintetico_10_a5f66146_ACO_s1",
+    "historial": [
+      {
+        "iteracion": 1,
+        "evaluaciones": 1,
+        "tiempo_s": 6.910799947945634e-05,
+        "costo": 1
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 6,
+        "tiempo_s": 0.00020607399983418873,
+        "costo": 0
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 6,
+        "tiempo_s": 0.00020963999941159273,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "ACO",
+    "semilla": 2,
+    "id": "sintetico_10_a5f66146_ACO_s2",
+    "historial": [
+      {
+        "iteracion": 1,
+        "evaluaciones": 1,
+        "tiempo_s": 5.1716000598389655e-05,
+        "costo": 0
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 1,
+        "tiempo_s": 5.5081000027712435e-05,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "ACO",
+    "semilla": 3,
+    "id": "sintetico_10_a5f66146_ACO_s3",
+    "historial": [
+      {
+        "iteracion": 1,
+        "evaluaciones": 1,
+        "tiempo_s": 6.22610004938906e-05,
+        "costo": 1
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 3,
+        "tiempo_s": 0.00010994600052072201,
+        "costo": 0
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 3,
+        "tiempo_s": 0.00011320300018269336,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "ACO",
+    "semilla": 4,
+    "id": "sintetico_10_a5f66146_ACO_s4",
+    "historial": [
+      {
+        "iteracion": 1,
+        "evaluaciones": 1,
+        "tiempo_s": 0.00010204899990640115,
+        "costo": 2
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 4,
+        "tiempo_s": 0.00028999299956922187,
+        "costo": 1
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 5,
+        "tiempo_s": 0.00036197299959894735,
+        "costo": 0
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 5,
+        "tiempo_s": 0.0003669809993880335,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "BEE",
+    "semilla": 0,
+    "id": "sintetico_10_a5f66146_BEE_s0",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.8360000214888714e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 4.567399992083665e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 28,
+        "tiempo_s": 0.00023047499962558504,
+        "costo": 2
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 382,
+        "tiempo_s": 0.0022167150000313995,
+        "costo": 1
+      },
+      {
+        "iteracion": 10,
+        "evaluaciones": 603,
+        "tiempo_s": 0.003295380999588815,
+        "costo": 0
+      },
+      {
+        "iteracion": 10,
+        "evaluaciones": 603,
+        "tiempo_s": 0.003299869000329636,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "BEE",
+    "semilla": 1,
+    "id": "sintetico_10_a5f66146_BEE_s1",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.554399998189183e-05,
+        "costo": 7
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 3.520100017340155e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 5.623200013360474e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 7,
+        "tiempo_s": 8.178400003089337e-05,
+        "costo": 3
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 9,
+        "tiempo_s": 0.00010878299963223981,
+        "costo": 2
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 72,
+        "tiempo_s": 0.0005215740002313396,
+        "costo": 1
+      },
+      {
+        "iteracion": 14,
+        "evaluaciones": 864,
+        "tiempo_s": 0.004353231000095548,
+        "costo": 0
+      },
+      {
+        "iteracion": 14,
+        "evaluaciones": 864,
+        "tiempo_s": 0.004357281999546103,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "BEE",
+    "semilla": 2,
+    "id": "sintetico_10_a5f66146_BEE_s2",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.4060999749053735e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 9,
+        "tiempo_s": 7.855999956518644e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 14,
+        "tiempo_s": 0.00014409899995371234,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 27,
+        "tiempo_s": 0.00022366899975168053,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 205,
+        "tiempo_s": 0.0013292029998410726,
+        "costo": 2
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 381,
+        "tiempo_s": 0.0021958509996693465,
+        "costo": 1
+      },
+      {
+        "iteracion": 8,
+        "evaluaciones": 507,
+        "tiempo_s": 0.0028068439996786765,
+        "costo": 0
+      },
+      {
+        "iteracion": 8,
+        "evaluaciones": 507,
+        "tiempo_s": 0.0028107859998272033,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "BEE",
+    "semilla": 3,
+    "id": "sintetico_10_a5f66146_BEE_s3",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.422700072202133e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 27,
+        "tiempo_s": 0.00022964700019656448,
+        "costo": 3
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 93,
+        "tiempo_s": 0.0006049769999663113,
+        "costo": 2
+      },
+      {
+        "iteracion": 5,
+        "evaluaciones": 300,
+        "tiempo_s": 0.0025178840005537495,
+        "costo": 0
+      },
+      {
+        "iteracion": 5,
+        "evaluaciones": 300,
+        "tiempo_s": 0.002535515000090527,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "BEE",
+    "semilla": 4,
+    "id": "sintetico_10_a5f66146_BEE_s4",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.5159999495372176e-05,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 165,
+        "tiempo_s": 0.001067999999577296,
+        "costo": 2
+      },
+      {
+        "iteracion": 4,
+        "evaluaciones": 247,
+        "tiempo_s": 0.0014754379999430967,
+        "costo": 1
+      },
+      {
+        "iteracion": 24,
+        "evaluaciones": 1463,
+        "tiempo_s": 0.00771847899977729,
+        "costo": 0
+      },
+      {
+        "iteracion": 24,
+        "evaluaciones": 1463,
+        "tiempo_s": 0.00772398999924917,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "DE",
+    "semilla": 0,
+    "id": "sintetico_10_a5f66146_DE_s0",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.119999953720253e-05,
+        "costo": 8
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 2.7834999855258502e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 47,
+        "tiempo_s": 0.00023818099998607067,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 188,
+        "tiempo_s": 0.0017778350002117804,
+        "costo": 2
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 406,
+        "tiempo_s": 0.004174511000201164,
+        "costo": 1
+      },
+      {
+        "iteracion": 45,
+        "evaluaciones": 2722,
+        "tiempo_s": 0.030141960999571893,
+        "costo": 0
+      },
+      {
+        "iteracion": 45,
+        "evaluaciones": 2722,
+        "tiempo_s": 0.03014726299988979,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "DE",
+    "semilla": 1,
+    "id": "sintetico_10_a5f66146_DE_s1",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.066899924102472e-05,
+        "costo": 8
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 4,
+        "tiempo_s": 3.6515999454422854e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 6,
+        "tiempo_s": 4.537499989964999e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 123,
+        "tiempo_s": 0.0011815539992312551,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 226,
+        "tiempo_s": 0.0023115839994716225,
+        "costo": 2
+      },
+      {
+        "iteracion": 9,
+        "evaluaciones": 571,
+        "tiempo_s": 0.006402551000064705,
+        "costo": 1
+      },
+      {
+        "iteracion": 21,
+        "evaluaciones": 1304,
+        "tiempo_s": 0.015750968999782344,
+        "costo": 0
+      },
+      {
+        "iteracion": 21,
+        "evaluaciones": 1304,
+        "tiempo_s": 0.015755409999655967,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "DE",
+    "semilla": 2,
+    "id": "sintetico_10_a5f66146_DE_s2",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.064199998130789e-05,
+        "costo": 7
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 2.7045000024372712e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 179,
+        "tiempo_s": 0.0024854319999576546,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 235,
+        "tiempo_s": 0.0031497110003329,
+        "costo": 2
+      },
+      {
+        "iteracion": 9,
+        "evaluaciones": 591,
+        "tiempo_s": 0.007131493999622762,
+        "costo": 1
+      },
+      {
+        "iteracion": 27,
+        "evaluaciones": 1626,
+        "tiempo_s": 0.01876657799948589,
+        "costo": 0
+      },
+      {
+        "iteracion": 27,
+        "evaluaciones": 1626,
+        "tiempo_s": 0.018775210000057996,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "DE",
+    "semilla": 3,
+    "id": "sintetico_10_a5f66146_DE_s3",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 1.985100061574485e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 33,
+        "tiempo_s": 0.00017490600021119462,
+        "costo": 3
+      },
+      {
+        "iteracion": 11,
+        "evaluaciones": 712,
+        "tiempo_s": 0.008331947999977274,
+        "costo": 2
+      },
+      {
+        "iteracion": 12,
+        "evaluaciones": 775,
+        "tiempo_s": 0.009061725000719889,
+        "costo": 1
+      },
+      {
+        "iteracion": 39,
+        "evaluaciones": 2348,
+        "tiempo_s": 0.028643457000725903,
+        "costo": 0
+      },
+      {
+        "iteracion": 39,
+        "evaluaciones": 2348,
+        "tiempo_s": 0.02864856599990162,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "DE",
+    "semilla": 4,
+    "id": "sintetico_10_a5f66146_DE_s4",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.0930999198753852e-05,
+        "costo": 8
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 2.750999919953756e-05,
+        "costo": 7
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 3.258199922129279e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 11,
+        "tiempo_s": 7.285799983947072e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 53,
+        "tiempo_s": 0.0002698819998840918,
+        "costo": 3
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 101,
+        "tiempo_s": 0.0008942639997258084,
+        "costo": 2
+      },
+      {
+        "iteracion": 16,
+        "evaluaciones": 975,
+        "tiempo_s": 0.012562261999846669,
+        "costo": 1
+      },
+      {
+        "iteracion": 40,
+        "evaluaciones": 2412,
+        "tiempo_s": 0.028569566999976814,
+        "costo": 0
+      },
+      {
+        "iteracion": 40,
+        "evaluaciones": 2412,
+        "tiempo_s": 0.028574559999469784,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "PSO",
+    "semilla": 0,
+    "id": "sintetico_10_a5f66146_PSO_s0",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.3756000700814184e-05,
+        "costo": 8
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 3.2623000151943415e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 3.982199996244162e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 24,
+        "tiempo_s": 0.00017868299983092584,
+        "costo": 3
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 76,
+        "tiempo_s": 0.0007434680001097149,
+        "costo": 1
+      },
+      {
+        "iteracion": 579,
+        "evaluaciones": 23168,
+        "tiempo_s": 0.20000711700049578,
+        "costo": 1
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "PSO",
+    "semilla": 1,
+    "id": "sintetico_10_a5f66146_PSO_s1",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.8073999601474497e-05,
+        "costo": 8
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 4.3336999624443706e-05,
+        "costo": 6
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 4,
+        "tiempo_s": 4.991100013285177e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 22,
+        "tiempo_s": 0.00016727599995647324,
+        "costo": 4
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 43,
+        "tiempo_s": 0.000317555000037828,
+        "costo": 3
+      },
+      {
+        "iteracion": 10,
+        "evaluaciones": 405,
+        "tiempo_s": 0.003375345999302226,
+        "costo": 2
+      },
+      {
+        "iteracion": 567,
+        "evaluaciones": 22698,
+        "tiempo_s": 0.2000273189996733,
+        "costo": 2
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "PSO",
+    "semilla": 2,
+    "id": "sintetico_10_a5f66146_PSO_s2",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.194599983340595e-05,
+        "costo": 7
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 3.07119998979033e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 3,
+        "tiempo_s": 3.7988999793014955e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 2,
+        "evaluaciones": 90,
+        "tiempo_s": 0.0009716160002426477,
+        "costo": 3
+      },
+      {
+        "iteracion": 3,
+        "evaluaciones": 154,
+        "tiempo_s": 0.0015152120004131575,
+        "costo": 2
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 251,
+        "tiempo_s": 0.002442668999719899,
+        "costo": 1
+      },
+      {
+        "iteracion": 13,
+        "evaluaciones": 542,
+        "tiempo_s": 0.004930445000354666,
+        "costo": 0
+      },
+      {
+        "iteracion": 13,
+        "evaluaciones": 542,
+        "tiempo_s": 0.004934522000439756,
+        "costo": 0
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "PSO",
+    "semilla": 3,
+    "id": "sintetico_10_a5f66146_PSO_s3",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.1175999791012146e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 17,
+        "tiempo_s": 0.00015161499959504,
+        "costo": 3
+      },
+      {
+        "iteracion": 6,
+        "evaluaciones": 262,
+        "tiempo_s": 0.0022092829995017382,
+        "costo": 2
+      },
+      {
+        "iteracion": 7,
+        "evaluaciones": 300,
+        "tiempo_s": 0.0025222699996447773,
+        "costo": 1
+      },
+      {
+        "iteracion": 559,
+        "evaluaciones": 22362,
+        "tiempo_s": 0.2000154930001372,
+        "costo": 1
+      }
+    ]
+  },
+  {
+    "grafo": "sintetico_10",
+    "algoritmo": "PSO",
+    "semilla": 4,
+    "id": "sintetico_10_a5f66146_PSO_s4",
+    "historial": [
+      {
+        "iteracion": 0,
+        "evaluaciones": 1,
+        "tiempo_s": 2.2369000362232327e-05,
+        "costo": 8
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 2,
+        "tiempo_s": 3.115700019407086e-05,
+        "costo": 5
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 6,
+        "tiempo_s": 5.6417000450892374e-05,
+        "costo": 4
+      },
+      {
+        "iteracion": 0,
+        "evaluaciones": 27,
+        "tiempo_s": 0.0002090719999614521,
+        "costo": 3
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 47,
+        "tiempo_s": 0.00035075800042250194,
+        "costo": 0
+      },
+      {
+        "iteracion": 1,
+        "evaluaciones": 47,
+        "tiempo_s": 0.0003544099999999162,
+        "costo": 0
+      }
+    ]
+  }
+]

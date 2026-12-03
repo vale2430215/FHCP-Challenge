@@ -1,0 +1,12 @@
+{
+  "demo": {
+    "corridas": 30,
+    "tours_verificados": 27,
+    "rutas_costos_historiales_hashes_correctos": true
+  },
+  "fhcp": {
+    "corridas": 90,
+    "tours_verificados": 3,
+    "rutas_costos_historiales_hashes_correctos": true
+  }
+}

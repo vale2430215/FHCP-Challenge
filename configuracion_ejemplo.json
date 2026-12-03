@@ -1,0 +1,8 @@
+{
+  "SA": {"T0": 2.0, "alfa": 0.999995, "T_min": 0.01, "max_iter": 10000000, "vecindario": "mixto"},
+  "GA": {"tam_pob": 100, "generaciones": 1000000, "p_cruza": 0.9, "p_mut": 0.2, "elite": 2, "torneo": 3},
+  "ACO": {"n_hormigas": 20, "alfa": 1.0, "beta": 3.0, "rho": 0.1, "tau_min": 0.01, "tau_max": 1.0, "paciencia": 150, "max_ciclos": 1000000},
+  "BEE": {"n_fuentes": 30, "limite": 100, "max_ciclos": 1000000},
+  "DE": {"tam_pob": 60, "F": 0.5, "CR": 0.9, "generaciones": 1000000},
+  "PSO": {"tam_enjambre": 40, "w": 0.7, "c1": 1.5, "c2": 1.5, "vmax": 0.5, "max_iter": 1000000}
+}

@@ -1,0 +1,17 @@
+NAME : sintetico_10
+COMMENT : Ciclo verificado por este proyecto
+TYPE : TOUR
+DIMENSION : 10
+TOUR_SECTION
+9
+3
+4
+5
+1
+7
+6
+2
+8
+10
+-1
+EOF

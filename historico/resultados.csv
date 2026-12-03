@@ -1,0 +1,11 @@
+grafo,algoritmo,semilla,costo_final,exito,iteraciones,tiempo_s
+graph1.hcp,SA,0,9,0,500000,3.641
+graph1.hcp,SA,1,8,0,500000,2.937
+graph1.hcp,SA,2,5,0,500000,2.918
+graph1.hcp,SA,3,9,0,500000,2.954
+graph1.hcp,SA,4,12,0,500000,2.947
+graph1.hcp,GA,0,21,0,2000,5.139
+graph1.hcp,GA,1,20,0,2000,5.207
+graph1.hcp,GA,2,19,0,2000,4.994
+graph1.hcp,GA,3,19,0,2000,5.632
+graph1.hcp,GA,4,19,0,2000,5.361

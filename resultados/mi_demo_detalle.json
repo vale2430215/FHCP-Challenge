@@ -1,0 +1,2835 @@
+{
+  "version": 2,
+  "fecha": "2026-11-18T19:04:03.891530-06:00",
+  "comando": [
+    "D:\\fifi0\\Documents\\proyecto_hamiltoniano\\.venv\\Scripts\\python.exe",
+    "ejecutar.py",
+    "--demo",
+    "--n",
+    "10",
+    "--extra",
+    "1",
+    "--semilla-grafo",
+    "1729",
+    "--corridas",
+    "5",
+    "--tiempo",
+    "0.2",
+    "--salida",
+    "resultados/mi_demo.csv"
+  ],
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "plataforma": "Windows-11-10.0.26200-SP0",
+  "procesador": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+  "parametros": {
+    "SA": {
+      "T0": 2.0,
+      "alfa": 0.999995,
+      "T_min": 0.01,
+      "max_iter": 10000000,
+      "tiempo_max": 0.2,
+      "max_evaluaciones": null,
+      "vecindario": "mixto"
+    },
+    "GA": {
+      "tam_pob": 100,
+      "generaciones": 1000000,
+      "p_cruza": 0.9,
+      "p_mut": 0.2,
+      "elite": 2,
+      "torneo": 3,
+      "tiempo_max": 0.2,
+      "max_evaluaciones": null
+    },
+    "ACO": {
+      "n_hormigas": 20,
+      "alfa": 1.0,
+      "beta": 3.0,
+      "rho": 0.1,
+      "tau_min": 0.01,
+      "tau_max": 1.0,
+      "paciencia": 150,
+      "max_ciclos": 1000000,
+      "tiempo_max": 0.2,
+      "max_evaluaciones": null
+    },
+    "BEE": {
+      "n_fuentes": 30,
+      "limite": 100,
+      "max_ciclos": 1000000,
+      "tiempo_max": 0.2,
+      "max_evaluaciones": null
+    },
+    "DE": {
+      "tam_pob": 60,
+      "F": 0.5,
+      "CR": 0.9,
+      "generaciones": 1000000,
+      "tiempo_max": 0.2,
+      "max_evaluaciones": null
+    },
+    "PSO": {
+      "tam_enjambre": 40,
+      "w": 0.7,
+      "c1": 1.5,
+      "c2": 1.5,
+      "vmax": 0.5,
+      "max_iter": 1000000,
+      "tiempo_max": 0.2,
+      "max_evaluaciones": null
+    }
+  },
+  "semillas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "fuentes_sha256": {
+    "abejas.py": "784d5f54e80ac9db290434490eae8c1e4f35ca0d6ec3101cfe11d990e558866f",
+    "aco.py": "03781bd40d088cf14dfc5029033a1d575edae026ee8442c0e99ad6c44093bfc1",
+    "aptitud.py": "57d288b3a0d9361ac4ca2a0c5079ec336b597758bb80fdb2b6668a82d2e32120",
+    "codificacion.py": "dc347256b95354a890a409688560df6bc3d06ae343c5b0756a5531b16f4ff62b",
+    "control.py": "4e4e5f663b4386991d1bfc93e4248d5d09d904d91d22d64948d3f8aea08448d0",
+    "diferencial.py": "22e5e662a148b6ab998133c7fade25c3e6be84aa3b2c32e550cc5302b30b34e6",
+    "ejecutar.py": "1caf35f59988a1084f472c2e97bcf6bf3062781c8c439dc0142b52390325dcaf",
+    "genetico.py": "8a256f0fe1295ffdfdb69a5eab24ef40618e26712014a0043875b327a13f4b55",
+    "grafo.py": "be53f34e8da7070cea1db201ebb88940b25f00a8cdbab820837372af8dc779cb",
+    "pso.py": "b783db3382263aaf65cc0cd399ebda1078f13e36ee9b8b4b622e4633cb082306",
+    "recocido.py": "856d80845dfeaa629f2e411281ee84e4a08089a2c106c3d819b830866a134ad0",
+    "reportar.py": "e3c7ebaa852e68dc5bc5ed48662213a3b33494679809aba254499648d420e757",
+    "verificar.py": "d208b7560f2610ff1850a954f422a2e2bceb9b034927c5f88c433be7ac70b393"
+  },
+  "demo": {
+    "n": 10,
+    "extra": 1,
+    "semilla": 1729
+  },
+  "corridas": [
+    {
+      "id": "sintetico_10_a5f66146_SA_s0",
+      "grafo": "sintetico_10",
+      "algoritmo": "SA",
+      "semilla": 0,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 9497,
+      "evaluaciones": 9498,
+      "tiempo_s": 0.11395059999995283,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_SA_s0.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        8,
+        2,
+        3,
+        4,
+        0,
+        6,
+        5,
+        1,
+        7,
+        9
+      ],
+      "ruta_base1": [
+        9,
+        3,
+        4,
+        5,
+        1,
+        7,
+        6,
+        2,
+        8,
+        10
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.970000001478184e-05,
+          "costo": 5
+        },
+        {
+          "iteracion": 15,
+          "evaluaciones": 16,
+          "tiempo_s": 0.0005444999999326683,
+          "costo": 4
+        },
+        {
+          "iteracion": 18,
+          "evaluaciones": 19,
+          "tiempo_s": 0.0006207999999787717,
+          "costo": 3
+        },
+        {
+          "iteracion": 24,
+          "evaluaciones": 25,
+          "tiempo_s": 0.0009931999998116225,
+          "costo": 2
+        },
+        {
+          "iteracion": 128,
+          "evaluaciones": 129,
+          "tiempo_s": 0.0025187999999616295,
+          "costo": 1
+        },
+        {
+          "iteracion": 9497,
+          "evaluaciones": 9498,
+          "tiempo_s": 0.11393559999987701,
+          "costo": 0
+        },
+        {
+          "iteracion": 9497,
+          "evaluaciones": 9498,
+          "tiempo_s": 0.11395059999995283,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_SA_s1",
+      "grafo": "sintetico_10",
+      "algoritmo": "SA",
+      "semilla": 1,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1175,
+      "evaluaciones": 1176,
+      "tiempo_s": 0.01937920000000304,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_SA_s1.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        1,
+        5,
+        6,
+        0,
+        4,
+        2,
+        3,
+        8,
+        9,
+        7
+      ],
+      "ruta_base1": [
+        2,
+        6,
+        7,
+        1,
+        5,
+        3,
+        4,
+        9,
+        10,
+        8
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 9.989999989556964e-05,
+          "costo": 7
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 2,
+          "tiempo_s": 0.00014709999982187583,
+          "costo": 6
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00017719999982546142,
+          "costo": 4
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 7,
+          "tiempo_s": 0.0002462999998442683,
+          "costo": 3
+        },
+        {
+          "iteracion": 121,
+          "evaluaciones": 122,
+          "tiempo_s": 0.0021082999999180174,
+          "costo": 2
+        },
+        {
+          "iteracion": 895,
+          "evaluaciones": 896,
+          "tiempo_s": 0.014311700000007477,
+          "costo": 1
+        },
+        {
+          "iteracion": 1175,
+          "evaluaciones": 1176,
+          "tiempo_s": 0.01936399999999594,
+          "costo": 0
+        },
+        {
+          "iteracion": 1175,
+          "evaluaciones": 1176,
+          "tiempo_s": 0.01937920000000304,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_SA_s2",
+      "grafo": "sintetico_10",
+      "algoritmo": "SA",
+      "semilla": 2,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 2816,
+      "evaluaciones": 2817,
+      "tiempo_s": 0.04578029999993305,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_SA_s2.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        1,
+        5,
+        9,
+        8,
+        3,
+        2,
+        4,
+        0,
+        6,
+        7
+      ],
+      "ruta_base1": [
+        2,
+        6,
+        10,
+        9,
+        4,
+        3,
+        5,
+        1,
+        7,
+        8
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.919999984551396e-05,
+          "costo": 6
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 2,
+          "tiempo_s": 0.0001277999999729218,
+          "costo": 5
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 5,
+          "tiempo_s": 0.00019029999998565472,
+          "costo": 4
+        },
+        {
+          "iteracion": 59,
+          "evaluaciones": 60,
+          "tiempo_s": 0.0011644999999589345,
+          "costo": 3
+        },
+        {
+          "iteracion": 60,
+          "evaluaciones": 61,
+          "tiempo_s": 0.0011801999999079271,
+          "costo": 1
+        },
+        {
+          "iteracion": 2816,
+          "evaluaciones": 2817,
+          "tiempo_s": 0.04576829999996335,
+          "costo": 0
+        },
+        {
+          "iteracion": 2816,
+          "evaluaciones": 2817,
+          "tiempo_s": 0.04578029999993305,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_SA_s3",
+      "grafo": "sintetico_10",
+      "algoritmo": "SA",
+      "semilla": 3,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 3148,
+      "evaluaciones": 3149,
+      "tiempo_s": 0.042207400000052075,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_SA_s3.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        6,
+        5,
+        1,
+        7,
+        9,
+        8,
+        3,
+        2,
+        4,
+        0
+      ],
+      "ruta_base1": [
+        7,
+        6,
+        2,
+        8,
+        10,
+        9,
+        4,
+        3,
+        5,
+        1
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.860000007691269e-05,
+          "costo": 4
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 2,
+          "tiempo_s": 0.00011730000005627517,
+          "costo": 3
+        },
+        {
+          "iteracion": 74,
+          "evaluaciones": 75,
+          "tiempo_s": 0.001301199999943492,
+          "costo": 2
+        },
+        {
+          "iteracion": 673,
+          "evaluaciones": 674,
+          "tiempo_s": 0.011529099999961545,
+          "costo": 1
+        },
+        {
+          "iteracion": 3148,
+          "evaluaciones": 3149,
+          "tiempo_s": 0.042193300000008094,
+          "costo": 0
+        },
+        {
+          "iteracion": 3148,
+          "evaluaciones": 3149,
+          "tiempo_s": 0.042207400000052075,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_SA_s4",
+      "grafo": "sintetico_10",
+      "algoritmo": "SA",
+      "semilla": 4,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 2942,
+      "evaluaciones": 2943,
+      "tiempo_s": 0.04874289999997927,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_SA_s4.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        3,
+        2,
+        8,
+        9,
+        7,
+        1,
+        5,
+        6,
+        0,
+        4
+      ],
+      "ruta_base1": [
+        4,
+        3,
+        9,
+        10,
+        8,
+        2,
+        6,
+        7,
+        1,
+        5
+      ],
+      "parametros": {
+        "T0": 2.0,
+        "alfa": 0.999995,
+        "T_min": 0.01,
+        "max_iter": 10000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "vecindario": "mixto",
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 8.189999994101527e-05,
+          "costo": 3
+        },
+        {
+          "iteracion": 87,
+          "evaluaciones": 88,
+          "tiempo_s": 0.0012836999999308318,
+          "costo": 2
+        },
+        {
+          "iteracion": 1583,
+          "evaluaciones": 1584,
+          "tiempo_s": 0.025108999999929438,
+          "costo": 1
+        },
+        {
+          "iteracion": 2942,
+          "evaluaciones": 2943,
+          "tiempo_s": 0.04872980000004645,
+          "costo": 0
+        },
+        {
+          "iteracion": 2942,
+          "evaluaciones": 2943,
+          "tiempo_s": 0.04874289999997927,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_GA_s0",
+      "grafo": "sintetico_10",
+      "algoritmo": "GA",
+      "semilla": 0,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 9,
+      "evaluaciones": 915,
+      "tiempo_s": 0.023138600000038423,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_GA_s0.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        3,
+        8,
+        9,
+        5,
+        1,
+        7,
+        6,
+        0,
+        4,
+        2
+      ],
+      "ruta_base1": [
+        4,
+        9,
+        10,
+        6,
+        2,
+        8,
+        7,
+        1,
+        5,
+        3
+      ],
+      "parametros": {
+        "tam_pob": 100,
+        "generaciones": 1000000,
+        "p_cruza": 0.9,
+        "p_mut": 0.2,
+        "elite": 2,
+        "torneo": 3,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 9.700000009615906e-05,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.0001864999999270367,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 28,
+          "tiempo_s": 0.000565199999982724,
+          "costo": 2
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 393,
+          "tiempo_s": 0.009592399999974077,
+          "costo": 1
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 915,
+          "tiempo_s": 0.023126999999931286,
+          "costo": 0
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 915,
+          "tiempo_s": 0.023138600000038423,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_GA_s1",
+      "grafo": "sintetico_10",
+      "algoritmo": "GA",
+      "semilla": 1,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 6,
+      "evaluaciones": 652,
+      "tiempo_s": 0.01555129999997007,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_GA_s1.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        9,
+        8,
+        2,
+        3,
+        4,
+        0,
+        6,
+        5,
+        1,
+        7
+      ],
+      "ruta_base1": [
+        10,
+        9,
+        3,
+        4,
+        5,
+        1,
+        7,
+        6,
+        2,
+        8
+      ],
+      "parametros": {
+        "tam_pob": 100,
+        "generaciones": 1000000,
+        "p_cruza": 0.9,
+        "p_mut": 0.2,
+        "elite": 2,
+        "torneo": 3,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00010730000008152274,
+          "costo": 7
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 0.0001331000000845961,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00016340000001946464,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 7,
+          "tiempo_s": 0.00023160000000643777,
+          "costo": 3
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 9,
+          "tiempo_s": 0.00025909999999385036,
+          "costo": 2
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 202,
+          "tiempo_s": 0.004389499999888358,
+          "costo": 1
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 652,
+          "tiempo_s": 0.015541400000074646,
+          "costo": 0
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 652,
+          "tiempo_s": 0.01555129999997007,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_GA_s2",
+      "grafo": "sintetico_10",
+      "algoritmo": "GA",
+      "semilla": 2,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 9,
+      "evaluaciones": 955,
+      "tiempo_s": 0.026829199999838238,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_GA_s2.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        3,
+        2,
+        4,
+        0,
+        6,
+        5,
+        1,
+        7,
+        9,
+        8
+      ],
+      "ruta_base1": [
+        4,
+        3,
+        5,
+        1,
+        7,
+        6,
+        2,
+        8,
+        10,
+        9
+      ],
+      "parametros": {
+        "tam_pob": 100,
+        "generaciones": 1000000,
+        "p_cruza": 0.9,
+        "p_mut": 0.2,
+        "elite": 2,
+        "torneo": 3,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 8.109999998850981e-05,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 9,
+          "tiempo_s": 0.00022999999987405317,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 14,
+          "tiempo_s": 0.0002987999998822488,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 27,
+          "tiempo_s": 0.0005274999998619023,
+          "costo": 3
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 48,
+          "tiempo_s": 0.0008044999999583524,
+          "costo": 2
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 436,
+          "tiempo_s": 0.010823800000025585,
+          "costo": 1
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 955,
+          "tiempo_s": 0.026819599999953425,
+          "costo": 0
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 955,
+          "tiempo_s": 0.026829199999838238,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_GA_s3",
+      "grafo": "sintetico_10",
+      "algoritmo": "GA",
+      "semilla": 3,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 21,
+      "evaluaciones": 2089,
+      "tiempo_s": 0.052897399999892514,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_GA_s3.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        7,
+        6,
+        0,
+        4,
+        2,
+        3,
+        8,
+        9,
+        5,
+        1
+      ],
+      "ruta_base1": [
+        8,
+        7,
+        1,
+        5,
+        3,
+        4,
+        9,
+        10,
+        6,
+        2
+      ],
+      "parametros": {
+        "tam_pob": 100,
+        "generaciones": 1000000,
+        "p_cruza": 0.9,
+        "p_mut": 0.2,
+        "elite": 2,
+        "torneo": 3,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.599999980811845e-05,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 27,
+          "tiempo_s": 0.0004150999998273619,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 308,
+          "tiempo_s": 0.0060904999998001585,
+          "costo": 2
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 431,
+          "tiempo_s": 0.009828399999832982,
+          "costo": 1
+        },
+        {
+          "iteracion": 21,
+          "evaluaciones": 2089,
+          "tiempo_s": 0.05288749999999709,
+          "costo": 0
+        },
+        {
+          "iteracion": 21,
+          "evaluaciones": 2089,
+          "tiempo_s": 0.052897399999892514,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_GA_s4",
+      "grafo": "sintetico_10",
+      "algoritmo": "GA",
+      "semilla": 4,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 6,
+      "evaluaciones": 644,
+      "tiempo_s": 0.013099300000021685,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_GA_s4.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        2,
+        4,
+        0,
+        6,
+        7,
+        1,
+        5,
+        9,
+        8,
+        3
+      ],
+      "ruta_base1": [
+        3,
+        5,
+        1,
+        7,
+        8,
+        2,
+        6,
+        10,
+        9,
+        4
+      ],
+      "parametros": {
+        "tam_pob": 100,
+        "generaciones": 1000000,
+        "p_cruza": 0.9,
+        "p_mut": 0.2,
+        "elite": 2,
+        "torneo": 3,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.619999996677507e-05,
+          "costo": 3
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 213,
+          "tiempo_s": 0.003504000000020824,
+          "costo": 2
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 346,
+          "tiempo_s": 0.006249499999967156,
+          "costo": 1
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 644,
+          "tiempo_s": 0.013089300000046933,
+          "costo": 0
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 644,
+          "tiempo_s": 0.013099300000021685,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_ACO_s0",
+      "grafo": "sintetico_10",
+      "algoritmo": "ACO",
+      "semilla": 0,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1,
+      "evaluaciones": 3,
+      "tiempo_s": 0.00039000000015221303,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_ACO_s0.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        4,
+        0,
+        6,
+        7,
+        1,
+        5,
+        9,
+        8,
+        3,
+        2
+      ],
+      "ruta_base1": [
+        5,
+        1,
+        7,
+        8,
+        2,
+        6,
+        10,
+        9,
+        4,
+        3
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00022310000008474162,
+          "costo": 1
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00037700000007134804,
+          "costo": 0
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00039000000015221303,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_ACO_s1",
+      "grafo": "sintetico_10",
+      "algoritmo": "ACO",
+      "semilla": 1,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1,
+      "evaluaciones": 6,
+      "tiempo_s": 0.00036179999983687594,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_ACO_s1.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        3,
+        2,
+        8,
+        9,
+        7,
+        1,
+        5,
+        6,
+        0,
+        4
+      ],
+      "ruta_base1": [
+        4,
+        3,
+        9,
+        10,
+        8,
+        2,
+        6,
+        7,
+        1,
+        5
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0001427999998213636,
+          "costo": 1
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 6,
+          "tiempo_s": 0.00035289999982524023,
+          "costo": 0
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 6,
+          "tiempo_s": 0.00036179999983687594,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_ACO_s2",
+      "grafo": "sintetico_10",
+      "algoritmo": "ACO",
+      "semilla": 2,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1,
+      "evaluaciones": 1,
+      "tiempo_s": 0.000183999999990192,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_ACO_s2.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        0,
+        4,
+        2,
+        3,
+        8,
+        9,
+        5,
+        1,
+        7,
+        6
+      ],
+      "ruta_base1": [
+        1,
+        5,
+        3,
+        4,
+        9,
+        10,
+        6,
+        2,
+        8,
+        7
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.0001715000000785949,
+          "costo": 0
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.000183999999990192,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_ACO_s3",
+      "grafo": "sintetico_10",
+      "algoritmo": "ACO",
+      "semilla": 3,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1,
+      "evaluaciones": 3,
+      "tiempo_s": 0.0002256000000215863,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_ACO_s3.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        0,
+        6,
+        5,
+        1,
+        7,
+        9,
+        8,
+        3,
+        2,
+        4
+      ],
+      "ruta_base1": [
+        1,
+        7,
+        6,
+        2,
+        8,
+        10,
+        9,
+        4,
+        3,
+        5
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00011919999997189734,
+          "costo": 1
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00021760000004178437,
+          "costo": 0
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 3,
+          "tiempo_s": 0.0002256000000215863,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_ACO_s4",
+      "grafo": "sintetico_10",
+      "algoritmo": "ACO",
+      "semilla": 4,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1,
+      "evaluaciones": 5,
+      "tiempo_s": 0.0003268000000389293,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_ACO_s4.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        4,
+        3,
+        2,
+        8,
+        9,
+        5,
+        1,
+        7,
+        6,
+        0
+      ],
+      "ruta_base1": [
+        5,
+        4,
+        3,
+        9,
+        10,
+        6,
+        2,
+        8,
+        7,
+        1
+      ],
+      "parametros": {
+        "n_hormigas": 20,
+        "alfa": 1.0,
+        "beta": 3.0,
+        "rho": 0.1,
+        "tau_min": 0.01,
+        "tau_max": 1.0,
+        "paciencia": 150,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 1,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00014200000009623182,
+          "costo": 2
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 4,
+          "tiempo_s": 0.00027629999999589927,
+          "costo": 1
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 5,
+          "tiempo_s": 0.00031790000002729357,
+          "costo": 0
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 5,
+          "tiempo_s": 0.0003268000000389293,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_BEE_s0",
+      "grafo": "sintetico_10",
+      "algoritmo": "BEE",
+      "semilla": 0,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 10,
+      "evaluaciones": 603,
+      "tiempo_s": 0.007995500000106404,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_BEE_s0.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        2,
+        3,
+        8,
+        9,
+        5,
+        1,
+        7,
+        6,
+        0,
+        4
+      ],
+      "ruta_base1": [
+        3,
+        4,
+        9,
+        10,
+        6,
+        2,
+        8,
+        7,
+        1,
+        5
+      ],
+      "parametros": {
+        "n_fuentes": 30,
+        "limite": 100,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 9.190000014314137e-05,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00014250000003812602,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 28,
+          "tiempo_s": 0.0004702999999608437,
+          "costo": 2
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 382,
+          "tiempo_s": 0.004458999999997104,
+          "costo": 1
+        },
+        {
+          "iteracion": 10,
+          "evaluaciones": 603,
+          "tiempo_s": 0.00797910000005686,
+          "costo": 0
+        },
+        {
+          "iteracion": 10,
+          "evaluaciones": 603,
+          "tiempo_s": 0.007995500000106404,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_BEE_s1",
+      "grafo": "sintetico_10",
+      "algoritmo": "BEE",
+      "semilla": 1,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 14,
+      "evaluaciones": 864,
+      "tiempo_s": 0.009477800000013303,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_BEE_s1.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        8,
+        2,
+        3,
+        4,
+        0,
+        6,
+        7,
+        1,
+        5,
+        9
+      ],
+      "ruta_base1": [
+        9,
+        3,
+        4,
+        5,
+        1,
+        7,
+        8,
+        2,
+        6,
+        10
+      ],
+      "parametros": {
+        "n_fuentes": 30,
+        "limite": 100,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 8.230000003095483e-05,
+          "costo": 7
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 0.00010969999993903912,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00013479999984156166,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 7,
+          "tiempo_s": 0.00020479999989220232,
+          "costo": 3
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 9,
+          "tiempo_s": 0.00023480000004383328,
+          "costo": 2
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 72,
+          "tiempo_s": 0.001094999999850188,
+          "costo": 1
+        },
+        {
+          "iteracion": 14,
+          "evaluaciones": 864,
+          "tiempo_s": 0.009465399999953661,
+          "costo": 0
+        },
+        {
+          "iteracion": 14,
+          "evaluaciones": 864,
+          "tiempo_s": 0.009477800000013303,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_BEE_s2",
+      "grafo": "sintetico_10",
+      "algoritmo": "BEE",
+      "semilla": 2,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 8,
+      "evaluaciones": 507,
+      "tiempo_s": 0.0061206999998830725,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_BEE_s2.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        8,
+        9,
+        5,
+        1,
+        7,
+        6,
+        0,
+        4,
+        3,
+        2
+      ],
+      "ruta_base1": [
+        9,
+        10,
+        6,
+        2,
+        8,
+        7,
+        1,
+        5,
+        4,
+        3
+      ],
+      "parametros": {
+        "n_fuentes": 30,
+        "limite": 100,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 8.469999988847121e-05,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 9,
+          "tiempo_s": 0.00019419999989622738,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 14,
+          "tiempo_s": 0.0002518999999665539,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 27,
+          "tiempo_s": 0.00045030000001133885,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 205,
+          "tiempo_s": 0.0029337999999370368,
+          "costo": 2
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 381,
+          "tiempo_s": 0.004846199999974488,
+          "costo": 1
+        },
+        {
+          "iteracion": 8,
+          "evaluaciones": 507,
+          "tiempo_s": 0.0061100999998870975,
+          "costo": 0
+        },
+        {
+          "iteracion": 8,
+          "evaluaciones": 507,
+          "tiempo_s": 0.0061206999998830725,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_BEE_s3",
+      "grafo": "sintetico_10",
+      "algoritmo": "BEE",
+      "semilla": 3,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 5,
+      "evaluaciones": 300,
+      "tiempo_s": 0.003728900000169233,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_BEE_s3.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        1,
+        5,
+        9,
+        8,
+        3,
+        2,
+        4,
+        0,
+        6,
+        7
+      ],
+      "ruta_base1": [
+        2,
+        6,
+        10,
+        9,
+        4,
+        3,
+        5,
+        1,
+        7,
+        8
+      ],
+      "parametros": {
+        "n_fuentes": 30,
+        "limite": 100,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 8.950000005825132e-05,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 27,
+          "tiempo_s": 0.000527300000157993,
+          "costo": 3
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 93,
+          "tiempo_s": 0.0013750000000527507,
+          "costo": 2
+        },
+        {
+          "iteracion": 5,
+          "evaluaciones": 300,
+          "tiempo_s": 0.0036864999999579595,
+          "costo": 0
+        },
+        {
+          "iteracion": 5,
+          "evaluaciones": 300,
+          "tiempo_s": 0.003728900000169233,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_BEE_s4",
+      "grafo": "sintetico_10",
+      "algoritmo": "BEE",
+      "semilla": 4,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 24,
+      "evaluaciones": 1463,
+      "tiempo_s": 0.014784700000063822,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_BEE_s4.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        2,
+        4,
+        0,
+        6,
+        5,
+        1,
+        7,
+        9,
+        8,
+        3
+      ],
+      "ruta_base1": [
+        3,
+        5,
+        1,
+        7,
+        6,
+        2,
+        8,
+        10,
+        9,
+        4
+      ],
+      "parametros": {
+        "n_fuentes": 30,
+        "limite": 100,
+        "max_ciclos": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.580000012945675e-05,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 165,
+          "tiempo_s": 0.0019485000000258879,
+          "costo": 2
+        },
+        {
+          "iteracion": 4,
+          "evaluaciones": 247,
+          "tiempo_s": 0.0028581000001395296,
+          "costo": 1
+        },
+        {
+          "iteracion": 24,
+          "evaluaciones": 1463,
+          "tiempo_s": 0.014772900000025402,
+          "costo": 0
+        },
+        {
+          "iteracion": 24,
+          "evaluaciones": 1463,
+          "tiempo_s": 0.014784700000063822,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_DE_s0",
+      "grafo": "sintetico_10",
+      "algoritmo": "DE",
+      "semilla": 0,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 45,
+      "evaluaciones": 2722,
+      "tiempo_s": 0.0563148999999612,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_DE_s0.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        0,
+        6,
+        7,
+        1,
+        5,
+        9,
+        8,
+        2,
+        3,
+        4
+      ],
+      "ruta_base1": [
+        1,
+        7,
+        8,
+        2,
+        6,
+        10,
+        9,
+        3,
+        4,
+        5
+      ],
+      "parametros": {
+        "tam_pob": 60,
+        "F": 0.5,
+        "CR": 0.9,
+        "generaciones": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.52999999349413e-05,
+          "costo": 8
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 9.440000007998606e-05,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 47,
+          "tiempo_s": 0.0005421000000751519,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 188,
+          "tiempo_s": 0.0032185000000026776,
+          "costo": 2
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 406,
+          "tiempo_s": 0.008069299999988289,
+          "costo": 1
+        },
+        {
+          "iteracion": 45,
+          "evaluaciones": 2722,
+          "tiempo_s": 0.05630020000012337,
+          "costo": 0
+        },
+        {
+          "iteracion": 45,
+          "evaluaciones": 2722,
+          "tiempo_s": 0.0563148999999612,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_DE_s1",
+      "grafo": "sintetico_10",
+      "algoritmo": "DE",
+      "semilla": 1,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 21,
+      "evaluaciones": 1304,
+      "tiempo_s": 0.022903899999846544,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_DE_s1.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        5,
+        1,
+        7,
+        6,
+        0,
+        4,
+        2,
+        3,
+        8,
+        9
+      ],
+      "ruta_base1": [
+        6,
+        2,
+        8,
+        7,
+        1,
+        5,
+        3,
+        4,
+        9,
+        10
+      ],
+      "parametros": {
+        "tam_pob": 60,
+        "F": 0.5,
+        "CR": 0.9,
+        "generaciones": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.069999992381781e-05,
+          "costo": 8
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 4,
+          "tiempo_s": 0.00011729999982890149,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 6,
+          "tiempo_s": 0.00014269999996940896,
+          "costo": 4
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 123,
+          "tiempo_s": 0.0018897999998443993,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 226,
+          "tiempo_s": 0.003760899999861067,
+          "costo": 2
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 571,
+          "tiempo_s": 0.009498899999925925,
+          "costo": 1
+        },
+        {
+          "iteracion": 21,
+          "evaluaciones": 1304,
+          "tiempo_s": 0.022888499999908163,
+          "costo": 0
+        },
+        {
+          "iteracion": 21,
+          "evaluaciones": 1304,
+          "tiempo_s": 0.022903899999846544,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_DE_s2",
+      "grafo": "sintetico_10",
+      "algoritmo": "DE",
+      "semilla": 2,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 27,
+      "evaluaciones": 1626,
+      "tiempo_s": 0.030821699999933116,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_DE_s2.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        0,
+        6,
+        7,
+        1,
+        5,
+        9,
+        8,
+        2,
+        3,
+        4
+      ],
+      "ruta_base1": [
+        1,
+        7,
+        8,
+        2,
+        6,
+        10,
+        9,
+        3,
+        4,
+        5
+      ],
+      "parametros": {
+        "tam_pob": 60,
+        "F": 0.5,
+        "CR": 0.9,
+        "generaciones": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.779999989703356e-05,
+          "costo": 7
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 8.499999989908247e-05,
+          "costo": 4
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 179,
+          "tiempo_s": 0.0029921000000285858,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 235,
+          "tiempo_s": 0.003883399999949688,
+          "costo": 2
+        },
+        {
+          "iteracion": 9,
+          "evaluaciones": 591,
+          "tiempo_s": 0.009933999999930165,
+          "costo": 1
+        },
+        {
+          "iteracion": 27,
+          "evaluaciones": 1626,
+          "tiempo_s": 0.030807499999809806,
+          "costo": 0
+        },
+        {
+          "iteracion": 27,
+          "evaluaciones": 1626,
+          "tiempo_s": 0.030821699999933116,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_DE_s3",
+      "grafo": "sintetico_10",
+      "algoritmo": "DE",
+      "semilla": 3,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 39,
+      "evaluaciones": 2348,
+      "tiempo_s": 0.041657900000018344,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_DE_s3.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        2,
+        3,
+        8,
+        9,
+        5,
+        1,
+        7,
+        6,
+        0,
+        4
+      ],
+      "ruta_base1": [
+        3,
+        4,
+        9,
+        10,
+        6,
+        2,
+        8,
+        7,
+        1,
+        5
+      ],
+      "parametros": {
+        "tam_pob": 60,
+        "F": 0.5,
+        "CR": 0.9,
+        "generaciones": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.570000005012844e-05,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 33,
+          "tiempo_s": 0.00031380000018543797,
+          "costo": 3
+        },
+        {
+          "iteracion": 11,
+          "evaluaciones": 712,
+          "tiempo_s": 0.012919100000090111,
+          "costo": 2
+        },
+        {
+          "iteracion": 12,
+          "evaluaciones": 775,
+          "tiempo_s": 0.014285800000152449,
+          "costo": 1
+        },
+        {
+          "iteracion": 39,
+          "evaluaciones": 2348,
+          "tiempo_s": 0.04164230000014868,
+          "costo": 0
+        },
+        {
+          "iteracion": 39,
+          "evaluaciones": 2348,
+          "tiempo_s": 0.041657900000018344,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_DE_s4",
+      "grafo": "sintetico_10",
+      "algoritmo": "DE",
+      "semilla": 4,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 40,
+      "evaluaciones": 2412,
+      "tiempo_s": 0.04198949999999968,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_DE_s4.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        5,
+        1,
+        7,
+        6,
+        0,
+        4,
+        3,
+        2,
+        8,
+        9
+      ],
+      "ruta_base1": [
+        6,
+        2,
+        8,
+        7,
+        1,
+        5,
+        4,
+        3,
+        9,
+        10
+      ],
+      "parametros": {
+        "tam_pob": 60,
+        "F": 0.5,
+        "CR": 0.9,
+        "generaciones": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.680000001324515e-05,
+          "costo": 8
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 8.389999993596575e-05,
+          "costo": 7
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 9.7200000027442e-05,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 11,
+          "tiempo_s": 0.00018329999988964119,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 53,
+          "tiempo_s": 0.0004827000000204862,
+          "costo": 3
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 101,
+          "tiempo_s": 0.001171899999917514,
+          "costo": 2
+        },
+        {
+          "iteracion": 16,
+          "evaluaciones": 975,
+          "tiempo_s": 0.019563000000061948,
+          "costo": 1
+        },
+        {
+          "iteracion": 40,
+          "evaluaciones": 2412,
+          "tiempo_s": 0.04197729999987132,
+          "costo": 0
+        },
+        {
+          "iteracion": 40,
+          "evaluaciones": 2412,
+          "tiempo_s": 0.04198949999999968,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_PSO_s0",
+      "grafo": "sintetico_10",
+      "algoritmo": "PSO",
+      "semilla": 0,
+      "n": 10,
+      "m": 16,
+      "costo_final": 1,
+      "costo_relativo": 0.1,
+      "exito": 0,
+      "iteraciones": 384,
+      "evaluaciones": 15370,
+      "tiempo_s": 0.20001679999995758,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        6,
+        5,
+        1,
+        8,
+        3,
+        2,
+        4,
+        0,
+        9,
+        7
+      ],
+      "ruta_base1": [
+        7,
+        6,
+        2,
+        9,
+        4,
+        3,
+        5,
+        1,
+        10,
+        8
+      ],
+      "parametros": {
+        "tam_enjambre": 40,
+        "w": 0.7,
+        "c1": 1.5,
+        "c2": 1.5,
+        "vmax": 0.5,
+        "max_iter": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 0
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.609999991269433e-05,
+          "costo": 8
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 9.149999982582813e-05,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00011389999986022303,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 24,
+          "tiempo_s": 0.00039270000002034067,
+          "costo": 3
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 76,
+          "tiempo_s": 0.0010709999999107822,
+          "costo": 1
+        },
+        {
+          "iteracion": 384,
+          "evaluaciones": 15370,
+          "tiempo_s": 0.20001679999995758,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_PSO_s1",
+      "grafo": "sintetico_10",
+      "algoritmo": "PSO",
+      "semilla": 1,
+      "n": 10,
+      "m": 16,
+      "costo_final": 2,
+      "costo_relativo": 0.2,
+      "exito": 0,
+      "iteraciones": 413,
+      "evaluaciones": 16556,
+      "tiempo_s": 0.20001849999994192,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        7,
+        2,
+        4,
+        3,
+        8,
+        1,
+        5,
+        6,
+        0,
+        9
+      ],
+      "ruta_base1": [
+        8,
+        3,
+        5,
+        4,
+        9,
+        2,
+        6,
+        7,
+        1,
+        10
+      ],
+      "parametros": {
+        "tam_enjambre": 40,
+        "w": 0.7,
+        "c1": 1.5,
+        "c2": 1.5,
+        "vmax": 0.5,
+        "max_iter": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 1
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 7.879999998294807e-05,
+          "costo": 8
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00012449999985619797,
+          "costo": 6
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 4,
+          "tiempo_s": 0.0001453999998375366,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 22,
+          "tiempo_s": 0.00045920000002297456,
+          "costo": 4
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 43,
+          "tiempo_s": 0.000730799999928422,
+          "costo": 3
+        },
+        {
+          "iteracion": 10,
+          "evaluaciones": 405,
+          "tiempo_s": 0.005030000000033397,
+          "costo": 2
+        },
+        {
+          "iteracion": 413,
+          "evaluaciones": 16556,
+          "tiempo_s": 0.20001849999994192,
+          "costo": 2
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_PSO_s2",
+      "grafo": "sintetico_10",
+      "algoritmo": "PSO",
+      "semilla": 2,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 13,
+      "evaluaciones": 542,
+      "tiempo_s": 0.008245100000067396,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_PSO_s2.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        2,
+        8,
+        9,
+        5,
+        1,
+        7,
+        6,
+        0,
+        4,
+        3
+      ],
+      "ruta_base1": [
+        3,
+        9,
+        10,
+        6,
+        2,
+        8,
+        7,
+        1,
+        5,
+        4
+      ],
+      "parametros": {
+        "tam_enjambre": 40,
+        "w": 0.7,
+        "c1": 1.5,
+        "c2": 1.5,
+        "vmax": 0.5,
+        "max_iter": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 2
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00019610000003922323,
+          "costo": 7
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 0.00022739999985788018,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 3,
+          "tiempo_s": 0.00025170000003527093,
+          "costo": 4
+        },
+        {
+          "iteracion": 2,
+          "evaluaciones": 90,
+          "tiempo_s": 0.0016176999999970576,
+          "costo": 3
+        },
+        {
+          "iteracion": 3,
+          "evaluaciones": 154,
+          "tiempo_s": 0.0026424000000133674,
+          "costo": 2
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 251,
+          "tiempo_s": 0.004224900000053822,
+          "costo": 1
+        },
+        {
+          "iteracion": 13,
+          "evaluaciones": 542,
+          "tiempo_s": 0.00823339999988093,
+          "costo": 0
+        },
+        {
+          "iteracion": 13,
+          "evaluaciones": 542,
+          "tiempo_s": 0.008245100000067396,
+          "costo": 0
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_PSO_s3",
+      "grafo": "sintetico_10",
+      "algoritmo": "PSO",
+      "semilla": 3,
+      "n": 10,
+      "m": 16,
+      "costo_final": 1,
+      "costo_relativo": 0.1,
+      "exito": 0,
+      "iteraciones": 346,
+      "evaluaciones": 13852,
+      "tiempo_s": 0.20001699999988887,
+      "motivo_parada": "tiempo",
+      "tour": "",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        6,
+        7,
+        1,
+        8,
+        2,
+        3,
+        4,
+        0,
+        9,
+        5
+      ],
+      "ruta_base1": [
+        7,
+        8,
+        2,
+        9,
+        3,
+        4,
+        5,
+        1,
+        10,
+        6
+      ],
+      "parametros": {
+        "tam_enjambre": 40,
+        "w": 0.7,
+        "c1": 1.5,
+        "c2": 1.5,
+        "vmax": 0.5,
+        "max_iter": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 3
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 0.00010889999998653366,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 17,
+          "tiempo_s": 0.0004951999999320833,
+          "costo": 3
+        },
+        {
+          "iteracion": 6,
+          "evaluaciones": 262,
+          "tiempo_s": 0.005449999999882493,
+          "costo": 2
+        },
+        {
+          "iteracion": 7,
+          "evaluaciones": 300,
+          "tiempo_s": 0.0061567999998715095,
+          "costo": 1
+        },
+        {
+          "iteracion": 346,
+          "evaluaciones": 13852,
+          "tiempo_s": 0.20001699999988887,
+          "costo": 1
+        }
+      ]
+    },
+    {
+      "id": "sintetico_10_a5f66146_PSO_s4",
+      "grafo": "sintetico_10",
+      "algoritmo": "PSO",
+      "semilla": 4,
+      "n": 10,
+      "m": 16,
+      "costo_final": 0,
+      "costo_relativo": 0.0,
+      "exito": 1,
+      "iteraciones": 1,
+      "evaluaciones": 47,
+      "tiempo_s": 0.000948800000060146,
+      "motivo_parada": "solucion",
+      "tour": "mi_demo_tours\\sintetico_10_a5f66146_PSO_s4.tour",
+      "archivo_grafo": null,
+      "grafo_sha256": "a5f66146d76fdcbc220067cd936cbadb1e1d59dcef18f50685f757b64c86efc4",
+      "ruta_base0": [
+        0,
+        4,
+        2,
+        3,
+        8,
+        9,
+        7,
+        1,
+        5,
+        6
+      ],
+      "ruta_base1": [
+        1,
+        5,
+        3,
+        4,
+        9,
+        10,
+        8,
+        2,
+        6,
+        7
+      ],
+      "parametros": {
+        "tam_enjambre": 40,
+        "w": 0.7,
+        "c1": 1.5,
+        "c2": 1.5,
+        "vmax": 0.5,
+        "max_iter": 1000000,
+        "tiempo_max": 0.2,
+        "max_evaluaciones": null,
+        "semilla": 4
+      },
+      "historial": [
+        {
+          "iteracion": 0,
+          "evaluaciones": 1,
+          "tiempo_s": 6.95999999607011e-05,
+          "costo": 8
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 2,
+          "tiempo_s": 0.0001835000000482978,
+          "costo": 5
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 6,
+          "tiempo_s": 0.0002644999999574793,
+          "costo": 4
+        },
+        {
+          "iteracion": 0,
+          "evaluaciones": 27,
+          "tiempo_s": 0.0006257000000005064,
+          "costo": 3
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 47,
+          "tiempo_s": 0.000937000000021726,
+          "costo": 0
+        },
+        {
+          "iteracion": 1,
+          "evaluaciones": 47,
+          "tiempo_s": 0.000948800000060146,
+          "costo": 0
+        }
+      ]
+    }
+  ],
+  "completo": true,
+  "nota_presupuesto": "Tiempo de búsqueda incluye inicialización. Una evaluación completa o delta cuenta como una evaluación; no tienen el mismo costo computacional. Se garantiza al menos una candidata."
+}

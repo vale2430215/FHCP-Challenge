@@ -1,0 +1,8 @@
+{
+  "archivos": 1001,
+  "n_min": 66,
+  "n_max": 9528,
+  "lectura_correcta": true,
+  "duracion_s": 10.713498305999565,
+  "nota": "Inspección de carga, no búsqueda de ciclos en todas las instancias."
+}
